@@ -1315,13 +1315,6 @@
 "name": "Moondream: Moondream 3.1",
 "out": 2.5
 },
-"moonshotai/kimi-k2": {
-"ctx": 131072,
-"id": "moonshotai/kimi-k2",
-"in": 0.57,
-"name": "MoonshotAI: Kimi K2 0711",
-"out": 2.3
-},
 "moonshotai/kimi-k2-0905": {
 "ctx": 262144,
 "id": "moonshotai/kimi-k2-0905",
@@ -1360,9 +1353,9 @@
 "moonshotai/kimi-k3.1-pro": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro",
-"in": 0.2403,
+"in": 0.253,
 "name": "MoonshotAI: Kimi K3.1 Pro",
-"out": 8.4023
+"out": 8.8
 },
 "moonshotai/kimi-k3.1-pro:batch": {
 "ctx": 1048576,
@@ -1467,7 +1460,7 @@
 "id": "nvidia/nemotron-3-ultra-550b-a55b",
 "in": 0.5,
 "name": "NVIDIA: Nemotron 3 Ultra",
-"out": 2.2
+"out": 2.15
 },
 "nvidia/nemotron-3-ultra-550b-a55b:free": {
 "ctx": 1000000,
@@ -2207,9 +2200,9 @@
 "openai/gpt-oss-20b": {
 "ctx": 131072,
 "id": "openai/gpt-oss-20b",
-"in": 0.03,
+"in": 0.075,
 "name": "OpenAI: gpt-oss-20b",
-"out": 0.13
+"out": 0.3
 },
 "openai/gpt-oss-20b:batch": {
 "ctx": 131072,
@@ -2536,9 +2529,9 @@
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.085,
+"in": 0.078,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.125
+"out": 0.114
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,

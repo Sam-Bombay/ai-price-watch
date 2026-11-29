@@ -13266,5 +13266,76 @@
 "field": "retired",
 "from": 3.5,
 "to": null
+},
+{
+"date": "2026-11-29",
+"id": "moonshotai/kimi-k3.1-pro",
+"name": "MoonshotAI: Kimi K3.1 Pro",
+"field": "input",
+"from": 0.2403,
+"to": 0.253,
+"pct": 5.3
+},
+{
+"date": "2026-11-29",
+"id": "moonshotai/kimi-k3.1-pro",
+"name": "MoonshotAI: Kimi K3.1 Pro",
+"field": "output",
+"from": 8.4023,
+"to": 8.8,
+"pct": 4.7
+},
+{
+"date": "2026-11-29",
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"field": "output",
+"from": 2.2,
+"to": 2.15,
+"pct": -2.3
+},
+{
+"date": "2026-11-29",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.085,
+"to": 0.078,
+"pct": -8.2
+},
+{
+"date": "2026-11-29",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.125,
+"to": 0.114,
+"pct": -8.8
+},
+{
+"date": "2026-11-29",
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"field": "input",
+"from": 0.03,
+"to": 0.075,
+"pct": 150.0
+},
+{
+"date": "2026-11-29",
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"field": "output",
+"from": 0.13,
+"to": 0.3,
+"pct": 130.8
+},
+{
+"date": "2026-11-29",
+"id": "moonshotai/kimi-k2",
+"name": "MoonshotAI: Kimi K2 0711",
+"field": "retired",
+"from": 2.3,
+"to": null
 }
 ]

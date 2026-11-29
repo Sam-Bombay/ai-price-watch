@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28",
+"updated": "2026-11-29",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -109,8 +109,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.085,
-"out": 0.125,
+"in": 0.078,
+"out": 0.114,
 "ctx": 262144
 },
 {
@@ -126,13 +126,6 @@
 "in": 0.03,
 "out": 0.13,
 "ctx": 1000000
-},
-{
-"id": "openai/gpt-oss-20b",
-"name": "OpenAI: gpt-oss-20b",
-"in": 0.03,
-"out": 0.13,
-"ctx": 131072
 },
 {
 "id": "~deepseek/deepseek-v4-flash-latest",
@@ -515,6 +508,13 @@
 {
 "id": "openai/gpt-oss-safeguard-20b",
 "name": "OpenAI: gpt-oss-safeguard-20b",
+"in": 0.075,
+"out": 0.3,
+"ctx": 131072
+},
+{
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
 "in": 0.075,
 "out": 0.3,
 "ctx": 131072
@@ -1584,18 +1584,18 @@
 "ctx": 1048576
 },
 {
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"in": 0.5,
+"out": 2.15,
+"ctx": 262144
+},
+{
 "id": "deepseek/deepseek-r1-0528",
 "name": "DeepSeek: R1 0528",
 "in": 0.5,
 "out": 2.18,
 "ctx": 163840
-},
-{
-"id": "nvidia/nemotron-3-ultra-550b-a55b",
-"name": "NVIDIA: Nemotron 3 Ultra",
-"in": 0.5,
-"out": 2.2,
-"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.7",
@@ -1631,13 +1631,6 @@
 "in": 0.375,
 "out": 2.25,
 "ctx": 400000
-},
-{
-"id": "moonshotai/kimi-k2",
-"name": "MoonshotAI: Kimi K2 0711",
-"in": 0.57,
-"out": 2.3,
-"ctx": 131072
 },
 {
 "id": "openai/gpt-audio-mini",
@@ -2417,17 +2410,17 @@
 "ctx": 128000
 },
 {
-"id": "moonshotai/kimi-k3.1-pro",
-"name": "MoonshotAI: Kimi K3.1 Pro",
-"in": 0.2403,
-"out": 8.4023,
-"ctx": 1048576
-},
-{
 "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
 "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
 "in": 4.35,
 "out": 8.7,
+"ctx": 1048576
+},
+{
+"id": "moonshotai/kimi-k3.1-pro",
+"name": "MoonshotAI: Kimi K3.1 Pro",
+"in": 0.253,
+"out": 8.8,
 "ctx": 1048576
 },
 {

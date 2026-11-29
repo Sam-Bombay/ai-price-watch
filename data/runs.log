@@ -1,3 +1,17 @@
 2026-11-26 manual: 40 rows (24 moves/16 listings); 25 Nov row absent, cause unknown
 2026-11-27 fetched=models=477 changes_today=23 changes_bytes=226840->226840
 2026-11-28 fetched=models=476 changes_today=22 changes_bytes=226840->230247
+{
+ "generated_utc": "2026-11-28T15:49:12Z",
+ "window_days": 7,
+ "repos_scanned": 499,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 499
+ },
+ "total_downloads": 142639,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-11-29 fetched=models=475 changes_today=8 changes_bytes=230247->231419
