@@ -13337,5 +13337,669 @@
 "field": "retired",
 "from": 2.3,
 "to": null
+},
+{
+"date": "2026-11-30",
+"id": "~moonshotai/kimi-pro-latest",
+"name": "MoonshotAI: Kimi Pro Latest",
+"field": "added",
+"from": null,
+"to": 8.1523
+},
+{
+"date": "2026-11-30",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "input",
+"from": 0.15,
+"to": 0.0356,
+"pct": -76.3
+},
+{
+"date": "2026-11-30",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "output",
+"from": 0.5,
+"to": 0.0815,
+"pct": -83.7
+},
+{
+"date": "2026-11-30",
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"field": "input",
+"from": 0.0699,
+"to": 0.0698,
+"pct": -0.1
+},
+{
+"date": "2026-11-30",
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"field": "output",
+"from": 1.4,
+"to": 1.32,
+"pct": -5.7
+},
+{
+"date": "2026-11-30",
+"id": "nvidia/nemotron-3.5-lightning",
+"name": "NVIDIA: Nemotron 3.5 Lightning",
+"field": "input",
+"from": 0.05,
+"to": 0.07,
+"pct": 40.0
+},
+{
+"date": "2026-11-30",
+"id": "moonshotai/kimi-k2.7-code",
+"name": "MoonshotAI: Kimi K2.7 Code",
+"field": "input",
+"from": 0.6,
+"to": 0.63,
+"pct": 5.0
+},
+{
+"date": "2026-11-30",
+"id": "moonshotai/kimi-k2.7-code",
+"name": "MoonshotAI: Kimi K2.7 Code",
+"field": "output",
+"from": 3.0,
+"to": 3.5,
+"pct": 16.7
+},
+{
+"date": "2026-11-30",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.89,
+"to": 0.8214,
+"pct": -7.7
+},
+{
+"date": "2026-11-30",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5069,
+"to": 1.5546,
+"pct": 3.2
+},
+{
+"date": "2026-11-30",
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"field": "input",
+"from": 0.0675,
+"to": 0.09,
+"pct": 33.3
+},
+{
+"date": "2026-11-30",
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"field": "output",
+"from": 0.225,
+"to": 0.3,
+"pct": 33.3
+},
+{
+"date": "2026-11-30",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.078,
+"to": 0.085,
+"pct": 9.0
+},
+{
+"date": "2026-11-30",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.114,
+"to": 0.125,
+"pct": 9.6
+},
+{
+"date": "2026-11-30",
+"id": "z-ai/glm-4.7",
+"name": "Z.ai: GLM 4.7",
+"field": "input",
+"from": 0.6,
+"to": 0.4,
+"pct": -33.3
+},
+{
+"date": "2026-11-30",
+"id": "z-ai/glm-4.7",
+"name": "Z.ai: GLM 4.7",
+"field": "output",
+"from": 2.2,
+"to": 1.75,
+"pct": -20.5
+},
+{
+"date": "2026-11-30",
+"id": "inclusionai/ling-3.0-tiny",
+"name": "inclusionAI: Ling 3.0 Tiny",
+"field": "retired",
+"from": 0.045,
+"to": null
+},
+{
+"date": "2026-11-30",
+"id": "nex-agi/nex-n2.5-mini",
+"name": "Nex AGI: Nex-N2.5-Mini",
+"field": "retired",
+"from": 0.1,
+"to": null
+},
+{
+"date": "2026-11-30",
+"id": "nex-agi/nex-n2.5-pro",
+"name": "Nex AGI: Nex-N2.5-Pro",
+"field": "retired",
+"from": 0.25,
+"to": null
+},
+{
+"date": "2026-11-30",
+"id": "nex-agi/nex-n2.6",
+"name": "Nex AGI: Nex-N2.6",
+"field": "retired",
+"from": 0.4,
+"to": null
+},
+{
+"date": "2026-11-30",
+"id": "nvidia/nemotron-3.5-content-safety",
+"name": "NVIDIA: Nemotron 3.5 Content Safety",
+"field": "retired",
+"from": 0.2,
+"to": null
+},
+{
+"date": "2026-11-30",
+"id": "z-ai/glm-5.2:batch",
+"name": "Z.ai: GLM 5.2 (batch)",
+"field": "retired",
+"from": 0.989,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "scaledown/toolcall:free",
+"name": "ScaleDown: Toolcall (free)",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "~google/gemini-hydrogen-latest",
+"name": "Google: Gemini Hydrogen Latest",
+"field": "added",
+"from": null,
+"to": 7.5
+},
+{
+"date": "2026-12-01",
+"id": "~google/gemini-carbon-latest",
+"name": "Google: Gemini Carbon Latest",
+"field": "added",
+"from": null,
+"to": 20.0
+},
+{
+"date": "2026-12-01",
+"id": "~google/gemini-neon-latest",
+"name": "Google: Gemini Neon Latest",
+"field": "added",
+"from": null,
+"to": 15.0
+},
+{
+"date": "2026-12-01",
+"id": "stepfun/step-5",
+"name": "StepFun: Step 5",
+"field": "added",
+"from": null,
+"to": 2.7
+},
+{
+"date": "2026-12-01",
+"id": "inclusionai/ling-3.2-air",
+"name": "inclusionAI: Ling 3.2 Air",
+"field": "added",
+"from": null,
+"to": 1.0
+},
+{
+"date": "2026-12-01",
+"id": "tencent/hy4-flash",
+"name": "Tencent: Hy4 flash",
+"field": "input",
+"from": 0.035,
+"to": 0.07,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "tencent/hy4-flash",
+"name": "Tencent: Hy4 flash",
+"field": "output",
+"from": 0.1405,
+"to": 0.281,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-carbon",
+"name": "Google: Gemini 4 Carbon",
+"field": "input",
+"from": 2.0,
+"to": 4.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-carbon",
+"name": "Google: Gemini 4 Carbon",
+"field": "output",
+"from": 10.0,
+"to": 20.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-carbon:batch",
+"name": "Google: Gemini 4 Carbon (batch)",
+"field": "input",
+"from": 1.0,
+"to": 2.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-carbon:batch",
+"name": "Google: Gemini 4 Carbon (batch)",
+"field": "output",
+"from": 5.0,
+"to": 10.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "input",
+"from": 0.15,
+"to": 0.02,
+"pct": -86.7
+},
+{
+"date": "2026-12-01",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "output",
+"from": 0.6,
+"to": 0.2,
+"pct": -66.7
+},
+{
+"date": "2026-12-01",
+"id": "reflection/beam-1.0-501b-a23b",
+"name": "Reflection: Beam 1.0 501B A23B",
+"field": "input",
+"from": 0.3,
+"to": 0.25,
+"pct": -16.7
+},
+{
+"date": "2026-12-01",
+"id": "nvidia/nemotron-3.5-super-vl",
+"name": "NVIDIA: Nemotron 3.5 Super VL",
+"field": "output",
+"from": 0.45,
+"to": 0.47,
+"pct": 4.4
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-argon",
+"name": "Google: Gemini 4 Argon",
+"field": "input",
+"from": 2.0,
+"to": 4.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-argon",
+"name": "Google: Gemini 4 Argon",
+"field": "output",
+"from": 10.0,
+"to": 20.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-argon:batch",
+"name": "Google: Gemini 4 Argon (batch)",
+"field": "input",
+"from": 1.0,
+"to": 2.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-4-argon:batch",
+"name": "Google: Gemini 4 Argon (batch)",
+"field": "output",
+"from": 5.0,
+"to": 10.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "output",
+"from": 5.0,
+"to": 4.4,
+"pct": -12.0
+},
+{
+"date": "2026-12-01",
+"id": "~deepseek/deepseek-flash-latest",
+"name": "DeepSeek: DeepSeek Flash Latest",
+"field": "input",
+"from": 0.036,
+"to": 0.02,
+"pct": -44.4
+},
+{
+"date": "2026-12-01",
+"id": "~deepseek/deepseek-flash-latest",
+"name": "DeepSeek: DeepSeek Flash Latest",
+"field": "output",
+"from": 0.5,
+"to": 0.2,
+"pct": -60.0
+},
+{
+"date": "2026-12-01",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "input",
+"from": 0.0999,
+"to": 0.111,
+"pct": 11.1
+},
+{
+"date": "2026-12-01",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "output",
+"from": 5.0,
+"to": 4.3,
+"pct": -14.0
+},
+{
+"date": "2026-12-01",
+"id": "~deepseek/deepseek-v4-flash-latest",
+"name": "DeepSeek: DeepSeek V4 Flash Latest",
+"field": "input",
+"from": 0.0453,
+"to": 0.0456,
+"pct": 0.7
+},
+{
+"date": "2026-12-01",
+"id": "~deepseek/deepseek-v4-flash-latest",
+"name": "DeepSeek: DeepSeek V4 Flash Latest",
+"field": "output",
+"from": 0.136,
+"to": 0.27,
+"pct": 98.5
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol-pro",
+"name": "OpenAI: GPT-5.6 Sol Pro",
+"field": "input",
+"from": 4.0,
+"to": 5.0,
+"pct": 25.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol-pro",
+"name": "OpenAI: GPT-5.6 Sol Pro",
+"field": "output",
+"from": 20.0,
+"to": 30.0,
+"pct": 50.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol-pro:batch",
+"name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+"field": "input",
+"from": 2.0,
+"to": 2.5,
+"pct": 25.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol-pro:batch",
+"name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+"field": "output",
+"from": 10.0,
+"to": 15.0,
+"pct": 50.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol",
+"name": "OpenAI: GPT-5.6 Sol",
+"field": "input",
+"from": 4.0,
+"to": 5.0,
+"pct": 25.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol",
+"name": "OpenAI: GPT-5.6 Sol",
+"field": "output",
+"from": 20.0,
+"to": 30.0,
+"pct": 50.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol:batch",
+"name": "OpenAI: GPT-5.6 Sol (batch)",
+"field": "input",
+"from": 2.0,
+"to": 2.5,
+"pct": 25.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5.6-sol:batch",
+"name": "OpenAI: GPT-5.6 Sol (batch)",
+"field": "output",
+"from": 10.0,
+"to": 15.0,
+"pct": 50.0
+},
+{
+"date": "2026-12-01",
+"id": "z-ai/glm-5.2",
+"name": "Z.ai: GLM 5.2",
+"field": "output",
+"from": 6.8,
+"to": 5.8,
+"pct": -14.7
+},
+{
+"date": "2026-12-01",
+"id": "~google/gemini-pro-latest",
+"name": "Google: Gemini Pro Latest",
+"field": "input",
+"from": 2.0,
+"to": 4.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "~google/gemini-pro-latest",
+"name": "Google: Gemini Pro Latest",
+"field": "output",
+"from": 10.0,
+"to": 20.0,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8214,
+"to": 0.8349,
+"pct": 1.6
+},
+{
+"date": "2026-12-01",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5546,
+"to": 1.5369,
+"pct": -1.1
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-oss-safeguard-20b",
+"name": "OpenAI: gpt-oss-safeguard-20b",
+"field": "input",
+"from": 0.075,
+"to": 0.17,
+"pct": 126.7
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-oss-safeguard-20b",
+"name": "OpenAI: gpt-oss-safeguard-20b",
+"field": "output",
+"from": 0.3,
+"to": 0.36,
+"pct": 20.0
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"field": "input",
+"from": 0.075,
+"to": 0.17,
+"pct": 126.7
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"field": "output",
+"from": 0.3,
+"to": 0.36,
+"pct": 20.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "input",
+"from": 0.04,
+"to": 0.05,
+"pct": 25.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "output",
+"from": 0.05,
+"to": 0.1,
+"pct": 100.0
+},
+{
+"date": "2026-12-01",
+"id": "google/gemma-3-27b-it",
+"name": "Google: Gemma 3 27B",
+"field": "output",
+"from": 0.16,
+"to": 0.45,
+"pct": 181.3
+},
+{
+"date": "2026-12-01",
+"id": "anthropic/claude-sonnet-4.5:batch",
+"name": "Anthropic: Claude Sonnet 4.5 (batch)",
+"field": "retired",
+"from": 7.5,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-2.5-flash",
+"name": "Google: Gemini 2.5 Flash",
+"field": "retired",
+"from": 2.5,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "google/gemini-2.5-pro",
+"name": "Google: Gemini 2.5 Pro",
+"field": "retired",
+"from": 10.0,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "moondream/moondream3-preview",
+"name": "Moondream: Moondream 3 Preview",
+"field": "retired",
+"from": 2.5,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "moondream/moondream3.1-9b-a2b",
+"name": "Moondream: Moondream 3.1",
+"field": "retired",
+"from": 2.5,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "openai/gpt-5-image-mini",
+"name": "OpenAI: GPT-5 Image Mini",
+"field": "retired",
+"from": 2.0,
+"to": null
+},
+{
+"date": "2026-12-01",
+"id": "sao10k/l3.1-euryale-70b",
+"name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
+"field": "retired",
+"from": 0.85,
+"to": null
 }
 ]
