@@ -1,0 +1,132 @@
+<!doctype html><html lang=en><head><meta charset=utf-8>
+<title>Hetzner Inference API pricing — converted to dollars, and what the same model costs elsewhere</title>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="Hetzner's inference API launched with prices in EUR per million tokens. Converted at 1.089 USD: GLM 5.3 Flash is $0.109 in / $0.436 out, against $0.036 / $0.082 for the same model on the cheapest route we track — 3.6x for EU hosting and zero retention.">
+<meta property="og:title" content="What Hetzner's inference API actually costs, in dollars">
+<meta property="og:description" content="EUR prices converted, and the same models priced against the cheapest route tracked — the EU-residency premium, measured.">
+<style>
+:root{--ink:#12100e;--mut:#6d665f;--line:#e6e0d7;--bg:#fbf9f6;--acc:#8a2b18}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,sans-serif}
+.w{max-width:740px;margin:0 auto;padding:34px 22px 60px}
+h1{font-size:29px;line-height:1.14;letter-spacing:-.02em;margin:0 0 10px}
+.lede{color:var(--mut);margin:0 0 26px;max-width:64ch}
+.k{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+.c .l{font-size:10.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--mut)}
+.c .v{font-size:25px;font-weight:600;letter-spacing:-.02em;margin-top:4px}
+.c .s{font-size:12px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th{text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);border-bottom:1px solid var(--ink);padding:6px 0}
+td{padding:6px 0;border-bottom:1px solid var(--line)}
+td.n{text-align:right} th.n{text-align:right}
+h2{font-size:10.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--mut);margin:32px 0 8px}
+p.small{font-size:12.5px;color:var(--mut)}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:10px}
+label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin-bottom:4px}
+input{width:100%;box-sizing:border-box;font:15px -apple-system,sans-serif;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.out{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+.big{font-size:26px;font-weight:600;letter-spacing:-.02em}
+.cta{background:var(--ink);color:#fff;border-radius:10px;padding:20px 22px;margin-top:30px}
+.cta a{color:#fff}
+.cta h3{margin:0 0 6px;font-size:17px}
+footer{margin-top:34px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}
+a{color:var(--acc)}
+</style></head><body><div class=w>
+<p class=small><a href="/">AI Price Watch</a> — provider note, 1 Dec 2026</p>
+<h1>Hetzner launched inference today. Its prices are in euros, so here they are in dollars — next to the same models elsewhere.</h1>
+<p class=lede>Hetzner's Inference API went live on 1 December 2026: OpenAI-compatible, EU-hosted, zero data
+retention, four open-weight models. It advertises "fair prices". The prices are published in EUR per million
+tokens, excluding VAT, which means nobody quoting the launch has a dollar figure or anything to compare it to.
+Converted at 1 EUR = 1.089013 USD (mid-market, 1 Dec 2026 00:02 UTC), the two GLM models run roughly
+three to four times what the identical model costs on the cheapest route we track.</p>
+
+<div class=k>
+ <div class=c><div class=l>GLM 5.3 Flash, in</div><div class=v>$0.109</div><div class=s>per 1M tokens (EUR 0.100)</div></div>
+ <div class=c><div class=l>GLM 5.3 Flash, out</div><div class=v>$0.436</div><div class=s>per 1M tokens (EUR 0.400)</div></div>
+ <div class=c><div class=l>vs cheapest GLM 5.3 Flash</div><div class=v>3.6x</div><div class=s>$20.91 vs $5.74 a month</div></div>
+</div>
+
+<h2>Hetzner's four models, in USD</h2>
+<table>
+<tr><th>Model</th><th class=n>Input</th><th class=n>Cached in</th><th class=n>Output</th><th class=n>Context</th></tr>
+<tr><td>GLM 5.3 Flash</td><td class=n>$0.1089</td><td class=n>$0.0272</td><td class=n>$0.4356</td><td class=n>1,048,576</td></tr>
+<tr><td>GLM 5.3</td><td class=n>$0.6861</td><td class=n>$0.1721</td><td class=n>$2.7443</td><td class=n>1,048,576</td></tr>
+<tr><td>Kolibri 1</td><td class=n>$0.0762</td><td class=n>$0.0196</td><td class=n>$0.3049</td><td class=n>262,144</td></tr>
+<tr><td>BGE M3 (embeddings)</td><td class=n>$0.0109</td><td class=n>—</td><td class=n>free</td><td class=n>8,192</td></tr>
+</table>
+<p class=small>Hetzner also offers prompt caching at roughly a quarter of the input rate, which its own
+calculator uses by default. On the workload below that cuts GLM 5.3 Flash from $20.91 to $12.38 a month —
+still above the $5.74 the same model costs uncached elsewhere.</p>
+
+<h2>The same models, priced for one month of work</h2>
+<p class=small>120M input and 18M output tokens a month — the shape of a mid-size support or coding assistant.</p>
+<table>
+<tr><th>Route</th><th class=n>In</th><th class=n>Out</th><th class=n>Per month</th></tr>
+<tr><td>GLM 5.3 Flash — cheapest tracked route</td><td class=n>$0.0356</td><td class=n>$0.0815</td><td class=n>$5.74</td></tr>
+<tr><td>GLM 5.3 Flash — cheapest batched</td><td class=n>$0.0230</td><td class=n>$0.0680</td><td class=n>$3.98</td></tr>
+<tr><td><b>GLM 5.3 Flash — Hetzner</b></td><td class=n><b>$0.1089</b></td><td class=n><b>$0.4356</b></td><td class=n><b>$20.91</b></td></tr>
+<tr><td>GLM 5.3 — cheapest tracked route</td><td class=n>$0.0699</td><td class=n>$1.4000</td><td class=n>$33.59</td></tr>
+<tr><td><b>GLM 5.3 — Hetzner</b></td><td class=n><b>$0.6861</b></td><td class=n><b>$2.7443</b></td><td class=n><b>$131.73</b></td></tr>
+<tr><td>Kolibri 1 — Hetzner (no comparable route tracked)</td><td class=n>$0.0762</td><td class=n>$0.3049</td><td class=n>$14.63</td></tr>
+</table>
+<p class=small>Delta on GLM 5.3: +$98.14 a month, +$1,177.68 a year, for the same model at the same context length.
+On Flash: +$15.17 a month. The cheapest routes are not named here because the point is the gap, not a recommendation
+— and because a route's price says nothing about where it runs or what it keeps.</p>
+
+<h2>What the premium buys, stated plainly</h2>
+<p class=small>Hetzner runs the models in its own EU data centres, ISO 27001 certified, with a zero-retention policy
+covering prompts and responses for every customer — no opt-in, no configuration. The cheap routes publish neither
+their jurisdiction nor a comparable retention guarantee on the price page. So the 3.6x is not a mistake in the
+listing and not an overpricing error: it is what jurisdiction and a retention guarantee cost on this catalogue
+today. If a client contract requires EU processing or no prompt retention, this is the number to put in the
+spreadsheet. If it does not, the same model is available for a fifth of the price on a route that has not told you
+where it runs.</p>
+
+<h2>Your own volume</h2>
+<div class=box>
+ <div class=g2>
+  <div><label>Input tokens / month (millions)</label><input id=ti type=number step=1 value=120></div>
+  <div><label>Output tokens / month (millions)</label><input id=to type=number step=1 value=18></div>
+ </div>
+ <div class=out>
+  Hetzner, GLM 5.3 Flash: <span class=big id=hz>$20.91</span><br>
+  Cheapest tracked route: <b id=ch>$5.74</b> — you pay <b id=mult>3.6x</b>, <b id=delta>$15.17</b> a month more.
+ </div>
+</div>
+
+<div class=cta>
+<h3>The prices move. The jurisdiction does not.</h3>
+A fixed-price review of what you actually run, priced two ways: cheapest route, and cheapest route that also
+meets your residency and retention requirement. $2,500 fixed, or 30% of verified savings.
+<a href="/audit/">Take the review →</a>
+</div>
+
+<h2>What the log says about the data</h2>
+<p class=small>Hetzner's EUR prices were read from its Inference API page on 1 Dec 2026 at 07:35 PST and converted
+at a single mid-market rate; Hetzner bills in EUR, so a card payment adds the issuer's own conversion. The
+comparison prices come from this log's daily read of the OpenRouter public catalogue, 30 Nov 2026, 470 models.
+Kolibri 1 has no comparable route in the catalogue, so no comparison is claimed for it. VAT is excluded on both
+sides. The open price database models.dev still lists Hetzner's GLM models with no price at all and two Qwen models
+Hetzner no longer serves, so any tool reading it will show these as unknown — a correction is prepared.</p>
+
+<footer>Prices USD per million tokens unless noted. Source: hetzner.com/ai/inference-api (accessed 2026-12-01);
+catalogue comparison from the daily build, 2026-11-30. EUR/USD 1.089013 (open.er-api.com, 2026-12-01).
+Built by Noir &amp; Co.</footer>
+</div>
+<script>
+const ti=document.getElementById('ti'),to=document.getElementById('to'),
+      hz=document.getElementById('hz'),ch=document.getElementById('ch'),
+      mult=document.getElementById('mult'),delta=document.getElementById('delta');
+const HZ={i:0.108901,o:0.435605}, CH={i:0.0356,o:0.0815};
+function money(x){return '$'+x.toFixed(2)}
+function calc(){
+  const i=Math.max(0,parseFloat(ti.value)||0), o=Math.max(0,parseFloat(to.value)||0);
+  const a=i*HZ.i+o*HZ.o, b=i*CH.i+o*CH.o;
+  hz.textContent=money(a); ch.textContent=money(b);
+  mult.textContent=b>0?(a/b).toFixed(1)+'x':'—';
+  delta.textContent=money(a-b);
+}
+ti.addEventListener('input',calc); to.addEventListener('input',calc); calc();
+</script>
+</body></html>
