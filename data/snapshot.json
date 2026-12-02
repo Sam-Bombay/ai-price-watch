@@ -41,6 +41,13 @@
 "name": "AionLabs: Aion-RP 1.0 (8B)",
 "out": 1.6
 },
+"amazon/ergo-1.0": {
+"ctx": 1048576,
+"id": "amazon/ergo-1.0",
+"in": 1.0,
+"name": "Amazon Ergo",
+"out": 3.0
+},
 "amazon/nova-2-lite-v1": {
 "ctx": 1000000,
 "id": "amazon/nova-2-lite-v1",
@@ -436,9 +443,9 @@
 "deepseek/deepseek-v4-flash": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-flash",
-"in": 0.09,
+"in": 0.12,
 "name": "DeepSeek: DeepSeek V4 Flash 0423",
-"out": 0.18
+"out": 0.17
 },
 "deepseek/deepseek-v4-flash-0731": {
 "ctx": 1048576,
@@ -464,9 +471,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.8349,
+"in": 0.8146,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5369
+"out": 1.5581
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -480,7 +487,7 @@
 "id": "deepseek/deepseek-v4.1-flash",
 "in": 0.051,
 "name": "DeepSeek: DeepSeek V4.1 Flash",
-"out": 0.567
+"out": 0.48
 },
 "deepseek/deepseek-v4.1-flash-1017": {
 "ctx": 1048576,
@@ -888,13 +895,6 @@
 "name": "inclusionAI: Ling 3.2 Air",
 "out": 1.0
 },
-"inclusionai/ling-3.2-flash": {
-"ctx": 1048576,
-"id": "inclusionai/ling-3.2-flash",
-"in": 0.3,
-"name": "inclusionAI: Ling 3.2 Flash",
-"out": 0.9
-},
 "inclusionai/lingsante-3.1-air-vl": {
 "ctx": 131072,
 "id": "inclusionai/lingsante-3.1-air-vl",
@@ -1010,9 +1010,9 @@
 "meta/muse-glimmer-30b": {
 "ctx": 131072,
 "id": "meta/muse-glimmer-30b",
-"in": 0.3,
+"in": 0.25,
 "name": "Meta: Muse Glimmer 30B",
-"out": 1.2
+"out": 1.1
 },
 "meta/muse-glimmer-30b:batch": {
 "ctx": 131072,
@@ -1416,9 +1416,9 @@
 "nvidia/nemotron-3.5-lightning": {
 "ctx": 1048576,
 "id": "nvidia/nemotron-3.5-lightning",
-"in": 0.07,
+"in": 0.05,
 "name": "NVIDIA: Nemotron 3.5 Lightning",
-"out": 0.2
+"out": 0.16
 },
 "nvidia/nemotron-3.5-lightning:free": {
 "ctx": 1000000,
@@ -1469,13 +1469,6 @@
 "name": "OpenAI: GPT-4",
 "out": 60.0
 },
-"openai/gpt-4-turbo:batch": {
-"ctx": 128000,
-"id": "openai/gpt-4-turbo:batch",
-"in": 5.0,
-"name": "OpenAI: GPT-4 Turbo (batch)",
-"out": 15.0
-},
 "openai/gpt-4.1": {
 "ctx": 1047576,
 "id": "openai/gpt-4.1",
@@ -1503,13 +1496,6 @@
 "in": 0.1,
 "name": "OpenAI: GPT-4.1 Nano",
 "out": 0.4
-},
-"openai/gpt-4.1-nano:batch": {
-"ctx": 1047576,
-"id": "openai/gpt-4.1-nano:batch",
-"in": 0.05,
-"name": "OpenAI: GPT-4.1 Nano (batch)",
-"out": 0.2
 },
 "openai/gpt-4.1:batch": {
 "ctx": 1047576,
@@ -2116,9 +2102,9 @@
 "openai/gpt-oss-120b": {
 "ctx": 131072,
 "id": "openai/gpt-oss-120b",
-"in": 0.05,
+"in": 0.03,
 "name": "OpenAI: gpt-oss-120b",
-"out": 0.25
+"out": 0.187
 },
 "openai/gpt-oss-120b:batch": {
 "ctx": 131072,
@@ -2155,13 +2141,6 @@
 "name": "OpenAI: o3",
 "out": 8.0
 },
-"openai/o3-mini:batch": {
-"ctx": 200000,
-"id": "openai/o3-mini:batch",
-"in": 0.55,
-"name": "OpenAI: o3 Mini (batch)",
-"out": 2.2
-},
 "openai/o3-pro": {
 "ctx": 200000,
 "id": "openai/o3-pro",
@@ -2175,13 +2154,6 @@
 "in": 1.0,
 "name": "OpenAI: o3 (batch)",
 "out": 4.0
-},
-"openai/o4-mini:batch": {
-"ctx": 200000,
-"id": "openai/o4-mini:batch",
-"in": 0.55,
-"name": "OpenAI: o4 Mini (batch)",
-"out": 2.2
 },
 "openrouter/auto": {
 "ctx": 2000000,
@@ -2238,13 +2210,6 @@
 "in": 0.07,
 "name": "Particle AI: Particle-1",
 "out": 0.5
-},
-"particle-ai/particle-1:free": {
-"ctx": 1048576,
-"id": "particle-ai/particle-1:free",
-"in": null,
-"name": "Particle AI: Particle-1 (free)",
-"out": null
 },
 "perceptron/perceptron-mk1": {
 "ctx": 32768,
@@ -2487,16 +2452,16 @@
 "qwen/qwen3.6-27b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-27b",
-"in": 0.32,
+"in": 0.25,
 "name": "Qwen: Qwen3.6 27B",
-"out": 3.2
+"out": 2.0
 },
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.1,
+"in": 0.117,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.89
+"out": 0.878
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2866,7 +2831,7 @@
 "ctx": 524288,
 "id": "upstage/solar-mini-4-5",
 "in": 0.01,
-"name": "Upstage: Solar Mini 4.5 (Preview)",
+"name": "Upstage: Solar Mini 4.5",
 "out": 0.04
 },
 "upstage/solar-mini4": {
@@ -2970,9 +2935,9 @@
 "xiaomi/mimo-v2.6-flash-mopd": {
 "ctx": 1048576,
 "id": "xiaomi/mimo-v2.6-flash-mopd",
-"in": 0.5,
+"in": 0.25,
 "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-"out": 1.0
+"out": 0.5
 },
 "xiaomi/mimo-v2.6-pro": {
 "ctx": 1048576,
@@ -3075,9 +3040,9 @@
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3-flash",
-"in": 0.0356,
+"in": 0.15,
 "name": "Z.ai: GLM 5.3 Flash",
-"out": 0.0815
+"out": 0.5
 },
 "z-ai/glm-5.3-flash:batch": {
 "ctx": 1048576,
@@ -3113,6 +3078,13 @@
 "in": 0.28,
 "name": "Z.ai: GLM 5.3 (batch)",
 "out": 1.249
+},
+"z-ai/glm-5.4": {
+"ctx": 1048576,
+"id": "z-ai/glm-5.4",
+"in": 1.4,
+"name": "Z.ai: GLM 5.4",
+"out": 4.4
 },
 "z-ai/glm-5v-turbo": {
 "ctx": 202752,
@@ -3166,9 +3138,9 @@
 "~deepseek/deepseek-v4-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-v4-flash-latest",
-"in": 0.0456,
+"in": 0.0453,
 "name": "DeepSeek: DeepSeek V4 Flash Latest",
-"out": 0.27
+"out": 0.136
 },
 "~google/gemini-carbon-latest": {
 "ctx": 1048576,
@@ -3278,8 +3250,8 @@
 "~z-ai/glm-latest": {
 "ctx": 1048576,
 "id": "~z-ai/glm-latest",
-"in": 0.0698,
+"in": 0.4,
 "name": "Z.ai: GLM Latest",
-"out": 1.32
+"out": 2.464
 }
 }
