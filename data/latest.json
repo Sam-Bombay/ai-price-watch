@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -95,8 +95,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.085,
-"out": 0.125,
+"in": 0.081,
+"out": 0.119,
 "ctx": 262144
 },
 {
@@ -116,8 +116,8 @@
 {
 "id": "~deepseek/deepseek-v4-flash-latest",
 "name": "DeepSeek: DeepSeek V4 Flash Latest",
-"in": 0.0453,
-"out": 0.136,
+"in": 0.0449,
+"out": 0.1346,
 "ctx": 1048576
 },
 {
@@ -200,15 +200,8 @@
 {
 "id": "nvidia/nemotron-3.5-lightning",
 "name": "NVIDIA: Nemotron 3.5 Lightning",
-"in": 0.05,
+"in": 0.06,
 "out": 0.16,
-"ctx": 1048576
-},
-{
-"id": "deepseek/deepseek-v4-flash",
-"name": "DeepSeek: DeepSeek V4 Flash 0423",
-"in": 0.12,
-"out": 0.17,
 "ctx": 1048576
 },
 {
@@ -231,6 +224,13 @@
 "in": 0.06,
 "out": 0.18,
 "ctx": 131072
+},
+{
+"id": "deepseek/deepseek-v4-flash",
+"name": "DeepSeek: DeepSeek V4 Flash 0423",
+"in": 0.09,
+"out": 0.18,
+"ctx": 1048576
 },
 {
 "id": "meta-llama/llama-guard-4-12b",
@@ -259,13 +259,6 @@
 "in": 0.02,
 "out": 0.2,
 "ctx": 1048576
-},
-{
-"id": "upstage/solar-mini4",
-"name": "Upstage: Solar Mini 4",
-"in": 0.05,
-"out": 0.2,
-"ctx": 524288
 },
 {
 "id": "~deepseek/deepseek-flash-latest",
@@ -396,7 +389,7 @@
 {
 "id": "deepseek/deepseek-v4-flash-0731",
 "name": "DeepSeek: DeepSeek V4 Flash 0731",
-"in": 0.0456,
+"in": 0.045,
 "out": 0.27,
 "ctx": 1048576
 },
@@ -641,7 +634,7 @@
 {
 "id": "deepseek/deepseek-v4.1-flash",
 "name": "DeepSeek: DeepSeek V4.1 Flash",
-"in": 0.051,
+"in": 0.0505,
 "out": 0.48,
 "ctx": 1048576
 },
@@ -709,9 +702,23 @@
 "ctx": 1050000
 },
 {
+"id": "~z-ai/glm-flash-latest:tee",
+"name": "Z.ai: GLM Flash Latest (TEE)",
+"in": 0.08,
+"out": 0.5,
+"ctx": 1048576
+},
+{
 "id": "z-ai/glm-5.3-flash",
 "name": "Z.ai: GLM 5.3 Flash",
 "in": 0.15,
+"out": 0.5,
+"ctx": 1048576
+},
+{
+"id": "z-ai/glm-5.3-flash:tee",
+"name": "Z.ai: GLM 5.3 Flash (TEE)",
+"in": 0.08,
 "out": 0.5,
 "ctx": 1048576
 },
@@ -947,18 +954,18 @@
 "ctx": 32768
 },
 {
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.114,
+"out": 0.856,
+"ctx": 262144
+},
+{
 "id": "xiaomi/mimo-v2.6-pro",
 "name": "Xiaomi: MiMo-V2.6-Pro",
 "in": 0.435,
 "out": 0.87,
 "ctx": 1048576
-},
-{
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.117,
-"out": 0.878,
-"ctx": 262144
 },
 {
 "id": "minimax/minimax-m3:batch",
@@ -1040,7 +1047,7 @@
 {
 "id": "reflection/beam-1.0-501b-a23b",
 "name": "Reflection: Beam 1.0 501B A23B",
-"in": 0.25,
+"in": 0.3,
 "out": 1.0,
 "ctx": 1048576
 },
@@ -1157,6 +1164,20 @@
 "ctx": 262144
 },
 {
+"id": "deepseek/deepseek-v4.1-flash-1017:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+"in": 0.3,
+"out": 1.2,
+"ctx": 1048576
+},
+{
+"id": "~deepseek/deepseek-flash-latest:tee",
+"name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+"in": 0.3,
+"out": 1.2,
+"ctx": 1048576
+},
+{
 "id": "thinkingmachines/inkling-small",
 "name": "Thinking Machines: Inkling Small",
 "in": 0.45,
@@ -1264,7 +1285,7 @@
 {
 "id": "z-ai/glm-5.3",
 "name": "Z.ai: GLM 5.3",
-"in": 0.0699,
+"in": 0.0697,
 "out": 1.4,
 "ctx": 1048576
 },
@@ -1334,7 +1355,7 @@
 {
 "id": "deepseek/deepseek-v4-pro",
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.8146,
+"in": 0.8063,
 "out": 1.5581,
 "ctx": 1048576
 },
@@ -1371,7 +1392,7 @@
 "name": "Z.ai: GLM 4.7",
 "in": 0.4,
 "out": 1.75,
-"ctx": 204800
+"ctx": 202752
 },
 {
 "id": "qwen/qwen3.5-plus-20260420",
@@ -1538,8 +1559,15 @@
 "id": "deepseek/deepseek-r1-0528",
 "name": "DeepSeek: R1 0528",
 "in": 0.5,
-"out": 2.18,
+"out": 2.15,
 "ctx": 163840
+},
+{
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"in": 0.7,
+"out": 2.2,
+"ctx": 1048576
 },
 {
 "id": "z-ai/glm-4.5",
@@ -1561,13 +1589,6 @@
 "in": 0.6,
 "out": 2.4,
 "ctx": 128000
-},
-{
-"id": "~z-ai/glm-latest",
-"name": "Z.ai: GLM Latest",
-"in": 0.4,
-"out": 2.464,
-"ctx": 1048576
 },
 {
 "id": "openai/gpt-6.1-terra-pro:batch",
@@ -1619,6 +1640,13 @@
 "ctx": 2000000
 },
 {
+"id": "moonshotai/kimi-k2.5",
+"name": "MoonshotAI: Kimi K2.5",
+"in": 0.5,
+"out": 2.5,
+"ctx": 262144
+},
+{
 "id": "amazon/nova-2-lite-v1",
 "name": "Amazon: Nova 2 Lite",
 "in": 0.3,
@@ -1640,13 +1668,6 @@
 "ctx": 32768
 },
 {
-"id": "moonshotai/kimi-k2-0905",
-"name": "MoonshotAI: Kimi K2 0905",
-"in": 0.6,
-"out": 2.5,
-"ctx": 262144
-},
-{
 "id": "tencent/hy4-preview",
 "name": "Tencent: Hy4 preview",
 "in": 0.834,
@@ -1661,25 +1682,11 @@
 "ctx": 262144
 },
 {
-"id": "tngtech/deepseek-r1t2-chimera",
-"name": "TNG: DeepSeek R1T2 Chimera",
-"in": 1.0,
-"out": 2.625,
-"ctx": 131072
-},
-{
 "id": "stepfun/step-5",
 "name": "StepFun: Step 5",
 "in": 1.0,
 "out": 2.7,
 "ctx": 1000000
-},
-{
-"id": "stepfun/step-5-preview",
-"name": "StepFun: Step 5 Preview",
-"in": 1.0,
-"out": 2.7,
-"ctx": 262144
 },
 {
 "id": "amazon/ergo-1.0",
@@ -1710,13 +1717,6 @@
 "ctx": 65536
 },
 {
-"id": "moonshotai/kimi-k2.5",
-"name": "MoonshotAI: Kimi K2.5",
-"in": 0.6,
-"out": 3.0,
-"ctx": 262144
-},
-{
 "id": "google/gemini-3-flash-preview",
 "name": "Google: Gemini 3 Flash Preview",
 "in": 0.5,
@@ -1736,6 +1736,13 @@
 "in": 1.0,
 "out": 3.0,
 "ctx": 131072
+},
+{
+"id": "minimax/minimax-m4",
+"name": "MiniMax: MiniMax M4",
+"in": 0.8,
+"out": 3.1,
+"ctx": 1000000
 },
 {
 "id": "z-ai/glm-5",
@@ -1906,13 +1913,6 @@
 "ctx": 1000000
 },
 {
-"id": "deepseek/deepseek-v4-pro-0813",
-"name": "DeepSeek: DeepSeek V4 Pro 0813",
-"in": 0.111,
-"out": 4.3,
-"ctx": 1048576
-},
-{
 "id": "z-ai/glm-5.4",
 "name": "Z.ai: GLM 5.4",
 "in": 1.4,
@@ -1922,7 +1922,14 @@
 {
 "id": "~deepseek/deepseek-pro-latest",
 "name": "DeepSeek: DeepSeek Pro Latest",
-"in": 0.0999,
+"in": 0.133,
+"out": 4.4,
+"ctx": 1048576
+},
+{
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"in": 0.133,
 "out": 4.4,
 "ctx": 1048576
 },
@@ -3089,6 +3096,20 @@
 "ctx": 1050000
 },
 {
+"id": "~recursive/flint-latest:free",
+"name": "Recursive: Flint Latest (free)",
+"in": null,
+"out": null,
+"ctx": 262144
+},
+{
+"id": "recursive/flint-v1.1:free",
+"name": "Recursive: Flint 1.1 (free)",
+"in": null,
+"out": null,
+"ctx": 262144
+},
+{
 "id": "scaledown/toolcall:free",
 "name": "ScaleDown: Toolcall (free)",
 "in": null,
@@ -3110,11 +3131,11 @@
 "ctx": 262144
 },
 {
-"id": "recursive/flint-v1.0:free",
-"name": "Recursive: Flint (free)",
+"id": "particle-ai/particle-1:free",
+"name": "Particle AI: Particle-1 (free)",
 "in": null,
 "out": null,
-"ctx": 262144
+"ctx": 1048576
 },
 {
 "id": "nvidia/nemotron-3.5-super-vl:free",

@@ -14272,5 +14272,307 @@
 "field": "retired",
 "from": null,
 "to": null
+},
+{
+"date": "2026-12-03",
+"id": "minimax/minimax-m4",
+"name": "MiniMax: MiniMax M4",
+"field": "added",
+"from": null,
+"to": 3.1
+},
+{
+"date": "2026-12-03",
+"id": "~recursive/flint-latest:free",
+"name": "Recursive: Flint Latest (free)",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "recursive/flint-v1.1:free",
+"name": "Recursive: Flint 1.1 (free)",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "particle-ai/particle-1:free",
+"name": "Particle AI: Particle-1 (free)",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4.1-flash-1017:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+"field": "added",
+"from": null,
+"to": 1.2
+},
+{
+"date": "2026-12-03",
+"id": "reflection/beam-1.0-501b-a23b",
+"name": "Reflection: Beam 1.0 501B A23B",
+"field": "input",
+"from": 0.25,
+"to": 0.3,
+"pct": 20.0
+},
+{
+"date": "2026-12-03",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "input",
+"from": 0.0999,
+"to": 0.133,
+"pct": 33.1
+},
+{
+"date": "2026-12-03",
+"id": "~deepseek/deepseek-flash-latest:tee",
+"name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+"field": "added",
+"from": null,
+"to": 1.2
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4.1-flash",
+"name": "DeepSeek: DeepSeek V4.1 Flash",
+"field": "input",
+"from": 0.051,
+"to": 0.0505,
+"pct": -1.0
+},
+{
+"date": "2026-12-03",
+"id": "~z-ai/glm-flash-latest:tee",
+"name": "Z.ai: GLM Flash Latest (TEE)",
+"field": "added",
+"from": null,
+"to": 0.5
+},
+{
+"date": "2026-12-03",
+"id": "z-ai/glm-5.3-flash:tee",
+"name": "Z.ai: GLM 5.3 Flash (TEE)",
+"field": "added",
+"from": null,
+"to": 0.5
+},
+{
+"date": "2026-12-03",
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"field": "input",
+"from": 0.4,
+"to": 0.7,
+"pct": 75.0
+},
+{
+"date": "2026-12-03",
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"field": "output",
+"from": 2.464,
+"to": 2.2,
+"pct": -10.7
+},
+{
+"date": "2026-12-03",
+"id": "z-ai/glm-5.3",
+"name": "Z.ai: GLM 5.3",
+"field": "input",
+"from": 0.0699,
+"to": 0.0697,
+"pct": -0.3
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "input",
+"from": 0.111,
+"to": 0.133,
+"pct": 19.8
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "output",
+"from": 4.3,
+"to": 4.4,
+"pct": 2.3
+},
+{
+"date": "2026-12-03",
+"id": "nvidia/nemotron-3.5-lightning",
+"name": "NVIDIA: Nemotron 3.5 Lightning",
+"field": "input",
+"from": 0.05,
+"to": 0.06,
+"pct": 20.0
+},
+{
+"date": "2026-12-03",
+"id": "~deepseek/deepseek-v4-flash-latest",
+"name": "DeepSeek: DeepSeek V4 Flash Latest",
+"field": "input",
+"from": 0.0453,
+"to": 0.0449,
+"pct": -0.9
+},
+{
+"date": "2026-12-03",
+"id": "~deepseek/deepseek-v4-flash-latest",
+"name": "DeepSeek: DeepSeek V4 Flash Latest",
+"field": "output",
+"from": 0.136,
+"to": 0.1346,
+"pct": -1.0
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"field": "input",
+"from": 0.0456,
+"to": 0.045,
+"pct": -1.3
+},
+{
+"date": "2026-12-03",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.117,
+"to": 0.114,
+"pct": -2.6
+},
+{
+"date": "2026-12-03",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.878,
+"to": 0.856,
+"pct": -2.5
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8146,
+"to": 0.8063,
+"pct": -1.0
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4-flash",
+"name": "DeepSeek: DeepSeek V4 Flash 0423",
+"field": "input",
+"from": 0.12,
+"to": 0.09,
+"pct": -25.0
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-v4-flash",
+"name": "DeepSeek: DeepSeek V4 Flash 0423",
+"field": "output",
+"from": 0.17,
+"to": 0.18,
+"pct": 5.9
+},
+{
+"date": "2026-12-03",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.085,
+"to": 0.081,
+"pct": -4.7
+},
+{
+"date": "2026-12-03",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.125,
+"to": 0.119,
+"pct": -4.8
+},
+{
+"date": "2026-12-03",
+"id": "moonshotai/kimi-k2.5",
+"name": "MoonshotAI: Kimi K2.5",
+"field": "input",
+"from": 0.6,
+"to": 0.5,
+"pct": -16.7
+},
+{
+"date": "2026-12-03",
+"id": "moonshotai/kimi-k2.5",
+"name": "MoonshotAI: Kimi K2.5",
+"field": "output",
+"from": 3.0,
+"to": 2.5,
+"pct": -16.7
+},
+{
+"date": "2026-12-03",
+"id": "deepseek/deepseek-r1-0528",
+"name": "DeepSeek: R1 0528",
+"field": "output",
+"from": 2.18,
+"to": 2.15,
+"pct": -1.4
+},
+{
+"date": "2026-12-03",
+"id": "moonshotai/kimi-k2-0905",
+"name": "MoonshotAI: Kimi K2 0905",
+"field": "retired",
+"from": 2.5,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "recursive/flint-v1.0:free",
+"name": "Recursive: Flint (free)",
+"field": "retired",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "stepfun/step-5-preview",
+"name": "StepFun: Step 5 Preview",
+"field": "retired",
+"from": 2.7,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "tngtech/deepseek-r1t2-chimera",
+"name": "TNG: DeepSeek R1T2 Chimera",
+"field": "retired",
+"from": 2.625,
+"to": null
+},
+{
+"date": "2026-12-03",
+"id": "upstage/solar-mini4",
+"name": "Upstage: Solar Mini 4",
+"field": "retired",
+"from": 0.2,
+"to": null
 }
 ]
