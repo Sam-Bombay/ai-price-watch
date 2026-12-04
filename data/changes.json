@@ -14574,5 +14574,246 @@
 "field": "retired",
 "from": 0.2,
 "to": null
+},
+{
+"date": "2026-12-04",
+"id": "qwen/qwen4-35b-a3b",
+"name": "Qwen: Qwen4 35B A3B",
+"field": "added",
+"from": null,
+"to": 0.36
+},
+{
+"date": "2026-12-04",
+"id": "ricursiveai/ripple-65b-preview",
+"name": "Ricursive: Ripple 65B Preview",
+"field": "input",
+"from": 0.1,
+"to": 0.2,
+"pct": 100.0
+},
+{
+"date": "2026-12-04",
+"id": "ricursiveai/ripple-65b-preview",
+"name": "Ricursive: Ripple 65B Preview",
+"field": "output",
+"from": 0.3,
+"to": 0.6,
+"pct": 100.0
+},
+{
+"date": "2026-12-04",
+"id": "inclusionai/ling-3.1-flash",
+"name": "inclusionAI: Ling 3.1 Flash",
+"field": "input",
+"from": 0.075,
+"to": 0.3,
+"pct": 300.0
+},
+{
+"date": "2026-12-04",
+"id": "inclusionai/ling-3.1-flash",
+"name": "inclusionAI: Ling 3.1 Flash",
+"field": "output",
+"from": 0.225,
+"to": 0.9,
+"pct": 300.0
+},
+{
+"date": "2026-12-04",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "input",
+"from": 0.133,
+"to": 0.202,
+"pct": 51.9
+},
+{
+"date": "2026-12-04",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "output",
+"from": 4.4,
+"to": 0.6059,
+"pct": -86.2
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v4.1-flash",
+"name": "DeepSeek: DeepSeek V4.1 Flash",
+"field": "input",
+"from": 0.0505,
+"to": 0.0503,
+"pct": -0.4
+},
+{
+"date": "2026-12-04",
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"field": "input",
+"from": 0.7,
+"to": 1.2,
+"pct": 71.4
+},
+{
+"date": "2026-12-04",
+"id": "~z-ai/glm-latest",
+"name": "Z.ai: GLM Latest",
+"field": "output",
+"from": 2.2,
+"to": 4.0,
+"pct": 81.8
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "input",
+"from": 0.133,
+"to": 0.202,
+"pct": 51.9
+},
+{
+"date": "2026-12-04",
+"id": "sakana/sakana-namazu",
+"name": "Sakana: Sakana Namazu",
+"field": "input",
+"from": 0.95,
+"to": 1.9,
+"pct": 100.0
+},
+{
+"date": "2026-12-04",
+"id": "sakana/sakana-namazu",
+"name": "Sakana: Sakana Namazu",
+"field": "output",
+"from": 4.0,
+"to": 6.0,
+"pct": 50.0
+},
+{
+"date": "2026-12-04",
+"id": "meta/muse-glimmer-30b",
+"name": "Meta: Muse Glimmer 30B",
+"field": "input",
+"from": 0.25,
+"to": 0.3,
+"pct": 20.0
+},
+{
+"date": "2026-12-04",
+"id": "meta/muse-glimmer-30b",
+"name": "Meta: Muse Glimmer 30B",
+"field": "output",
+"from": 1.1,
+"to": 1.2,
+"pct": 9.1
+},
+{
+"date": "2026-12-04",
+"id": "~deepseek/deepseek-v4-flash-latest",
+"name": "DeepSeek: DeepSeek V4 Flash Latest",
+"field": "input",
+"from": 0.0449,
+"to": 0.0456,
+"pct": 1.6
+},
+{
+"date": "2026-12-04",
+"id": "~deepseek/deepseek-v4-flash-latest",
+"name": "DeepSeek: DeepSeek V4 Flash Latest",
+"field": "output",
+"from": 0.1346,
+"to": 0.27,
+"pct": 100.6
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"field": "input",
+"from": 0.045,
+"to": 0.0458,
+"pct": 1.8
+},
+{
+"date": "2026-12-04",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.114,
+"to": 0.12,
+"pct": 5.3
+},
+{
+"date": "2026-12-04",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.856,
+"to": 0.9,
+"pct": 5.1
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8063,
+"to": 0.8282,
+"pct": 2.7
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5581,
+"to": 1.5358,
+"pct": -1.4
+},
+{
+"date": "2026-12-04",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.081,
+"to": 0.085,
+"pct": 4.9
+},
+{
+"date": "2026-12-04",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.119,
+"to": 0.125,
+"pct": 5.0
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v3.2",
+"name": "DeepSeek: DeepSeek V3.2",
+"field": "input",
+"from": 0.26,
+"to": 0.259,
+"pct": -0.4
+},
+{
+"date": "2026-12-04",
+"id": "deepseek/deepseek-v3.2",
+"name": "DeepSeek: DeepSeek V3.2",
+"field": "output",
+"from": 0.38,
+"to": 0.8,
+"pct": 110.5
+},
+{
+"date": "2026-12-04",
+"id": "tngtech/deepseek-r1t2-chimera",
+"name": "TNG: DeepSeek R1T2 Chimera",
+"field": "added",
+"from": null,
+"to": 2.625
 }
 ]
