@@ -51,9 +51,9 @@
 "amazon/nova-2-lite-v1": {
 "ctx": 1000000,
 "id": "amazon/nova-2-lite-v1",
-"in": 0.3,
+"in": 0.33,
 "name": "Amazon: Nova 2 Lite",
-"out": 2.5
+"out": 2.75
 },
 "amazon/nova-lite-v1": {
 "ctx": 300000,
@@ -82,13 +82,6 @@
 "in": 0.8,
 "name": "Amazon: Nova Pro 1.0",
 "out": 3.2
-},
-"anthracite-org/magnum-v4-72b": {
-"ctx": 32768,
-"id": "anthracite-org/magnum-v4-72b",
-"in": 2.5,
-"name": "Magnum v4 72B",
-"out": 5.0
 },
 "anthropic/claude-fable-5": {
 "ctx": 1000000,
@@ -159,6 +152,27 @@
 "in": 0.05,
 "name": "Anthropic: Claude Haiku 5.5 (batch)",
 "out": 0.25
+},
+"anthropic/claude-mythos-5": {
+"ctx": 1000000,
+"id": "anthropic/claude-mythos-5",
+"in": 10.0,
+"name": "Anthropic: Claude Mythos 5",
+"out": 50.0
+},
+"anthropic/claude-mythos-5.1": {
+"ctx": 1000000,
+"id": "anthropic/claude-mythos-5.1",
+"in": 10.0,
+"name": "Anthropic: Claude Mythos 5.1",
+"out": 50.0
+},
+"anthropic/claude-mythos-5.2": {
+"ctx": 1000000,
+"id": "anthropic/claude-mythos-5.2",
+"in": 8.0,
+"name": "Anthropic: Claude Mythos 5.2",
+"out": 40.0
 },
 "anthropic/claude-opus-4.1": {
 "ctx": 200000,
@@ -429,9 +443,9 @@
 "deepseek/deepseek-v3.2": {
 "ctx": 163840,
 "id": "deepseek/deepseek-v3.2",
-"in": 0.259,
+"in": 0.28,
 "name": "DeepSeek: DeepSeek V3.2",
-"out": 0.8
+"out": 0.42
 },
 "deepseek/deepseek-v3.2-exp": {
 "ctx": 163840,
@@ -471,14 +485,14 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.8282,
+"in": 0.89,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5358
+"out": 1.5069
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro-0813",
-"in": 0.202,
+"in": 0.1307,
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
 "out": 4.4
 },
@@ -821,9 +835,9 @@
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.09,
+"in": 0.0675,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.3
+"out": 0.225
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -861,11 +875,11 @@
 "out": null
 },
 "gryphe/mythomax-l2-13b": {
-"ctx": 8192,
+"ctx": 4096,
 "id": "gryphe/mythomax-l2-13b",
-"in": 0.3,
+"in": 0.08,
 "name": "MythoMax 13B",
-"out": 0.5
+"out": 0.11
 },
 "ibm-granite/granite-4.2-8b": {
 "ctx": 131072,
@@ -950,13 +964,6 @@
 "in": null,
 "name": "LiquidAI: LFM3-1.7B (free)",
 "out": null
-},
-"mancer/weaver": {
-"ctx": 8000,
-"id": "mancer/weaver",
-"in": 0.3,
-"name": "Mancer: Weaver (alpha)",
-"out": 0.5
 },
 "meta-llama/llama-3.1-70b-instruct": {
 "ctx": 131072,
@@ -1304,9 +1311,9 @@
 "moonshotai/kimi-k2.6": {
 "ctx": 262144,
 "id": "moonshotai/kimi-k2.6",
-"in": 0.65,
+"in": 0.95,
 "name": "MoonshotAI: Kimi K2.6",
-"out": 3.41
+"out": 4.0
 },
 "moonshotai/kimi-k2.7-code": {
 "ctx": 262144,
@@ -1320,7 +1327,7 @@
 "id": "moonshotai/kimi-k3",
 "in": 0.192,
 "name": "MoonshotAI: Kimi K3",
-"out": 16.0
+"out": 15.9
 },
 "moonshotai/kimi-k3.1-pro": {
 "ctx": 1048576,
@@ -1798,6 +1805,13 @@
 "name": "OpenAI: GPT-5.5 (batch)",
 "out": 15.0
 },
+"openai/gpt-5.6-cyber": {
+"ctx": 400000,
+"id": "openai/gpt-5.6-cyber",
+"in": 12.5,
+"name": "OpenAI: GPT-5.6 Cyber",
+"out": 75.0
+},
 "openai/gpt-5.6-luna": {
 "ctx": 1050000,
 "id": "openai/gpt-5.6-luna",
@@ -2109,9 +2123,9 @@
 "openai/gpt-oss-120b": {
 "ctx": 131072,
 "id": "openai/gpt-oss-120b",
-"in": 0.03,
+"in": 0.09,
 "name": "OpenAI: gpt-oss-120b",
-"out": 0.187
+"out": 0.36
 },
 "openai/gpt-oss-120b:batch": {
 "ctx": 131072,
@@ -2438,9 +2452,9 @@
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.085,
+"in": 0.083,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.125
+"out": 0.122
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2473,9 +2487,9 @@
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.12,
+"in": 0.095,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.9
+"out": 0.71
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2701,6 +2715,13 @@
 "name": "ScaleDown: Toolcall (free)",
 "out": null
 },
+"stealth/tinsel-alpha": {
+"ctx": 1048576,
+"id": "stealth/tinsel-alpha",
+"in": null,
+"name": "Tinsel Alpha",
+"out": null
+},
 "stepfun/step-3.7-flash": {
 "ctx": 256000,
 "id": "stepfun/step-3.7-flash",
@@ -2746,9 +2767,9 @@
 "tencent/hy4": {
 "ctx": 1048576,
 "id": "tencent/hy4",
-"in": 0.417,
+"in": 0.834,
 "name": "Tencent: Hy4",
-"out": 1.2505
+"out": 2.501
 },
 "tencent/hy4-flash": {
 "ctx": 1048576,
@@ -2833,13 +2854,6 @@
 "in": null,
 "name": "TypeSafe: Jev Router",
 "out": null
-},
-"undi95/remm-slerp-l2-13b": {
-"ctx": 6144,
-"id": "undi95/remm-slerp-l2-13b",
-"in": 0.3,
-"name": "ReMM SLERP 13B",
-"out": 0.5
 },
 "upstage/solar-mini-4-5": {
 "ctx": 524288,
@@ -3152,14 +3166,14 @@
 "~deepseek/deepseek-pro-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-pro-latest",
-"in": 0.202,
+"in": 0.1307,
 "name": "DeepSeek: DeepSeek Pro Latest",
-"out": 0.6059
+"out": 4.4
 },
 "~deepseek/deepseek-v4-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-v4-flash-latest",
-"in": 0.0456,
+"in": 0.0458,
 "name": "DeepSeek: DeepSeek V4 Flash Latest",
 "out": 0.27
 },

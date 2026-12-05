@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -86,6 +86,13 @@
 "ctx": 131072
 },
 {
+"id": "gryphe/mythomax-l2-13b",
+"name": "MythoMax 13B",
+"in": 0.08,
+"out": 0.11,
+"ctx": 4096
+},
+{
 "id": "openai/gpt-oss-20b:batch",
 "name": "OpenAI: gpt-oss-20b (batch)",
 "in": 0.024,
@@ -95,8 +102,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.085,
-"out": 0.125,
+"in": 0.083,
+"out": 0.122,
 "ctx": 262144
 },
 {
@@ -233,13 +240,6 @@
 "ctx": 163840
 },
 {
-"id": "openai/gpt-oss-120b",
-"name": "OpenAI: gpt-oss-120b",
-"in": 0.03,
-"out": 0.187,
-"ctx": 131072
-},
-{
 "id": "liquid/lfm-3-1.7b",
 "name": "LiquidAI: LFM3-1.7B",
 "in": 0.08,
@@ -310,6 +310,13 @@
 "ctx": 65536
 },
 {
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"in": 0.0675,
+"out": 0.225,
+"ctx": 262144
+},
+{
 "id": "inference-net/schematron-v2-small",
 "name": "Inference.net: Schematron V2 Small",
 "in": 0.05,
@@ -375,7 +382,7 @@
 {
 "id": "~deepseek/deepseek-v4-flash-latest",
 "name": "DeepSeek: DeepSeek V4 Flash Latest",
-"in": 0.0456,
+"in": 0.0458,
 "out": 0.27,
 "ctx": 1048576
 },
@@ -434,13 +441,6 @@
 "in": 0.075,
 "out": 0.3,
 "ctx": 1048576
-},
-{
-"id": "google/gemma-4-26b-a4b-it",
-"name": "Google: Gemma 4 26B A4B ",
-"in": 0.09,
-"out": 0.3,
-"ctx": 262144
 },
 {
 "id": "mistralai/mistral-small-2603:batch",
@@ -502,6 +502,13 @@
 "id": "openai/gpt-oss-safeguard-20b",
 "name": "OpenAI: gpt-oss-safeguard-20b",
 "in": 0.17,
+"out": 0.36,
+"ctx": 131072
+},
+{
+"id": "openai/gpt-oss-120b",
+"name": "OpenAI: gpt-oss-120b",
+"in": 0.09,
 "out": 0.36,
 "ctx": 131072
 },
@@ -580,6 +587,13 @@
 "name": "DeepSeek: DeepSeek V3.2 Exp",
 "in": 0.27,
 "out": 0.41,
+"ctx": 163840
+},
+{
+"id": "deepseek/deepseek-v3.2",
+"name": "DeepSeek: DeepSeek V3.2",
+"in": 0.28,
+"out": 0.42,
 "ctx": 163840
 },
 {
@@ -730,27 +744,6 @@
 "ctx": 40960
 },
 {
-"id": "mancer/weaver",
-"name": "Mancer: Weaver (alpha)",
-"in": 0.3,
-"out": 0.5,
-"ctx": 8000
-},
-{
-"id": "undi95/remm-slerp-l2-13b",
-"name": "ReMM SLERP 13B",
-"in": 0.3,
-"out": 0.5,
-"ctx": 6144
-},
-{
-"id": "gryphe/mythomax-l2-13b",
-"name": "MythoMax 13B",
-"in": 0.3,
-"out": 0.5,
-"ctx": 8192
-},
-{
 "id": "tencent/hy3",
 "name": "Tencent: Hy3",
 "in": 0.132,
@@ -842,13 +835,6 @@
 "ctx": 128000
 },
 {
-"id": "~deepseek/deepseek-pro-latest",
-"name": "DeepSeek: DeepSeek Pro Latest",
-"in": 0.202,
-"out": 0.6059,
-"ctx": 1048576
-},
-{
 "id": "openai/gpt-5.4-nano:batch",
 "name": "OpenAI: GPT-5.4 Nano (batch)",
 "in": 0.1,
@@ -875,6 +861,13 @@
 "in": 0.05,
 "out": 0.7,
 "ctx": 128000
+},
+{
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.095,
+"out": 0.71,
+"ctx": 262144
 },
 {
 "id": "meta-llama/llama-3.1-70b-instruct",
@@ -933,13 +926,6 @@
 "ctx": 262144
 },
 {
-"id": "deepseek/deepseek-v3.2",
-"name": "DeepSeek: DeepSeek V3.2",
-"in": 0.259,
-"out": 0.8,
-"ctx": 163840
-},
-{
 "id": "qwen/qwen3-235b-a22b-2507",
 "name": "Qwen: Qwen3 235B A22B Instruct 2507",
 "in": 0.14,
@@ -980,13 +966,6 @@
 "in": 0.3,
 "out": 0.9,
 "ctx": 1048576
-},
-{
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.12,
-"out": 0.9,
-"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.6v",
@@ -1276,13 +1255,6 @@
 "ctx": 256000
 },
 {
-"id": "tencent/hy4",
-"name": "Tencent: Hy4",
-"in": 0.417,
-"out": 1.2505,
-"ctx": 1048576
-},
-{
 "id": "qwen/qwen3.7-plus",
 "name": "Qwen: Qwen3.7 Plus",
 "in": 0.32,
@@ -1369,8 +1341,8 @@
 {
 "id": "deepseek/deepseek-v4-pro",
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.8282,
-"out": 1.5358,
+"in": 0.89,
+"out": 1.5069,
 "ctx": 1048576
 },
 {
@@ -1654,13 +1626,6 @@
 "ctx": 262144
 },
 {
-"id": "amazon/nova-2-lite-v1",
-"name": "Amazon: Nova 2 Lite",
-"in": 0.3,
-"out": 2.5,
-"ctx": 1000000
-},
-{
 "id": "anthropic/claude-haiku-4.5:batch",
 "name": "Anthropic: Claude Haiku 4.5 (batch)",
 "in": 0.5,
@@ -1673,6 +1638,13 @@
 "in": 0.3,
 "out": 2.5,
 "ctx": 32768
+},
+{
+"id": "tencent/hy4",
+"name": "Tencent: Hy4",
+"in": 0.834,
+"out": 2.501,
+"ctx": 1048576
 },
 {
 "id": "tencent/hy4-preview",
@@ -1701,6 +1673,13 @@
 "in": 1.0,
 "out": 2.7,
 "ctx": 1048576
+},
+{
+"id": "amazon/nova-2-lite-v1",
+"name": "Amazon: Nova 2 Lite",
+"in": 0.33,
+"out": 2.75,
+"ctx": 1000000
 },
 {
 "id": "amazon/ergo-1.0",
@@ -1773,13 +1752,6 @@
 "ctx": 300000
 },
 {
-"id": "moonshotai/kimi-k2.6",
-"name": "MoonshotAI: Kimi K2.6",
-"in": 0.65,
-"out": 3.41,
-"ctx": 262144
-},
-{
 "id": "qwen/qwen3.8-max-0902:batch",
 "name": "Qwen: Qwen3.8 Max (0902) (batch)",
 "in": 1.15,
@@ -1841,6 +1813,13 @@
 "in": 1.2,
 "out": 4.0,
 "ctx": 1048576
+},
+{
+"id": "moonshotai/kimi-k2.6",
+"name": "MoonshotAI: Kimi K2.6",
+"in": 0.95,
+"out": 4.0,
+"ctx": 262144
 },
 {
 "id": "z-ai/glm-5v-turbo",
@@ -1934,9 +1913,16 @@
 "ctx": 1048576
 },
 {
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"in": 0.1307,
+"out": 4.4,
+"ctx": 1048576
+},
+{
 "id": "deepseek/deepseek-v4-pro-0813",
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
-"in": 0.202,
+"in": 0.1307,
 "out": 4.4,
 "ctx": 1048576
 },
@@ -2086,13 +2072,6 @@
 "in": 0.625,
 "out": 5.0,
 "ctx": 400000
-},
-{
-"id": "anthracite-org/magnum-v4-72b",
-"name": "Magnum v4 72B",
-"in": 2.5,
-"out": 5.0,
-"ctx": 32768
 },
 {
 "id": "openai/gpt-4o:batch",
@@ -2784,7 +2763,7 @@
 "id": "moonshotai/kimi-k3",
 "name": "MoonshotAI: Kimi K3",
 "in": 0.192,
-"out": 16.0,
+"out": 15.9,
 "ctx": 1048576
 },
 {
@@ -2991,6 +2970,13 @@
 "ctx": 1000000
 },
 {
+"id": "anthropic/claude-mythos-5.2",
+"name": "Anthropic: Claude Mythos 5.2",
+"in": 8.0,
+"out": 40.0,
+"ctx": 1000000
+},
+{
 "id": "~openai/gpt-astra-latest",
 "name": "OpenAI: GPT Astra Latest",
 "in": 8.0,
@@ -3002,6 +2988,20 @@
 "name": "Anthropic: Claude Fable Latest",
 "in": 8.0,
 "out": 40.0,
+"ctx": 1000000
+},
+{
+"id": "anthropic/claude-mythos-5",
+"name": "Anthropic: Claude Mythos 5",
+"in": 10.0,
+"out": 50.0,
+"ctx": 1000000
+},
+{
+"id": "anthropic/claude-mythos-5.1",
+"name": "Anthropic: Claude Mythos 5.1",
+"in": 10.0,
+"out": 50.0,
 "ctx": 1000000
 },
 {
@@ -3045,6 +3045,13 @@
 "in": 30.0,
 "out": 60.0,
 "ctx": 8191
+},
+{
+"id": "openai/gpt-5.6-cyber",
+"name": "OpenAI: GPT-5.6 Cyber",
+"in": 12.5,
+"out": 75.0,
+"ctx": 400000
 },
 {
 "id": "anthropic/claude-opus-4.1",
@@ -3108,6 +3115,13 @@
 "in": 30.0,
 "out": 180.0,
 "ctx": 1050000
+},
+{
+"id": "stealth/tinsel-alpha",
+"name": "Tinsel Alpha",
+"in": null,
+"out": null,
+"ctx": 1048576
 },
 {
 "id": "~recursive/flint-latest:free",
