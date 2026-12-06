@@ -408,9 +408,9 @@
 "deepseek/deepseek-chat": {
 "ctx": 163840,
 "id": "deepseek/deepseek-chat",
-"in": 0.2574,
+"in": 0.32,
 "name": "DeepSeek: DeepSeek V3",
-"out": 1.0287
+"out": 0.89
 },
 "deepseek/deepseek-chat-v3-0324": {
 "ctx": 163840,
@@ -464,9 +464,9 @@
 "deepseek/deepseek-v4-flash-0731": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-flash-0731",
-"in": 0.0458,
+"in": 0.06,
 "name": "DeepSeek: DeepSeek V4 Flash 0731",
-"out": 0.27
+"out": 0.18
 },
 "deepseek/deepseek-v4-flash-0731:batch": {
 "ctx": 1048576,
@@ -1147,13 +1147,6 @@
 "name": "Mistral: Codestral 2508 (batch)",
 "out": 0.45
 },
-"mistralai/devstral-2512": {
-"ctx": 262144,
-"id": "mistralai/devstral-2512",
-"in": 0.4,
-"name": "Mistral: Devstral 2 2512",
-"out": 2.0
-},
 "mistralai/ministral-14b-2512": {
 "ctx": 262144,
 "id": "mistralai/ministral-14b-2512",
@@ -1181,20 +1174,6 @@
 "in": 0.075,
 "name": "Mistral: Ministral 3 8B 2512 (batch)",
 "out": 0.075
-},
-"mistralai/mistral-large": {
-"ctx": 128000,
-"id": "mistralai/mistral-large",
-"in": 2.0,
-"name": "Mistral Large",
-"out": 6.0
-},
-"mistralai/mistral-large-2407": {
-"ctx": 131072,
-"id": "mistralai/mistral-large-2407",
-"in": 2.0,
-"name": "Mistral Large 2407",
-"out": 6.0
 },
 "mistralai/mistral-large-2512": {
 "ctx": 262144,
@@ -1238,13 +1217,6 @@
 "name": "Mistral: Mistral Nemo",
 "out": 0.03
 },
-"mistralai/mistral-saba": {
-"ctx": 32768,
-"id": "mistralai/mistral-saba",
-"in": 0.2,
-"name": "Mistral: Saba",
-"out": 0.6
-},
 "mistralai/mistral-small-24b-instruct-2501": {
 "ctx": 32768,
 "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -1279,13 +1251,6 @@
 "in": 0.075,
 "name": "Mistral: Mistral Small 3.2 24B",
 "out": 0.2
-},
-"mistralai/mixtral-8x22b-instruct": {
-"ctx": 65536,
-"id": "mistralai/mixtral-8x22b-instruct",
-"in": 2.0,
-"name": "Mistral: Mixtral 8x22B Instruct",
-"out": 6.0
 },
 "mistralai/pixtral-large-2502": {
 "ctx": 128000,
@@ -1334,7 +1299,7 @@
 "id": "moonshotai/kimi-k3.1-pro",
 "in": 0.253,
 "name": "MoonshotAI: Kimi K3.1 Pro",
-"out": 8.8
+"out": 8.1
 },
 "moonshotai/kimi-k3.1-pro:batch": {
 "ctx": 1048576,
@@ -1461,27 +1426,6 @@
 "in": null,
 "name": "NVIDIA: Switchyard",
 "out": null
-},
-"openai/gpt-3.5-turbo-0613": {
-"ctx": 4095,
-"id": "openai/gpt-3.5-turbo-0613",
-"in": 1.0,
-"name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-"out": 2.0
-},
-"openai/gpt-3.5-turbo-16k": {
-"ctx": 16385,
-"id": "openai/gpt-3.5-turbo-16k",
-"in": 3.0,
-"name": "OpenAI: GPT-3.5 Turbo 16k",
-"out": 4.0
-},
-"openai/gpt-4": {
-"ctx": 8191,
-"id": "openai/gpt-4",
-"in": 30.0,
-"name": "OpenAI: GPT-4",
-"out": 60.0
 },
 "openai/gpt-4.1": {
 "ctx": 1047576,
@@ -2137,9 +2081,9 @@
 "openai/gpt-oss-20b": {
 "ctx": 131072,
 "id": "openai/gpt-oss-20b",
-"in": 0.17,
+"in": 0.03,
 "name": "OpenAI: gpt-oss-20b",
-"out": 0.36
+"out": 0.13
 },
 "openai/gpt-oss-20b:batch": {
 "ctx": 131072,
@@ -2452,9 +2396,9 @@
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.083,
+"in": 0.085,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.122
+"out": 0.125
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2487,9 +2431,9 @@
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.095,
+"in": 0.12,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.71
+"out": 0.9
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,

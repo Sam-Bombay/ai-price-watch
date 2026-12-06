@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -102,8 +102,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.083,
-"out": 0.122,
+"in": 0.085,
+"out": 0.125,
 "ctx": 262144
 },
 {
@@ -119,6 +119,13 @@
 "in": 0.03,
 "out": 0.13,
 "ctx": 1000000
+},
+{
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"in": 0.03,
+"out": 0.13,
+"ctx": 131072
 },
 {
 "id": "openai/gpt-oss-120b:batch",
@@ -224,6 +231,13 @@
 "in": 0.06,
 "out": 0.18,
 "ctx": 131072
+},
+{
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"in": 0.06,
+"out": 0.18,
+"ctx": 1048576
 },
 {
 "id": "deepseek/deepseek-v4-flash",
@@ -387,13 +401,6 @@
 "ctx": 1048576
 },
 {
-"id": "deepseek/deepseek-v4-flash-0731",
-"name": "DeepSeek: DeepSeek V4 Flash 0731",
-"in": 0.0458,
-"out": 0.27,
-"ctx": 1048576
-},
-{
 "id": "xiaomi/mimo-v2.6-flash",
 "name": "Xiaomi: MiMo-V2.6-Flash",
 "in": 0.14,
@@ -509,13 +516,6 @@
 "id": "openai/gpt-oss-120b",
 "name": "OpenAI: gpt-oss-120b",
 "in": 0.09,
-"out": 0.36,
-"ctx": 131072
-},
-{
-"id": "openai/gpt-oss-20b",
-"name": "OpenAI: gpt-oss-20b",
-"in": 0.17,
 "out": 0.36,
 "ctx": 131072
 },
@@ -807,13 +807,6 @@
 "ctx": 81920
 },
 {
-"id": "mistralai/mistral-saba",
-"name": "Mistral: Saba",
-"in": 0.2,
-"out": 0.6,
-"ctx": 32768
-},
-{
 "id": "cohere/command-r-08-2024",
 "name": "Cohere: Command R (08-2024)",
 "in": 0.15,
@@ -861,13 +854,6 @@
 "in": 0.05,
 "out": 0.7,
 "ctx": 128000
-},
-{
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.095,
-"out": 0.71,
-"ctx": 262144
 },
 {
 "id": "meta-llama/llama-3.1-70b-instruct",
@@ -961,11 +947,25 @@
 "ctx": 524288
 },
 {
+"id": "deepseek/deepseek-chat",
+"name": "DeepSeek: DeepSeek V3",
+"in": 0.32,
+"out": 0.89,
+"ctx": 163840
+},
+{
 "id": "inclusionai/ling-3.1-flash",
 "name": "inclusionAI: Ling 3.1 Flash",
 "in": 0.3,
 "out": 0.9,
 "ctx": 1048576
+},
+{
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.12,
+"out": 0.9,
+"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.6v",
@@ -1106,13 +1106,6 @@
 "in": 0.66,
 "out": 1.0,
 "ctx": 32768
-},
-{
-"id": "deepseek/deepseek-chat",
-"name": "DeepSeek: DeepSeek V3",
-"in": 0.2574,
-"out": 1.0287,
-"ctx": 163840
 },
 {
 "id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -1486,13 +1479,6 @@
 "ctx": 262144
 },
 {
-"id": "mistralai/devstral-2512",
-"name": "Mistral: Devstral 2 2512",
-"in": 0.4,
-"out": 2.0,
-"ctx": 262144
-},
-{
 "id": "openai/gpt-5.1-codex-mini",
 "name": "OpenAI: GPT-5.1-Codex-Mini",
 "in": 0.25,
@@ -1512,13 +1498,6 @@
 "in": 0.25,
 "out": 2.0,
 "ctx": 400000
-},
-{
-"id": "openai/gpt-3.5-turbo-0613",
-"name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-"in": 1.0,
-"out": 2.0,
-"ctx": 4095
 },
 {
 "id": "qwen/qwen3.5-122b-a10b",
@@ -1848,13 +1827,6 @@
 "in": 1.0,
 "out": 4.0,
 "ctx": 1047576
-},
-{
-"id": "openai/gpt-3.5-turbo-16k",
-"name": "OpenAI: GPT-3.5 Turbo 16k",
-"in": 3.0,
-"out": 4.0,
-"ctx": 16385
 },
 {
 "id": "thinkingmachines/inkling",
@@ -2207,27 +2179,6 @@
 "ctx": 1040000
 },
 {
-"id": "mistralai/mistral-large-2407",
-"name": "Mistral Large 2407",
-"in": 2.0,
-"out": 6.0,
-"ctx": 131072
-},
-{
-"id": "mistralai/mixtral-8x22b-instruct",
-"name": "Mistral: Mixtral 8x22B Instruct",
-"in": 2.0,
-"out": 6.0,
-"ctx": 65536
-},
-{
-"id": "mistralai/mistral-large",
-"name": "Mistral Large",
-"in": 2.0,
-"out": 6.0,
-"ctx": 128000
-},
-{
 "id": "openai/gpt-5.2:batch",
 "name": "OpenAI: GPT-5.2 (batch)",
 "in": 0.875,
@@ -2319,6 +2270,13 @@
 "ctx": 128000
 },
 {
+"id": "moonshotai/kimi-k3.1-pro",
+"name": "MoonshotAI: Kimi K3.1 Pro",
+"in": 0.253,
+"out": 8.1,
+"ctx": 1048576
+},
+{
 "id": "~moonshotai/kimi-pro-latest",
 "name": "MoonshotAI: Kimi Pro Latest",
 "in": 0.2403,
@@ -2330,13 +2288,6 @@
 "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
 "in": 4.35,
 "out": 8.7,
-"ctx": 1048576
-},
-{
-"id": "moonshotai/kimi-k3.1-pro",
-"name": "MoonshotAI: Kimi K3.1 Pro",
-"in": 0.253,
-"out": 8.8,
 "ctx": 1048576
 },
 {
@@ -3038,13 +2989,6 @@
 "in": 7.5,
 "out": 60.0,
 "ctx": 400000
-},
-{
-"id": "openai/gpt-4",
-"name": "OpenAI: GPT-4",
-"in": 30.0,
-"out": 60.0,
-"ctx": 8191
 },
 {
 "id": "openai/gpt-5.6-cyber",

@@ -15104,5 +15104,168 @@
 "field": "retired",
 "from": 0.5,
 "to": null
+},
+{
+"date": "2026-12-06",
+"id": "moonshotai/kimi-k3.1-pro",
+"name": "MoonshotAI: Kimi K3.1 Pro",
+"field": "output",
+"from": 8.8,
+"to": 8.1,
+"pct": -8.0
+},
+{
+"date": "2026-12-06",
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"field": "input",
+"from": 0.0458,
+"to": 0.06,
+"pct": 31.0
+},
+{
+"date": "2026-12-06",
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"field": "output",
+"from": 0.27,
+"to": 0.18,
+"pct": -33.3
+},
+{
+"date": "2026-12-06",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.095,
+"to": 0.12,
+"pct": 26.3
+},
+{
+"date": "2026-12-06",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.71,
+"to": 0.9,
+"pct": 26.8
+},
+{
+"date": "2026-12-06",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.083,
+"to": 0.085,
+"pct": 2.4
+},
+{
+"date": "2026-12-06",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.122,
+"to": 0.125,
+"pct": 2.5
+},
+{
+"date": "2026-12-06",
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"field": "input",
+"from": 0.17,
+"to": 0.03,
+"pct": -82.4
+},
+{
+"date": "2026-12-06",
+"id": "openai/gpt-oss-20b",
+"name": "OpenAI: gpt-oss-20b",
+"field": "output",
+"from": 0.36,
+"to": 0.13,
+"pct": -63.9
+},
+{
+"date": "2026-12-06",
+"id": "deepseek/deepseek-chat",
+"name": "DeepSeek: DeepSeek V3",
+"field": "input",
+"from": 0.2574,
+"to": 0.32,
+"pct": 24.3
+},
+{
+"date": "2026-12-06",
+"id": "deepseek/deepseek-chat",
+"name": "DeepSeek: DeepSeek V3",
+"field": "output",
+"from": 1.0287,
+"to": 0.89,
+"pct": -13.5
+},
+{
+"date": "2026-12-06",
+"id": "mistralai/devstral-2512",
+"name": "Mistral: Devstral 2 2512",
+"field": "retired",
+"from": 2.0,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "mistralai/mistral-large",
+"name": "Mistral Large",
+"field": "retired",
+"from": 6.0,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "mistralai/mistral-large-2407",
+"name": "Mistral Large 2407",
+"field": "retired",
+"from": 6.0,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "mistralai/mistral-saba",
+"name": "Mistral: Saba",
+"field": "retired",
+"from": 0.6,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "mistralai/mixtral-8x22b-instruct",
+"name": "Mistral: Mixtral 8x22B Instruct",
+"field": "retired",
+"from": 6.0,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "openai/gpt-3.5-turbo-0613",
+"name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+"field": "retired",
+"from": 2.0,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "openai/gpt-3.5-turbo-16k",
+"name": "OpenAI: GPT-3.5 Turbo 16k",
+"field": "retired",
+"from": 4.0,
+"to": null
+},
+{
+"date": "2026-12-06",
+"id": "openai/gpt-4",
+"name": "OpenAI: GPT-4",
+"field": "retired",
+"from": 60.0,
+"to": null
 }
 ]
