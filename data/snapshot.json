@@ -321,12 +321,12 @@
 "name": "Anthropic: Claude Sonnet 5 (batch)",
 "out": 5.0
 },
-"baidu/ernie-5.5-flash-preview:free": {
+"baidu/ernie-5.5-flash-preview": {
 "ctx": 1024000,
-"id": "baidu/ernie-5.5-flash-preview:free",
-"in": null,
-"name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-"out": null
+"id": "baidu/ernie-5.5-flash-preview",
+"in": 0.28,
+"name": "Baidu: ERNIE-5.5-Flash-Preview",
+"out": 1.13
 },
 "baidu/ernie-light-dt-1.0-intl": {
 "ctx": 1024000,
@@ -485,14 +485,14 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.89,
+"in": 0.8181,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5069
+"out": 1.5428
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro-0813",
-"in": 0.1307,
+"in": 0.1948,
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
 "out": 4.4
 },
@@ -823,7 +823,7 @@
 "id": "google/gemma-3-27b-it",
 "in": 0.08,
 "name": "Google: Gemma 3 27B",
-"out": 0.45
+"out": 0.16
 },
 "google/gemma-3-4b-it": {
 "ctx": 131072,
@@ -835,9 +835,9 @@
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.0675,
+"in": 0.09,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.225
+"out": 0.27
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -919,9 +919,9 @@
 "inclusionai/lingsante-3.1-air-vl": {
 "ctx": 131072,
 "id": "inclusionai/lingsante-3.1-air-vl",
-"in": 0.06,
+"in": 0.12,
 "name": "inclusionAI: LingSante 3.1 Air VL",
-"out": 0.18
+"out": 0.36
 },
 "inference-net/schematron-v2-small": {
 "ctx": 128000,
@@ -2396,9 +2396,9 @@
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.085,
+"in": 0.083,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.125
+"out": 0.122
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2426,14 +2426,14 @@
 "id": "qwen/qwen3.6-27b",
 "in": 0.25,
 "name": "Qwen: Qwen3.6 27B",
-"out": 2.0
+"out": 2.43
 },
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.12,
+"in": 0.111,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.9
+"out": 0.835
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2900,9 +2900,9 @@
 "xiaomi/mimo-v2.6-flash-mopd": {
 "ctx": 1048576,
 "id": "xiaomi/mimo-v2.6-flash-mopd",
-"in": 0.25,
+"in": 0.5,
 "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-"out": 0.5
+"out": 1.0
 },
 "xiaomi/mimo-v2.6-pro": {
 "ctx": 1048576,
@@ -3005,9 +3005,9 @@
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3-flash",
-"in": 0.15,
+"in": 0.0356,
 "name": "Z.ai: GLM 5.3 Flash",
-"out": 0.5
+"out": 0.0815
 },
 "z-ai/glm-5.3-flash:batch": {
 "ctx": 1048576,
@@ -3110,7 +3110,7 @@
 "~deepseek/deepseek-pro-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-pro-latest",
-"in": 0.1307,
+"in": 0.1948,
 "name": "DeepSeek: DeepSeek Pro Latest",
 "out": 4.4
 },

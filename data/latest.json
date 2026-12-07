@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -65,6 +65,13 @@
 "ctx": 1048576
 },
 {
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"in": 0.0356,
+"out": 0.0815,
+"ctx": 1048576
+},
+{
 "id": "rekaai/reka-edge",
 "name": "Reka Edge",
 "in": 0.1,
@@ -102,8 +109,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.085,
-"out": 0.125,
+"in": 0.083,
+"out": 0.122,
 "ctx": 262144
 },
 {
@@ -212,18 +219,18 @@
 "ctx": 262144
 },
 {
+"id": "google/gemma-3-27b-it",
+"name": "Google: Gemma 3 27B",
+"in": 0.08,
+"out": 0.16,
+"ctx": 131072
+},
+{
 "id": "tencent/hy-mt2-1.8b",
 "name": "Tencent: Hy-MT2-1.8B",
 "in": 0.044,
 "out": 0.177,
 "ctx": 8192
-},
-{
-"id": "inclusionai/lingsante-3.1-air-vl",
-"name": "inclusionAI: LingSante 3.1 Air VL",
-"in": 0.06,
-"out": 0.18,
-"ctx": 131072
 },
 {
 "id": "inclusionai/ling-3.0-flash-vl",
@@ -324,13 +331,6 @@
 "ctx": 65536
 },
 {
-"id": "google/gemma-4-26b-a4b-it",
-"name": "Google: Gemma 4 26B A4B ",
-"in": 0.0675,
-"out": 0.225,
-"ctx": 262144
-},
-{
 "id": "inference-net/schematron-v2-small",
 "name": "Inference.net: Schematron V2 Small",
 "in": 0.05,
@@ -399,6 +399,13 @@
 "in": 0.0458,
 "out": 0.27,
 "ctx": 1048576
+},
+{
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"in": 0.09,
+"out": 0.27,
+"ctx": 262144
 },
 {
 "id": "xiaomi/mimo-v2.6-flash",
@@ -497,6 +504,13 @@
 "in": 0.06,
 "out": 0.36,
 "ctx": 1048576
+},
+{
+"id": "inclusionai/lingsante-3.1-air-vl",
+"name": "inclusionAI: LingSante 3.1 Air VL",
+"in": 0.12,
+"out": 0.36,
+"ctx": 131072
 },
 {
 "id": "upstage/solar-pro-4-contributor",
@@ -604,13 +618,6 @@
 "ctx": 256000
 },
 {
-"id": "google/gemma-3-27b-it",
-"name": "Google: Gemma 3 27B",
-"in": 0.08,
-"out": 0.45,
-"ctx": 131072
-},
-{
 "id": "nvidia/nemotron-3.5-super-vl",
 "name": "NVIDIA: Nemotron 3.5 Super VL",
 "in": 0.15,
@@ -636,13 +643,6 @@
 "name": "DeepSeek: DeepSeek V4.1 Flash",
 "in": 0.0503,
 "out": 0.48,
-"ctx": 1048576
-},
-{
-"id": "xiaomi/mimo-v2.6-flash-mopd",
-"name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-"in": 0.25,
-"out": 0.5,
 "ctx": 1048576
 },
 {
@@ -705,13 +705,6 @@
 "id": "~z-ai/glm-flash-latest:tee",
 "name": "Z.ai: GLM Flash Latest (TEE)",
 "in": 0.08,
-"out": 0.5,
-"ctx": 1048576
-},
-{
-"id": "z-ai/glm-5.3-flash",
-"name": "Z.ai: GLM 5.3 Flash",
-"in": 0.15,
 "out": 0.5,
 "ctx": 1048576
 },
@@ -933,6 +926,13 @@
 "ctx": 32768
 },
 {
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.111,
+"out": 0.835,
+"ctx": 262144
+},
+{
 "id": "xiaomi/mimo-v2.6-pro",
 "name": "Xiaomi: MiMo-V2.6-Pro",
 "in": 0.435,
@@ -959,13 +959,6 @@
 "in": 0.3,
 "out": 0.9,
 "ctx": 1048576
-},
-{
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.12,
-"out": 0.9,
-"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.6v",
@@ -1036,6 +1029,13 @@
 "in": 0.5,
 "out": 1.0,
 "ctx": 262144
+},
+{
+"id": "xiaomi/mimo-v2.6-flash-mopd",
+"name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+"in": 0.5,
+"out": 1.0,
+"ctx": 1048576
 },
 {
 "id": "reflection/beam-1.0-501b-a23b",
@@ -1127,6 +1127,13 @@
 "in": 0.1875,
 "out": 1.125,
 "ctx": 1000000
+},
+{
+"id": "baidu/ernie-5.5-flash-preview",
+"name": "Baidu: ERNIE-5.5-Flash-Preview",
+"in": 0.28,
+"out": 1.13,
+"ctx": 1024000
 },
 {
 "id": "stepfun/step-3.7-flash",
@@ -1334,8 +1341,8 @@
 {
 "id": "deepseek/deepseek-v4-pro",
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.89,
-"out": 1.5069,
+"in": 0.8181,
+"out": 1.5428,
 "ctx": 1048576
 },
 {
@@ -1465,13 +1472,6 @@
 "ctx": 1000000
 },
 {
-"id": "qwen/qwen3.6-27b",
-"name": "Qwen: Qwen3.6 27B",
-"in": 0.25,
-"out": 2.0,
-"ctx": 262144
-},
-{
 "id": "bytedance-seed/seed-2.0-lite",
 "name": "ByteDance Seed: Seed-2.0-Lite",
 "in": 0.25,
@@ -1547,6 +1547,13 @@
 "in": 0.6,
 "out": 2.4,
 "ctx": 128000
+},
+{
+"id": "qwen/qwen3.6-27b",
+"name": "Qwen: Qwen3.6 27B",
+"in": 0.25,
+"out": 2.43,
+"ctx": 262144
 },
 {
 "id": "openai/gpt-6.1-terra-pro:batch",
@@ -1887,14 +1894,14 @@
 {
 "id": "~deepseek/deepseek-pro-latest",
 "name": "DeepSeek: DeepSeek Pro Latest",
-"in": 0.1307,
+"in": 0.1948,
 "out": 4.4,
 "ctx": 1048576
 },
 {
 "id": "deepseek/deepseek-v4-pro-0813",
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
-"in": 0.1307,
+"in": 0.1948,
 "out": 4.4,
 "ctx": 1048576
 },
@@ -3087,13 +3094,6 @@
 "in": null,
 "out": null,
 "ctx": 1000000
-},
-{
-"id": "baidu/ernie-5.5-flash-preview:free",
-"name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-"in": null,
-"out": null,
-"ctx": 1024000
 },
 {
 "id": "liquid/lfm-3-1.7b:free",
