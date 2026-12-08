@@ -15750,5 +15750,68 @@
 "field": "retired",
 "from": 12.5,
 "to": null
+},
+{
+"date": "2026-12-08",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "input",
+"from": 0.1401,
+"to": 0.1399,
+"pct": -0.1
+},
+{
+"date": "2026-12-08",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "output",
+"from": 4.4,
+"to": 0.4198,
+"pct": -90.5
+},
+{
+"date": "2026-12-08",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.12,
+"to": 0.115,
+"pct": -4.2
+},
+{
+"date": "2026-12-08",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.9,
+"to": 0.864,
+"pct": -4.0
+},
+{
+"date": "2026-12-08",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8181,
+"to": 0.808,
+"pct": -1.2
+},
+{
+"date": "2026-12-08",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.083,
+"to": 0.085,
+"pct": 2.4
+},
+{
+"date": "2026-12-08",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.122,
+"to": 0.125,
+"pct": 2.5
 }
 ]
