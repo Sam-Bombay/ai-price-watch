@@ -1,0 +1,33 @@
+{
+ "as_of": "2026-12-08",
+ "window": [
+  "2026-10-08",
+  "2026-12-08"
+ ],
+ "models_tracked": 472,
+ "changes_logged": 1788,
+ "price_moves": 1511,
+ "listed": 141,
+ "retired": 136,
+ "fixed_panel": 345,
+ "panel_cuts": 35,
+ "panel_rises": 40,
+ "panel_flat": 270,
+ "median_pct": 0.0,
+ "mean_pct": 6.5,
+ "share_changed": 21.7,
+ "agentic_median_old": 1310.4,
+ "agentic_median_new": 1392.0,
+ "agentic_median_pct": 6.2,
+ "roundtrips": 70,
+ "workload": {
+  "runs_per_day": 200,
+  "turns": 20,
+  "in_m": 2208.0,
+  "out_m": 96.0
+ },
+ "ids_moved": 122,
+ "top10_share": 40.8,
+ "agentic_floor_old": 35.07,
+ "agentic_floor_new": 52.42
+}

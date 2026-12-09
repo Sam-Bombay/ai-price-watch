@@ -5,8 +5,28 @@
     <link>https://ai-price-watch-beta.vercel.app</link>
     <description>What every AI model costs per million tokens, and what moved today. Feeds an AI cost audit: I track the prices, you keep 70% of what I cut.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 26 Nov 2026 07:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:30:00 +0000</lastBuildDate>
     <atom:link href="https://ai-price-watch-beta.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Thirty-five moves in one day, and the rises outnumber the cuts over a fortnight</title>
+      <link>https://ai-price-watch-beta.vercel.app/#brief-2026-12-08</link>
+      <guid isPermaLink="false">ai-price-watch-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 +0000</pubDate>
+      <description><![CDATA[<p><strong>Thinking Machines cut Inkling 2 Mini 58.7% within three weeks of launch</strong> — input
+      <b>$0.0600 → $0.0248</b>, output <b>$0.2400 → $0.0990</b> per million tokens. <b>Gemma 4 26B A4B
+      input halved to $0.0445</b> and <b>Nemotron 3 Ultra input halved to $0.2500</b>; <b>Qwen3.7 Plus
+      fell 31%</b> on both fields.</p>
+    <p><strong>The same catalogue moved the other way.</strong> <b>DeepSeek V4 Flash 0731 output
+      $0.18 → $0.27 (+50.0%)</b>, <b>GLM Flash input +12.1%</b>, and <b>GPT-5.6 Sol $5 → $5.50 in,
+      $30 → $33 out (+10%)</b>. <b>35 changes today across 472 models: 25 price moves, 18 cuts against
+      7 rises, 9 new listings, 1 retirement (Nova Premier 1.0).</b></p>
+    <p><strong>Over the fourteen days to today: 276 price moves — 129 cuts against 147 rises.</strong>
+      <b>1,781 changes are logged</b> and every one is dated, in <a href="/cost-index">the index</a> and
+      in <a href="/digest/">a page per day</a>. A routing table set before this fortnight is wrong in both
+      directions at once: it overpays on the models that fell and it is inside a trap on the ones that
+      rose.</p>
+    <p class="brief-f"><a href="/digest/">Every day's moves, on its own dated page →</a></p>]]></description>
+    </item>
     <item>
       <title>The 80% cut lasted 48 hours: one line, four times the price</title>
       <link>https://ai-price-watch-beta.vercel.app/#brief-2026-11-26</link>
@@ -84,32 +104,8 @@
       events</b> since 8 October. The two arguments that used to compete — cheaper, or private — now point
       at the same route on the same day, which is the first time this log has been able to say that with
       numbers behind it.</p>
-    <p class="brief-f"><a href="/datapath/">Which provider actually serves your model — 454 models, live route table →</a></p>]]></description>
-    </item>
-    <item>
-      <title>Open weights took the price floor and the laptop in the same week</title>
-      <link>https://ai-price-watch-beta.vercel.app/#brief-2026-11-21</link>
-      <guid isPermaLink="false">ai-price-watch-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 07:30:00 +0000</pubDate>
-      <description><![CDATA[<p><strong>Thinking Machines put Inkling 2 Mini into the catalogue at $0.10 in / $0.40 out with a 1M
-      context</strong> — <b>30x under Gemini 4 Neon's input price, 37x under its output price</b> — one day
-      after shipping it as open weights with a <b>~20GB footprint that runs on a laptop</b>. The launch
-      thread took <b>1,167 points</b> on Hacker News on 20 November. Priced at <b>100M input and 20M
-      output tokens a month</b>, that is <b>$600.00 on Neon against $18.00 on Inkling 2 Mini per token,
-      or power only on hardware a company already owns</b> — <b>$7,200.00 a year against $216.00</b>. The
-      same arithmetic, with your own volumes in it, is at <a href="/laptop">the laptop calculator</a>.</p>
-    <p><strong>The floor moved the same morning.</strong> <b>DeepSeek V4.1 Flash input $0.30 → $0.0498 and
-      output $1.20 → $0.1992 (-83.4%)</b>; <b>Qwen3 Coder 30B A3B cut 53.3%</b> to $0.07 / $0.28;
-      <b>DeepSeek V4 Flash Vision Exp down 51%</b>; <b>Gemma 4 26B A4B down 25%</b>. Against those,
-      <b>MiniMax M2.7 input $0.21 → $0.60 (+185.7%)</b> and output <b>$0.84 → $1.80 (+114.3%)</b>, and
-      <b>Gemma 3 27B output rebounded $0.16 → $0.45 (+181.3%)</b> — two models re-quoted upward in the
-      same catalogue that cut four. <b>26 changes today across 476 models: 21 price moves, 16 cuts against
-      5 rises, 2 new models, 3 retirements.</b></p>
-    <p><strong>Over the fourteen days to today: 348 price moves — 198 cuts against 150 rises.</strong>
-      <b>1,349 changes are logged</b> and every one is dated in <a href="/cost-index">the index</a>. A
-      routing table set before this fortnight is now wrong in both directions at once: it overpays on the
-      models that fell and it is inside a trap on the ones that rose.</p>
-    <p class="brief-f"><a href="/laptop">What your token volume costs on a laptop you already own →</a></p>]]></description>
+    <p class="brief-f"><a href="/datapath/">Which provider actually serves your model — 454 models, live route table →</a></p>
+    <p class="brief-f"><a href="/zdr/">The retention route swap — 61 models carry a named route, 41 clear at no extra cost →</a></p>]]></description>
     </item>
     <item>
       <title>A frontier launch at a premium, and a floor that fell 70% the same morning</title>

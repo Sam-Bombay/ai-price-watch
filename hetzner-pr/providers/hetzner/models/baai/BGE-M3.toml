@@ -1,0 +1,36 @@
+# Hetzner Inference API (https://inference.hetzner.com/v1), embeddings endpoint /v1/embeddings.
+# Listed on the Inference API page (https://www.hetzner.com/ai/inference-api/, accessed 2026-12-01) as "BGE M3",
+#   0.57B parameters, 8,192-token context, embeddings output, OpenAI-compatible. Request/response shape has not
+#   been probed with a key; the OpenAI embeddings shape is what Hetzner documents.
+# Pricing published 2026-12-01: input EUR 0.0100 per million tokens, output free (EUR 0.0000).
+#   Converted at 1 EUR = 1.089013 USD (open.er-api.com, 2026-12-01 00:02 UTC).
+schema = 2
+type = "embedding"
+name = "BGE M3"
+base_model = "baai/bge-m3"
+description = "BAAI's multilingual embedding model (100+ languages, 8,192-token input) for retrieval, clustering and RAG"
+family = "bge"
+open_weights = true
+release_date = "2024-01-30"
+
+[modalities]
+input = ["text"]
+output = ["text"]
+
+[capabilities]
+tools = { supported = false }
+reasoning = { supported = false }
+temperature = false
+
+[limit]
+context = 8_192
+output = 1_024
+
+[api.embeddings]
+sdk = { opencodeai = "@opencode/ai/providers/openai-compatible/embeddings" }
+
+[cost.text.input]
+price = 0.010890
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,36 @@
+# Hetzner Inference API (https://inference.hetzner.com/v1, OpenAI Chat Completions).
+# Verified against GET /v1/models with an API key (2026-11-11): id "zai-org/GLM-5.3-Flash"
+#   (alias "z-ai/glm-5.3-flash" points to the same deployment), max_model_len 1048576.
+# Probed with an API key (2026-11-12): image input (image_url), tool calling, json_object and
+#   strict json_schema response formats, reasoning output and reasoning_effort all accepted.
+#   Only PNG input was tested; JPEG and PNG are listed as in the base model.
+# Pricing published by Hetzner on the Inference API page (accessed 2026-12-01):
+# https://www.hetzner.com/ai/inference-api/ — prices are quoted in EUR, excl. VAT, per million tokens;
+# converted here at 1 EUR = 1.089013 USD (open.er-api.com, 2026-12-01 00:02 UTC).
+# Source values: input EUR 0.1000, cached input EUR 0.0250, output EUR 0.4000.
+# Hetzner bills per inference token with a per-token spending cap (default EUR 10); no subscription fee.
+# Reasoning (2026-11-13): responses carry it in `reasoning`; prior turns' `reasoning_content` (and `reasoning`) are read back
+#   from the message history (prompt_tokens 30 -> 611 with a ~580-token reasoning text).
+schema = 2
+base_model = "zhipuai/glm-5.3-flash"
+
+[modalities]
+input = ["text", "image/jpeg", "image/png"]
+output = ["text"]
+
+[capabilities]
+structured_output = true
+reasoning = { supported = true, effort = ["low", "high", "max"] }
+
+[limit]
+context = 1_048_576
+
+[api.chat-completions]
+compatibility = { reasoning_field = "reasoning_content" }
+
+[cost.text.input]
+price = 0.108901
+cache = { read = 0.027225 }
+
+[cost.text.output]
+price = 0.435605

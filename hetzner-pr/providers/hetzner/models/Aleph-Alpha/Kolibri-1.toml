@@ -1,0 +1,30 @@
+# Hetzner Inference API (https://inference.hetzner.com/v1, OpenAI Chat Completions).
+# Verified against GET /v1/models with an API key (2026-11-11): id "Aleph-Alpha/Kolibri-1",
+#   max_model_len 262144. Hetzner serves the native 262,144-token context, not the 1M extrapolation.
+# Probed with an API key (2026-11-12): tool calling, json_object and strict json_schema response
+#   formats, reasoning output and reasoning_effort all accepted; image input is rejected (text only).
+# Pricing published by Hetzner on the Inference API page (accessed 2026-12-01):
+# https://www.hetzner.com/ai/inference-api/ — prices are quoted in EUR, excl. VAT, per million tokens;
+# converted here at 1 EUR = 1.089013 USD (open.er-api.com, 2026-12-01 00:02 UTC).
+# Source values: input EUR 0.0700, cached input EUR 0.0180, output EUR 0.2800.
+# Hetzner bills per inference token with a per-token spending cap (default EUR 10); no subscription fee.
+# limit.output = the deployment's shared prompt+output window (max_model_len 262144); no separate output cap is set.
+# Reasoning (2026-11-13): responses carry it in `reasoning`; prior turns' reasoning is not read back from the history
+#   (prompt_tokens unchanged with `reasoning_content` or `reasoning`), so no reasoning_field is declared.
+schema = 2
+base_model = "aleph-alpha/kolibri-1"
+
+[capabilities]
+structured_output = true
+reasoning = { supported = true, effort = ["none", "low", "medium", "high"] }
+
+[limit]
+context = 262_144
+output = 262_144
+
+[cost.text.input]
+price = 0.076231
+cache = { read = 0.019602 }
+
+[cost.text.output]
+price = 0.304924

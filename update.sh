@@ -65,6 +65,10 @@ echo "logged changes: $(echo "$OUT" | head -1)"
 # refresh the RSS feed from the briefs, so the feed is never staler than the page
 "$PY" ./gen_feed.py >/dev/null 2>&1 || echo "feed generation failed"
 
+# one dated page per day of the log — each one citable on its own URL, so a buyer, a
+# journalist or an agent crawling "what changed on this date" has a stable address.
+"$PY" ./build_digest.py >/dev/null 2>&1 || echo "digest build failed"
+
 # third home: the log as a citable public dataset (Hugging Face). Distribution without
 # asking anyone to click: analysts, newsletter writers and tooling authors can cite and
 # re-publish it, and every citation points back at the funnel.
@@ -83,3 +87,6 @@ $LINES
 
 Full log: https://ai-price-watch-beta.vercel.app" >/dev/null 2>&1 && echo "pinged (${COUNT} big cuts)"
 fi
+
+# daily model-file watch: read the chat template of every GGUF repo published this week
+"$PY" ./gguf_watch.py >> data/runs.log 2>&1 || echo "gguf watch failed"

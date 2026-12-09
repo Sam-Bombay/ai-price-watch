@@ -1451,3 +1451,339 @@ date,model_id,model_name,field,price_from,price_to,pct_change
 2026-11-26,z-ai/glm-4.5-air,Z.ai: GLM 4.5 Air,input,0.13,0.2,53.8
 2026-11-26,z-ai/glm-4.5-air,Z.ai: GLM 4.5 Air,output,0.85,1.1,29.4
 2026-11-26,inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,added,,0.18,
+2026-11-27,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.111,0.0999,-10.0
+2026-11-27,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,output,4.44,5.0,12.6
+2026-11-27,deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,input,0.44,0.2156,-51.0
+2026-11-27,deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,output,1.32,0.6468,-51.0
+2026-11-27,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8249,0.786,-4.7
+2026-11-27,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5381,1.5712,2.2
+2026-11-27,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.111,0.0999,-10.0
+2026-11-27,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,output,4.44,5.0,12.6
+2026-11-27,google/gemma-3-27b-it,Google: Gemma 3 27B,output,0.45,0.16,-64.4
+2026-11-27,google/gemma-3-4b-it,Google: Gemma 3 4B,input,0.04,0.05,25.0
+2026-11-27,google/gemma-3-4b-it,Google: Gemma 3 4B,output,0.05,0.1,100.0
+2026-11-27,meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,input,0.71,0.59,-16.9
+2026-11-27,meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,output,0.71,0.79,11.3
+2026-11-27,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,input,0.35,0.3,-14.3
+2026-11-27,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,output,1.5,1.2,-20.0
+2026-11-27,moonshotai/kimi-k2,MoonshotAI: Kimi K2 0711,added,,2.3,
+2026-11-27,moonshotai/kimi-k2-0905,MoonshotAI: Kimi K2 0905,added,,2.5,
+2026-11-27,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,input,0.5,0.6,20.0
+2026-11-27,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,output,2.5,3.0,20.0
+2026-11-27,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,input,0.075,0.06,-20.0
+2026-11-27,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,output,0.3,0.24,-20.0
+2026-11-27,inclusionai/ling-3.2-flash,inclusionAI: Ling 3.2 Flash,added,,0.9,
+2026-11-27,inclusionai/ling-3.2-flash:free,inclusionAI: Ling 3.2 Flash (free),retired,,,
+2026-11-28,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,output,0.3,0.27,-10.0
+2026-11-28,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.786,0.89,13.2
+2026-11-28,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5712,1.5069,-4.1
+2026-11-28,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,input,0.0507,0.051,0.6
+2026-11-28,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,output,0.2028,0.567,179.6
+2026-11-28,deepseek/deepseek-r1-0528,DeepSeek: R1 0528,input,0.571,0.5,-12.4
+2026-11-28,deepseek/deepseek-r1-0528,DeepSeek: R1 0528,output,2.286,2.18,-4.6
+2026-11-28,google/gemma-3-4b-it,Google: Gemma 3 4B,input,0.05,0.04,-20.0
+2026-11-28,google/gemma-3-4b-it,Google: Gemma 3 4B,output,0.1,0.05,-50.0
+2026-11-28,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,input,0.09,0.0675,-25.0
+2026-11-28,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,output,0.3,0.225,-25.0
+2026-11-28,~moonshotai/kimi-latest,MoonshotAI: Kimi Latest,input,0.1824,0.1453,-20.3
+2026-11-28,~moonshotai/kimi-latest,MoonshotAI: Kimi Latest,output,11.0055,12.2894,11.7
+2026-11-28,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,input,0.07,0.05,-28.6
+2026-11-28,nvidia/nemotron-3.5-super-vl,NVIDIA: Nemotron 3.5 Super VL,output,0.47,0.45,-4.3
+2026-11-28,qwen/qwen3-235b-a22b-thinking-2507,Qwen: Qwen3 235B A22B Thinking 2507,retired,3.5,,
+2026-11-28,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.1,0.085,-15.0
+2026-11-28,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.25,0.125,-50.0
+2026-11-28,thinkingmachines/inkling-2-small,Thinking Machines: Inkling 2 Small,input,0.3,0.15,-50.0
+2026-11-28,thinkingmachines/inkling-2-small,Thinking Machines: Inkling 2 Small,output,1.0,0.5,-50.0
+2026-11-28,z-ai/glm-5.2,Z.ai: GLM 5.2,input,0.62,0.007,-98.9
+2026-11-28,z-ai/glm-5.2,Z.ai: GLM 5.2,output,2.42,6.8,181.0
+2026-11-29,moonshotai/kimi-k2,MoonshotAI: Kimi K2 0711,retired,2.3,,
+2026-11-29,moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,input,0.2403,0.253,5.3
+2026-11-29,moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,output,8.4023,8.8,4.7
+2026-11-29,nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,output,2.2,2.15,-2.3
+2026-11-29,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,input,0.03,0.075,150.0
+2026-11-29,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,output,0.13,0.3,130.8
+2026-11-29,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.085,0.078,-8.2
+2026-11-29,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.125,0.114,-8.8
+2026-11-30,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.89,0.8214,-7.7
+2026-11-30,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5069,1.5546,3.2
+2026-11-30,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,input,0.0675,0.09,33.3
+2026-11-30,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,output,0.225,0.3,33.3
+2026-11-30,moonshotai/kimi-k2.7-code,MoonshotAI: Kimi K2.7 Code,input,0.6,0.63,5.0
+2026-11-30,moonshotai/kimi-k2.7-code,MoonshotAI: Kimi K2.7 Code,output,3.0,3.5,16.7
+2026-11-30,~moonshotai/kimi-pro-latest,MoonshotAI: Kimi Pro Latest,added,,8.1523,
+2026-11-30,nvidia/nemotron-3.5-content-safety,NVIDIA: Nemotron 3.5 Content Safety,retired,0.2,,
+2026-11-30,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,input,0.05,0.07,40.0
+2026-11-30,nex-agi/nex-n2.5-mini,Nex AGI: Nex-N2.5-Mini,retired,0.1,,
+2026-11-30,nex-agi/nex-n2.5-pro,Nex AGI: Nex-N2.5-Pro,retired,0.25,,
+2026-11-30,nex-agi/nex-n2.6,Nex AGI: Nex-N2.6,retired,0.4,,
+2026-11-30,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.078,0.085,9.0
+2026-11-30,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.114,0.125,9.6
+2026-11-30,z-ai/glm-4.7,Z.ai: GLM 4.7,input,0.6,0.4,-33.3
+2026-11-30,z-ai/glm-4.7,Z.ai: GLM 4.7,output,2.2,1.75,-20.5
+2026-11-30,z-ai/glm-5.2:batch,Z.ai: GLM 5.2 (batch),retired,0.989,,
+2026-11-30,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,input,0.15,0.0356,-76.3
+2026-11-30,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,output,0.5,0.0815,-83.7
+2026-11-30,~z-ai/glm-latest,Z.ai: GLM Latest,input,0.0699,0.0698,-0.1
+2026-11-30,~z-ai/glm-latest,Z.ai: GLM Latest,output,1.4,1.32,-5.7
+2026-11-30,inclusionai/ling-3.0-tiny,inclusionAI: Ling 3.0 Tiny,retired,0.045,,
+2026-12-01,anthropic/claude-sonnet-4.5:batch,Anthropic: Claude Sonnet 4.5 (batch),retired,7.5,,
+2026-12-01,~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,input,0.036,0.02,-44.4
+2026-12-01,~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,output,0.5,0.2,-60.0
+2026-12-01,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,output,5.0,4.4,-12.0
+2026-12-01,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,input,0.0453,0.0456,0.7
+2026-12-01,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,output,0.136,0.27,98.5
+2026-12-01,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8214,0.8349,1.6
+2026-12-01,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5546,1.5369,-1.1
+2026-12-01,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.0999,0.111,11.1
+2026-12-01,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,output,5.0,4.3,-14.0
+2026-12-01,deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,input,0.15,0.02,-86.7
+2026-12-01,deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,output,0.6,0.2,-66.7
+2026-12-01,google/gemini-2.5-flash,Google: Gemini 2.5 Flash,retired,2.5,,
+2026-12-01,google/gemini-2.5-pro,Google: Gemini 2.5 Pro,retired,10.0,,
+2026-12-01,google/gemini-4-argon,Google: Gemini 4 Argon,input,2.0,4.0,100.0
+2026-12-01,google/gemini-4-argon,Google: Gemini 4 Argon,output,10.0,20.0,100.0
+2026-12-01,google/gemini-4-argon:batch,Google: Gemini 4 Argon (batch),input,1.0,2.0,100.0
+2026-12-01,google/gemini-4-argon:batch,Google: Gemini 4 Argon (batch),output,5.0,10.0,100.0
+2026-12-01,google/gemini-4-carbon,Google: Gemini 4 Carbon,input,2.0,4.0,100.0
+2026-12-01,google/gemini-4-carbon,Google: Gemini 4 Carbon,output,10.0,20.0,100.0
+2026-12-01,google/gemini-4-carbon:batch,Google: Gemini 4 Carbon (batch),input,1.0,2.0,100.0
+2026-12-01,google/gemini-4-carbon:batch,Google: Gemini 4 Carbon (batch),output,5.0,10.0,100.0
+2026-12-01,~google/gemini-carbon-latest,Google: Gemini Carbon Latest,added,,20.0,
+2026-12-01,~google/gemini-hydrogen-latest,Google: Gemini Hydrogen Latest,added,,7.5,
+2026-12-01,~google/gemini-neon-latest,Google: Gemini Neon Latest,added,,15.0,
+2026-12-01,~google/gemini-pro-latest,Google: Gemini Pro Latest,input,2.0,4.0,100.0
+2026-12-01,~google/gemini-pro-latest,Google: Gemini Pro Latest,output,10.0,20.0,100.0
+2026-12-01,google/gemma-3-27b-it,Google: Gemma 3 27B,output,0.16,0.45,181.3
+2026-12-01,google/gemma-3-4b-it,Google: Gemma 3 4B,input,0.04,0.05,25.0
+2026-12-01,google/gemma-3-4b-it,Google: Gemma 3 4B,output,0.05,0.1,100.0
+2026-12-01,moondream/moondream3-preview,Moondream: Moondream 3 Preview,retired,2.5,,
+2026-12-01,moondream/moondream3.1-9b-a2b,Moondream: Moondream 3.1,retired,2.5,,
+2026-12-01,nvidia/nemotron-3.5-super-vl,NVIDIA: Nemotron 3.5 Super VL,output,0.45,0.47,4.4
+2026-12-01,openai/gpt-5-image-mini,OpenAI: GPT-5 Image Mini,retired,2.0,,
+2026-12-01,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,input,4.0,5.0,25.0
+2026-12-01,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,output,20.0,30.0,50.0
+2026-12-01,openai/gpt-5.6-sol:batch,OpenAI: GPT-5.6 Sol (batch),input,2.0,2.5,25.0
+2026-12-01,openai/gpt-5.6-sol:batch,OpenAI: GPT-5.6 Sol (batch),output,10.0,15.0,50.0
+2026-12-01,openai/gpt-5.6-sol-pro,OpenAI: GPT-5.6 Sol Pro,input,4.0,5.0,25.0
+2026-12-01,openai/gpt-5.6-sol-pro,OpenAI: GPT-5.6 Sol Pro,output,20.0,30.0,50.0
+2026-12-01,openai/gpt-5.6-sol-pro:batch,OpenAI: GPT-5.6 Sol Pro (batch),input,2.0,2.5,25.0
+2026-12-01,openai/gpt-5.6-sol-pro:batch,OpenAI: GPT-5.6 Sol Pro (batch),output,10.0,15.0,50.0
+2026-12-01,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,input,0.075,0.17,126.7
+2026-12-01,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,output,0.3,0.36,20.0
+2026-12-01,openai/gpt-oss-safeguard-20b,OpenAI: gpt-oss-safeguard-20b,input,0.075,0.17,126.7
+2026-12-01,openai/gpt-oss-safeguard-20b,OpenAI: gpt-oss-safeguard-20b,output,0.3,0.36,20.0
+2026-12-01,reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,input,0.3,0.25,-16.7
+2026-12-01,sao10k/l3.1-euryale-70b,Sao10K: Llama 3.1 Euryale 70B v2.2,retired,0.85,,
+2026-12-01,scaledown/toolcall:free,ScaleDown: Toolcall (free),added,,,
+2026-12-01,stepfun/step-5,StepFun: Step 5,added,,2.7,
+2026-12-01,tencent/hy4-flash,Tencent: Hy4 flash,input,0.035,0.07,100.0
+2026-12-01,tencent/hy4-flash,Tencent: Hy4 flash,output,0.1405,0.281,100.0
+2026-12-01,z-ai/glm-5.2,Z.ai: GLM 5.2,output,6.8,5.8,-14.7
+2026-12-01,inclusionai/ling-3.2-air,inclusionAI: Ling 3.2 Air,added,,1.0,
+2026-12-02,amazon/ergo-1.0,Amazon Ergo,added,,3.0,
+2026-12-02,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,input,0.09,0.12,33.3
+2026-12-02,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,output,0.18,0.17,-5.6
+2026-12-02,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,input,0.0456,0.0453,-0.7
+2026-12-02,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,output,0.27,0.136,-49.6
+2026-12-02,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8349,0.8146,-2.4
+2026-12-02,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5369,1.5581,1.4
+2026-12-02,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,output,0.567,0.48,-15.3
+2026-12-02,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,input,0.3,0.25,-16.7
+2026-12-02,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,output,1.2,1.1,-8.3
+2026-12-02,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,input,0.07,0.05,-28.6
+2026-12-02,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,output,0.2,0.16,-20.0
+2026-12-02,openai/gpt-4-turbo:batch,OpenAI: GPT-4 Turbo (batch),retired,15.0,,
+2026-12-02,openai/gpt-4.1-nano:batch,OpenAI: GPT-4.1 Nano (batch),retired,0.2,,
+2026-12-02,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,input,0.05,0.03,-40.0
+2026-12-02,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,output,0.25,0.187,-25.2
+2026-12-02,openai/o3-mini:batch,OpenAI: o3 Mini (batch),retired,2.2,,
+2026-12-02,openai/o4-mini:batch,OpenAI: o4 Mini (batch),retired,2.2,,
+2026-12-02,particle-ai/particle-1:free,Particle AI: Particle-1 (free),retired,,,
+2026-12-02,qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,input,0.32,0.25,-21.9
+2026-12-02,qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,output,3.2,2.0,-37.5
+2026-12-02,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.1,0.117,17.0
+2026-12-02,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.89,0.878,-1.3
+2026-12-02,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,input,0.5,0.25,-50.0
+2026-12-02,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,output,1.0,0.5,-50.0
+2026-12-02,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,input,0.0356,0.15,321.3
+2026-12-02,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,output,0.0815,0.5,513.5
+2026-12-02,z-ai/glm-5.4,Z.ai: GLM 5.4,added,,4.4,
+2026-12-02,~z-ai/glm-latest,Z.ai: GLM Latest,input,0.0698,0.4,473.1
+2026-12-02,~z-ai/glm-latest,Z.ai: GLM Latest,output,1.32,2.464,86.7
+2026-12-02,inclusionai/ling-3.2-flash,inclusionAI: Ling 3.2 Flash,retired,0.9,,
+2026-12-03,~deepseek/deepseek-flash-latest:tee,DeepSeek: DeepSeek Flash Latest (TEE),added,,1.2,
+2026-12-03,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.0999,0.133,33.1
+2026-12-03,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,input,0.12,0.09,-25.0
+2026-12-03,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,output,0.17,0.18,5.9
+2026-12-03,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,input,0.0456,0.045,-1.3
+2026-12-03,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,input,0.0453,0.0449,-0.9
+2026-12-03,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,output,0.136,0.1346,-1.0
+2026-12-03,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8146,0.8063,-1.0
+2026-12-03,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.111,0.133,19.8
+2026-12-03,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,output,4.3,4.4,2.3
+2026-12-03,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,input,0.051,0.0505,-1.0
+2026-12-03,deepseek/deepseek-v4.1-flash-1017:tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),added,,1.2,
+2026-12-03,deepseek/deepseek-r1-0528,DeepSeek: R1 0528,output,2.18,2.15,-1.4
+2026-12-03,minimax/minimax-m4,MiniMax: MiniMax M4,added,,3.1,
+2026-12-03,moonshotai/kimi-k2-0905,MoonshotAI: Kimi K2 0905,retired,2.5,,
+2026-12-03,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,input,0.6,0.5,-16.7
+2026-12-03,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,output,3.0,2.5,-16.7
+2026-12-03,nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,input,0.05,0.06,20.0
+2026-12-03,particle-ai/particle-1:free,Particle AI: Particle-1 (free),added,,,
+2026-12-03,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.085,0.081,-4.7
+2026-12-03,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.125,0.119,-4.8
+2026-12-03,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.117,0.114,-2.6
+2026-12-03,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.878,0.856,-2.5
+2026-12-03,recursive/flint-v1.0:free,Recursive: Flint (free),retired,,,
+2026-12-03,recursive/flint-v1.1:free,Recursive: Flint 1.1 (free),added,,,
+2026-12-03,~recursive/flint-latest:free,Recursive: Flint Latest (free),added,,,
+2026-12-03,reflection/beam-1.0-501b-a23b,Reflection: Beam 1.0 501B A23B,input,0.25,0.3,20.0
+2026-12-03,stepfun/step-5-preview,StepFun: Step 5 Preview,retired,2.7,,
+2026-12-03,tngtech/deepseek-r1t2-chimera,TNG: DeepSeek R1T2 Chimera,retired,2.625,,
+2026-12-03,upstage/solar-mini4,Upstage: Solar Mini 4,retired,0.2,,
+2026-12-03,z-ai/glm-5.3,Z.ai: GLM 5.3,input,0.0699,0.0697,-0.3
+2026-12-03,z-ai/glm-5.3-flash:tee,Z.ai: GLM 5.3 Flash (TEE),added,,0.5,
+2026-12-03,~z-ai/glm-flash-latest:tee,Z.ai: GLM Flash Latest (TEE),added,,0.5,
+2026-12-03,~z-ai/glm-latest,Z.ai: GLM Latest,input,0.4,0.7,75.0
+2026-12-03,~z-ai/glm-latest,Z.ai: GLM Latest,output,2.464,2.2,-10.7
+2026-12-04,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.133,0.202,51.9
+2026-12-04,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,output,4.4,0.6059,-86.2
+2026-12-04,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,input,0.26,0.259,-0.4
+2026-12-04,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,output,0.38,0.8,110.5
+2026-12-04,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,input,0.045,0.0458,1.8
+2026-12-04,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,input,0.0449,0.0456,1.6
+2026-12-04,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,output,0.1346,0.27,100.6
+2026-12-04,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8063,0.8282,2.7
+2026-12-04,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5581,1.5358,-1.4
+2026-12-04,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.133,0.202,51.9
+2026-12-04,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,input,0.0505,0.0503,-0.4
+2026-12-04,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,input,0.25,0.3,20.0
+2026-12-04,meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,output,1.1,1.2,9.1
+2026-12-04,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.081,0.085,4.9
+2026-12-04,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.119,0.125,5.0
+2026-12-04,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.114,0.12,5.3
+2026-12-04,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.856,0.9,5.1
+2026-12-04,qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,added,,0.36,
+2026-12-04,ricursiveai/ripple-65b-preview,Ricursive: Ripple 65B Preview,input,0.1,0.2,100.0
+2026-12-04,ricursiveai/ripple-65b-preview,Ricursive: Ripple 65B Preview,output,0.3,0.6,100.0
+2026-12-04,sakana/sakana-namazu,Sakana: Sakana Namazu,input,0.95,1.9,100.0
+2026-12-04,sakana/sakana-namazu,Sakana: Sakana Namazu,output,4.0,6.0,50.0
+2026-12-04,tngtech/deepseek-r1t2-chimera,TNG: DeepSeek R1T2 Chimera,added,,2.625,
+2026-12-04,~z-ai/glm-latest,Z.ai: GLM Latest,input,0.7,1.2,71.4
+2026-12-04,~z-ai/glm-latest,Z.ai: GLM Latest,output,2.2,4.0,81.8
+2026-12-04,inclusionai/ling-3.1-flash,inclusionAI: Ling 3.1 Flash,input,0.075,0.3,300.0
+2026-12-04,inclusionai/ling-3.1-flash,inclusionAI: Ling 3.1 Flash,output,0.225,0.9,300.0
+2026-12-05,amazon/nova-2-lite-v1,Amazon: Nova 2 Lite,input,0.3,0.33,10.0
+2026-12-05,amazon/nova-2-lite-v1,Amazon: Nova 2 Lite,output,2.5,2.75,10.0
+2026-12-05,anthropic/claude-mythos-5,Anthropic: Claude Mythos 5,added,,50.0,
+2026-12-05,anthropic/claude-mythos-5.1,Anthropic: Claude Mythos 5.1,added,,50.0,
+2026-12-05,anthropic/claude-mythos-5.2,Anthropic: Claude Mythos 5.2,added,,40.0,
+2026-12-05,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.202,0.1307,-35.3
+2026-12-05,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,output,0.6059,4.4,626.2
+2026-12-05,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,input,0.259,0.28,8.1
+2026-12-05,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,output,0.8,0.42,-47.5
+2026-12-05,~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,input,0.0456,0.0458,0.4
+2026-12-05,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8282,0.89,7.5
+2026-12-05,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5358,1.5069,-1.9
+2026-12-05,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.202,0.1307,-35.3
+2026-12-05,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,input,0.09,0.0675,-25.0
+2026-12-05,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,output,0.3,0.225,-25.0
+2026-12-05,anthracite-org/magnum-v4-72b,Magnum v4 72B,retired,5.0,,
+2026-12-05,mancer/weaver,Mancer: Weaver (alpha),retired,0.5,,
+2026-12-05,moonshotai/kimi-k2.6,MoonshotAI: Kimi K2.6,input,0.65,0.95,46.2
+2026-12-05,moonshotai/kimi-k2.6,MoonshotAI: Kimi K2.6,output,3.41,4.0,17.3
+2026-12-05,moonshotai/kimi-k3,MoonshotAI: Kimi K3,output,16.0,15.9,-0.6
+2026-12-05,gryphe/mythomax-l2-13b,MythoMax 13B,input,0.3,0.08,-73.3
+2026-12-05,gryphe/mythomax-l2-13b,MythoMax 13B,output,0.5,0.11,-78.0
+2026-12-05,openai/gpt-5.6-cyber,OpenAI: GPT-5.6 Cyber,added,,75.0,
+2026-12-05,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,input,0.03,0.09,200.0
+2026-12-05,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,output,0.187,0.36,92.5
+2026-12-05,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.085,0.083,-2.4
+2026-12-05,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.125,0.122,-2.4
+2026-12-05,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.12,0.095,-20.8
+2026-12-05,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.9,0.71,-21.1
+2026-12-05,undi95/remm-slerp-l2-13b,ReMM SLERP 13B,retired,0.5,,
+2026-12-05,tencent/hy4,Tencent: Hy4,input,0.417,0.834,100.0
+2026-12-05,tencent/hy4,Tencent: Hy4,output,1.2505,2.501,100.0
+2026-12-05,stealth/tinsel-alpha,Tinsel Alpha,added,,,
+2026-12-06,deepseek/deepseek-chat,DeepSeek: DeepSeek V3,input,0.2574,0.32,24.3
+2026-12-06,deepseek/deepseek-chat,DeepSeek: DeepSeek V3,output,1.0287,0.89,-13.5
+2026-12-06,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,input,0.0458,0.06,31.0
+2026-12-06,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,output,0.27,0.18,-33.3
+2026-12-06,mistralai/mistral-large,Mistral Large,retired,6.0,,
+2026-12-06,mistralai/mistral-large-2407,Mistral Large 2407,retired,6.0,,
+2026-12-06,mistralai/devstral-2512,Mistral: Devstral 2 2512,retired,2.0,,
+2026-12-06,mistralai/mixtral-8x22b-instruct,Mistral: Mixtral 8x22B Instruct,retired,6.0,,
+2026-12-06,mistralai/mistral-saba,Mistral: Saba,retired,0.6,,
+2026-12-06,moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,output,8.8,8.1,-8.0
+2026-12-06,openai/gpt-3.5-turbo-0613,OpenAI: GPT-3.5 Turbo (older v0613),retired,2.0,,
+2026-12-06,openai/gpt-3.5-turbo-16k,OpenAI: GPT-3.5 Turbo 16k,retired,4.0,,
+2026-12-06,openai/gpt-4,OpenAI: GPT-4,retired,60.0,,
+2026-12-06,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,input,0.17,0.03,-82.4
+2026-12-06,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,output,0.36,0.13,-63.9
+2026-12-06,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.083,0.085,2.4
+2026-12-06,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.122,0.125,2.5
+2026-12-06,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.095,0.12,26.3
+2026-12-06,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.71,0.9,26.8
+2026-12-07,baidu/ernie-5.5-flash-preview,Baidu: ERNIE-5.5-Flash-Preview,added,,1.13,
+2026-12-07,baidu/ernie-5.5-flash-preview:free,Baidu: ERNIE-5.5-Flash-Preview (free),retired,,,
+2026-12-07,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.1307,0.1948,49.0
+2026-12-07,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.89,0.8181,-8.1
+2026-12-07,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,output,1.5069,1.5428,2.4
+2026-12-07,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.1307,0.1948,49.0
+2026-12-07,google/gemma-3-27b-it,Google: Gemma 3 27B,output,0.45,0.16,-64.4
+2026-12-07,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,input,0.0675,0.09,33.3
+2026-12-07,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,output,0.225,0.27,20.0
+2026-12-07,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.085,0.083,-2.4
+2026-12-07,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.125,0.122,-2.4
+2026-12-07,qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,output,2.0,2.43,21.5
+2026-12-07,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.12,0.111,-7.5
+2026-12-07,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.9,0.835,-7.2
+2026-12-07,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,input,0.25,0.5,100.0
+2026-12-07,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,output,0.5,1.0,100.0
+2026-12-07,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,input,0.15,0.0356,-76.3
+2026-12-07,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,output,0.5,0.0815,-83.7
+2026-12-07,inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,input,0.06,0.12,100.0
+2026-12-07,inclusionai/lingsante-3.1-air-vl,inclusionAI: LingSante 3.1 Air VL,output,0.18,0.36,100.0
+2026-12-08,amazon/ergo-1.0:tee,Amazon Ergo (TEE),added,,2.385,
+2026-12-08,amazon/nova-premier-v1,Amazon: Nova Premier 1.0,retired,12.5,,
+2026-12-08,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.1948,0.1401,-28.1
+2026-12-08,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,input,0.1401,0.1399,-0.1
+2026-12-08,~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,output,4.4,0.4198,-90.5
+2026-12-08,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,input,0.06,0.0458,-23.7
+2026-12-08,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,output,0.18,0.27,50.0
+2026-12-08,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,input,0.8181,0.808,-1.2
+2026-12-08,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,input,0.1948,0.1401,-28.1
+2026-12-08,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,input,0.0503,0.05,-0.6
+2026-12-08,google/gemma-3-4b-it,Google: Gemma 3 4B,input,0.05,0.04,-20.0
+2026-12-08,google/gemma-3-4b-it,Google: Gemma 3 4B,output,0.1,0.05,-50.0
+2026-12-08,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,input,0.09,0.0445,-50.6
+2026-12-08,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,output,0.27,0.1633,-39.5
+2026-12-08,google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),added,,0.165,
+2026-12-08,google/gemini-3.1-flash-lite-image:batch,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch),added,,0.75,
+2026-12-08,google/gemini-nano-banana-2.1:batch,Google: Nano Banana 2.1 (batch),added,,3.75,
+2026-12-08,nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,input,0.5,0.25,-50.0
+2026-12-08,nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,output,2.15,2.0,-7.0
+2026-12-08,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,input,5.0,5.5,10.0
+2026-12-08,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,output,30.0,33.0,10.0
+2026-12-08,qwen/qwen3.5-27b:tee,Qwen: Qwen3.5-27B (TEE),added,,1.5,
+2026-12-08,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,input,0.083,0.085,2.4
+2026-12-08,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,output,0.122,0.125,2.5
+2026-12-08,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.111,0.12,8.1
+2026-12-08,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.835,0.9,7.8
+2026-12-08,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,input,0.12,0.115,-4.2
+2026-12-08,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,output,0.9,0.864,-4.0
+2026-12-08,qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,input,0.32,0.2208,-31.0
+2026-12-08,qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,output,1.28,0.8808,-31.2
+2026-12-08,qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,input,0.15,0.113,-24.7
+2026-12-08,qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,output,0.47,0.382,-18.7
+2026-12-08,qwen/qwen4-35b-a3b:tee,Qwen: Qwen4 35B A3B (TEE),added,,0.29,
+2026-12-08,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,input,0.06,0.0248,-58.7
+2026-12-08,thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,output,0.24,0.099,-58.7
+2026-12-08,thinkingmachines/inkling-2-mini:tee,Thinking Machines: Inkling 2 Mini (TEE),added,,0.1,
+2026-12-08,z-ai/glm-5.1:tee,Z.ai: GLM 5.1 (TEE),added,,2.75,
+2026-12-08,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,input,0.0356,0.0399,12.1
+2026-12-08,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,output,0.0815,0.0784,-3.8
+2026-12-08,~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,input,0.0356,0.0399,12.1
+2026-12-08,~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,output,0.0815,0.0784,-3.8
+2026-12-08,inclusionai/ling-3.2-flash,inclusionAI: Ling 3.2 Flash,added,,0.9,

@@ -129,7 +129,7 @@ html = f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent meter — what one agent workload costs a month, 24 Nov 2026</title>
+<title>Agent meter — what one agent workload costs a month, {datetime.date.fromisoformat(TODAY).strftime('%d %b %Y')}</title>
 <meta name="description" content="The same 200-runs-a-day agent job bills {money(cheapest[0])} a month on the cheapest of 374 models and {money(dearest[0])} on the dearest. Computed from a dated price log, not a vendor page.">
 <style>
 :root{{--ink:#111;--mut:#666;--line:#e3e3e3;--bg:#fff;--hi:#0b6b3a;--warn:#a3231b}}

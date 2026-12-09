@@ -183,6 +183,11 @@ The gap between the cheapest capable model and the 90th percentile is <b>{spread
 same work. That ratio, not the headline price of any single model, is the thing that decides an AI budget — and it
 is invisible on a vendor invoice.</p>
 
+<h2>Monthly releases</h2>
+<p class=small>Cite-able, dated releases with the month's counts and biggest moves:
+<a href="/cost-index/november-2026/">November 2026</a> — 621 dated price changes on 84 models, median bill −3.3% —
+and <a href="/cost-index/october-2026/">October 2026</a>.</p>
+
 <div class=cta>
 <h3>What is your bill at your volume?</h3>
 <p style="margin:0 0 10px;font-size:14px;opacity:.9">The savings calculator takes spend and seats and returns the
