@@ -15813,5 +15813,358 @@
 "from": 0.122,
 "to": 0.125,
 "pct": 2.5
+},
+{
+"date": "2026-12-09",
+"id": "google/gemini-nano-banana-3",
+"name": "Google: Nano Banana 3",
+"field": "added",
+"from": null,
+"to": 7.5
+},
+{
+"date": "2026-12-09",
+"id": "meta/muse-ember-1.1:free",
+"name": "Meta: Muse Ember 1.1 (free)",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen4-35b-a3b",
+"name": "Qwen: Qwen4 35B A3B",
+"field": "input",
+"from": 0.06,
+"to": 0.024,
+"pct": -60.0
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen4-35b-a3b",
+"name": "Qwen: Qwen4 35B A3B",
+"field": "output",
+"from": 0.36,
+"to": 0.144,
+"pct": -60.0
+},
+{
+"date": "2026-12-09",
+"id": "thinkingmachines/inkling-2-mini",
+"name": "Thinking Machines: Inkling 2 Mini",
+"field": "input",
+"from": 0.0248,
+"to": 0.06,
+"pct": 141.9
+},
+{
+"date": "2026-12-09",
+"id": "thinkingmachines/inkling-2-mini",
+"name": "Thinking Machines: Inkling 2 Mini",
+"field": "output",
+"from": 0.099,
+"to": 0.24,
+"pct": 142.4
+},
+{
+"date": "2026-12-09",
+"id": "thinkingmachines/inkling-2-mini:tee",
+"name": "Thinking Machines: Inkling 2 Mini (TEE)",
+"field": "input",
+"from": 0.025,
+"to": 0.0241,
+"pct": -3.6
+},
+{
+"date": "2026-12-09",
+"id": "thinkingmachines/inkling-2-mini:tee",
+"name": "Thinking Machines: Inkling 2 Mini (TEE)",
+"field": "output",
+"from": 0.1,
+"to": 0.0965,
+"pct": -3.5
+},
+{
+"date": "2026-12-09",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "input",
+"from": 0.1399,
+"to": 0.1294,
+"pct": -7.5
+},
+{
+"date": "2026-12-09",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "output",
+"from": 0.4198,
+"to": 4.4,
+"pct": 948.1
+},
+{
+"date": "2026-12-09",
+"id": "deepseek/deepseek-v4.1-flash",
+"name": "DeepSeek: DeepSeek V4.1 Flash",
+"field": "input",
+"from": 0.05,
+"to": 0.12,
+"pct": 140.0
+},
+{
+"date": "2026-12-09",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "input",
+"from": 0.0399,
+"to": 0.042,
+"pct": 5.3
+},
+{
+"date": "2026-12-09",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "output",
+"from": 0.0784,
+"to": 0.184,
+"pct": 134.7
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3.8-27b:tee",
+"name": "Qwen: Qwen3.8 27B (TEE)",
+"field": "added",
+"from": null,
+"to": 1.25
+},
+{
+"date": "2026-12-09",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "input",
+"from": 0.1401,
+"to": 0.1294,
+"pct": -7.6
+},
+{
+"date": "2026-12-09",
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"field": "input",
+"from": 0.25,
+"to": 0.6,
+"pct": 140.0
+},
+{
+"date": "2026-12-09",
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"field": "output",
+"from": 2.0,
+"to": 2.4,
+"pct": 20.0
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.115,
+"to": 0.12,
+"pct": 4.3
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.864,
+"to": 0.9,
+"pct": 4.2
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3.6-27b",
+"name": "Qwen: Qwen3.6 27B",
+"field": "input",
+"from": 0.25,
+"to": 0.249,
+"pct": -0.4
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3.6-27b:tee",
+"name": "Qwen: Qwen3.6 27B (TEE)",
+"field": "added",
+"from": null,
+"to": 2.43
+},
+{
+"date": "2026-12-09",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.808,
+"to": 0.8181,
+"pct": 1.2
+},
+{
+"date": "2026-12-09",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5428,
+"to": 1.5499,
+"pct": 0.5
+},
+{
+"date": "2026-12-09",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "input",
+"from": 1.4,
+"to": 0.9394,
+"pct": -32.9
+},
+{
+"date": "2026-12-09",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "output",
+"from": 4.4,
+"to": 2.9524,
+"pct": -32.9
+},
+{
+"date": "2026-12-09",
+"id": "z-ai/glm-5.1:tee",
+"name": "Z.ai: GLM 5.1 (TEE)",
+"field": "input",
+"from": 0.85,
+"to": 0.94,
+"pct": 10.6
+},
+{
+"date": "2026-12-09",
+"id": "z-ai/glm-5.1:tee",
+"name": "Z.ai: GLM 5.1 (TEE)",
+"field": "output",
+"from": 2.75,
+"to": 2.95,
+"pct": 7.3
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"field": "input",
+"from": 0.0445,
+"to": 0.09,
+"pct": 102.2
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"field": "output",
+"from": 0.1633,
+"to": 0.27,
+"pct": 65.3
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-4-26b-a4b-it:tee",
+"name": "Google: Gemma 4 26B A4B  (TEE)",
+"field": "input",
+"from": 0.045,
+"to": 0.0433,
+"pct": -3.8
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-4-26b-a4b-it:tee",
+"name": "Google: Gemma 4 26B A4B  (TEE)",
+"field": "output",
+"from": 0.165,
+"to": 0.159,
+"pct": -3.6
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-4-31b-it:tee",
+"name": "Google: Gemma 4 31B (TEE)",
+"field": "added",
+"from": null,
+"to": 0.296
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3-coder-30b-a3b-instruct",
+"name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+"field": "input",
+"from": 0.07,
+"to": 0.15,
+"pct": 114.3
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3-coder-30b-a3b-instruct",
+"name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+"field": "output",
+"from": 0.28,
+"to": 0.6,
+"pct": 114.3
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3-235b-a22b-2507",
+"name": "Qwen: Qwen3 235B A22B Instruct 2507",
+"field": "input",
+"from": 0.14,
+"to": 0.09,
+"pct": -35.7
+},
+{
+"date": "2026-12-09",
+"id": "qwen/qwen3-235b-a22b-2507",
+"name": "Qwen: Qwen3 235B A22B Instruct 2507",
+"field": "output",
+"from": 0.8,
+"to": 0.55,
+"pct": -31.2
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "input",
+"from": 0.04,
+"to": 0.05,
+"pct": 25.0
+},
+{
+"date": "2026-12-09",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "output",
+"from": 0.05,
+"to": 0.1,
+"pct": 100.0
+},
+{
+"date": "2026-12-09",
+"id": "stealth/tinsel-alpha",
+"name": "Tinsel Alpha",
+"field": "retired",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-09",
+"id": "tencent/hy4-preview",
+"name": "Tencent: Hy4 preview",
+"field": "retired",
+"from": 2.501,
+"to": null
 }
 ]

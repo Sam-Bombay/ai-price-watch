@@ -485,21 +485,21 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.808,
+"in": 0.8181,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5428
+"out": 1.5499
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro-0813",
-"in": 0.1401,
+"in": 0.1294,
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
 "out": 4.4
 },
 "deepseek/deepseek-v4.1-flash": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash",
-"in": 0.05,
+"in": 0.12,
 "name": "DeepSeek: DeepSeek V4.1 Flash",
 "out": 0.48
 },
@@ -804,6 +804,13 @@
 "name": "Google: Nano Banana 2.1 (batch)",
 "out": 3.75
 },
+"google/gemini-nano-banana-3": {
+"ctx": 131072,
+"id": "google/gemini-nano-banana-3",
+"in": 1.5,
+"name": "Google: Nano Banana 3",
+"out": 7.5
+},
 "google/gemini-omni-1.1-flash": {
 "ctx": 131072,
 "id": "google/gemini-omni-1.1-flash",
@@ -842,16 +849,16 @@
 "google/gemma-3-4b-it": {
 "ctx": 131072,
 "id": "google/gemma-3-4b-it",
-"in": 0.04,
+"in": 0.05,
 "name": "Google: Gemma 3 4B",
-"out": 0.05
+"out": 0.1
 },
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.0445,
+"in": 0.09,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.1633
+"out": 0.27
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -863,9 +870,9 @@
 "google/gemma-4-26b-a4b-it:tee": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it:tee",
-"in": 0.045,
+"in": 0.0433,
 "name": "Google: Gemma 4 26B A4B  (TEE)",
-"out": 0.165
+"out": 0.159
 },
 "google/gemma-4-31b-it": {
 "ctx": 262144,
@@ -880,6 +887,13 @@
 "in": null,
 "name": "Google: Gemma 4 31B (free)",
 "out": null
+},
+"google/gemma-4-31b-it:tee": {
+"ctx": 131072,
+"id": "google/gemma-4-31b-it:tee",
+"in": 0.096,
+"name": "Google: Gemma 4 31B (TEE)",
+"out": 0.296
 },
 "google/lyria-3-clip-preview": {
 "ctx": 1048576,
@@ -1048,6 +1062,13 @@
 "in": 0.1,
 "name": "Meta: Muse Ember",
 "out": 0.5
+},
+"meta/muse-ember-1.1:free": {
+"ctx": 1048576,
+"id": "meta/muse-ember-1.1:free",
+"in": null,
+"name": "Meta: Muse Ember 1.1 (free)",
+"out": null
 },
 "meta/muse-glimmer-30b": {
 "ctx": 131072,
@@ -1409,9 +1430,9 @@
 "nvidia/nemotron-3-ultra-550b-a55b": {
 "ctx": 262144,
 "id": "nvidia/nemotron-3-ultra-550b-a55b",
-"in": 0.25,
+"in": 0.6,
 "name": "NVIDIA: Nemotron 3 Ultra",
-"out": 2.0
+"out": 2.4
 },
 "nvidia/nemotron-3-ultra-550b-a55b:free": {
 "ctx": 1000000,
@@ -2312,9 +2333,9 @@
 "qwen/qwen3-235b-a22b-2507": {
 "ctx": 262144,
 "id": "qwen/qwen3-235b-a22b-2507",
-"in": 0.14,
+"in": 0.09,
 "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-"out": 0.8
+"out": 0.55
 },
 "qwen/qwen3-30b-a3b": {
 "ctx": 40960,
@@ -2347,9 +2368,9 @@
 "qwen/qwen3-coder-30b-a3b-instruct": {
 "ctx": 262144,
 "id": "qwen/qwen3-coder-30b-a3b-instruct",
-"in": 0.07,
+"in": 0.15,
 "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-"out": 0.28
+"out": 0.6
 },
 "qwen/qwen3-coder-flash": {
 "ctx": 1000000,
@@ -2459,16 +2480,23 @@
 "qwen/qwen3.6-27b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-27b",
-"in": 0.25,
+"in": 0.249,
 "name": "Qwen: Qwen3.6 27B",
+"out": 2.43
+},
+"qwen/qwen3.6-27b:tee": {
+"ctx": 262144,
+"id": "qwen/qwen3.6-27b:tee",
+"in": 0.249,
+"name": "Qwen: Qwen3.6 27B (TEE)",
 "out": 2.43
 },
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.115,
+"in": 0.12,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.864
+"out": 0.9
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2533,6 +2561,13 @@
 "name": "Qwen: Qwen3.8 27B (batch)",
 "out": 2.0
 },
+"qwen/qwen3.8-27b:tee": {
+"ctx": 262144,
+"id": "qwen/qwen3.8-27b:tee",
+"in": 0.034,
+"name": "Qwen: Qwen3.8 27B (TEE)",
+"out": 1.25
+},
 "qwen/qwen3.8-flash": {
 "ctx": 1000000,
 "id": "qwen/qwen3.8-flash",
@@ -2571,9 +2606,9 @@
 "qwen/qwen4-35b-a3b": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b",
-"in": 0.06,
+"in": 0.024,
 "name": "Qwen: Qwen4 35B A3B",
-"out": 0.36
+"out": 0.144
 },
 "qwen/qwen4-35b-a3b:tee": {
 "ctx": 1048576,
@@ -2701,13 +2736,6 @@
 "name": "ScaleDown: Toolcall (free)",
 "out": null
 },
-"stealth/tinsel-alpha": {
-"ctx": 1048576,
-"id": "stealth/tinsel-alpha",
-"in": null,
-"name": "Tinsel Alpha",
-"out": null
-},
 "stepfun/step-3.7-flash": {
 "ctx": 256000,
 "id": "stepfun/step-3.7-flash",
@@ -2764,13 +2792,6 @@
 "name": "Tencent: Hy4 flash",
 "out": 0.281
 },
-"tencent/hy4-preview": {
-"ctx": 1048576,
-"id": "tencent/hy4-preview",
-"in": 0.834,
-"name": "Tencent: Hy4 preview",
-"out": 2.501
-},
 "thedrummer/cydonia-24b-v4.1": {
 "ctx": 131072,
 "id": "thedrummer/cydonia-24b-v4.1",
@@ -2802,16 +2823,16 @@
 "thinkingmachines/inkling-2-mini": {
 "ctx": 1048576,
 "id": "thinkingmachines/inkling-2-mini",
-"in": 0.0248,
+"in": 0.06,
 "name": "Thinking Machines: Inkling 2 Mini",
-"out": 0.099
+"out": 0.24
 },
 "thinkingmachines/inkling-2-mini:tee": {
 "ctx": 262144,
 "id": "thinkingmachines/inkling-2-mini:tee",
-"in": 0.025,
+"in": 0.0241,
 "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-"out": 0.1
+"out": 0.0965
 },
 "thinkingmachines/inkling-2-small": {
 "ctx": 1048576,
@@ -3033,16 +3054,16 @@
 "z-ai/glm-5.1": {
 "ctx": 204800,
 "id": "z-ai/glm-5.1",
-"in": 1.4,
+"in": 0.9394,
 "name": "Z.ai: GLM 5.1",
-"out": 4.4
+"out": 2.9524
 },
 "z-ai/glm-5.1:tee": {
 "ctx": 202752,
 "id": "z-ai/glm-5.1:tee",
-"in": 0.85,
+"in": 0.94,
 "name": "Z.ai: GLM 5.1 (TEE)",
-"out": 2.75
+"out": 2.95
 },
 "z-ai/glm-5.2": {
 "ctx": 1048576,
@@ -3061,9 +3082,9 @@
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3-flash",
-"in": 0.0399,
+"in": 0.042,
 "name": "Z.ai: GLM 5.3 Flash",
-"out": 0.0784
+"out": 0.184
 },
 "z-ai/glm-5.3-flash:batch": {
 "ctx": 1048576,
@@ -3166,9 +3187,9 @@
 "~deepseek/deepseek-pro-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-pro-latest",
-"in": 0.1399,
+"in": 0.1294,
 "name": "DeepSeek: DeepSeek Pro Latest",
-"out": 0.4198
+"out": 4.4
 },
 "~deepseek/deepseek-v4-flash-latest": {
 "ctx": 1048576,
