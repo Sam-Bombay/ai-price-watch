@@ -31,6 +31,14 @@ s['agentic_floor_old'] = round(floor_old, 2)
 s['agentic_floor_new'] = round(floor_new, 2)
 json.dump(s, open('state-of-ai-2026/summary.json', 'w'), indent=1)
 
+
+w = json.load(open('state-of-ai-2026/watchlist.json'))['watchlist']
+wl_rows = ''.join(
+    f'<tr><td>{r["name"]}</td><td class="dimc">{r["moves"]}</td>'
+    f'<td class="dimc">{r["last"]}</td>'
+    f'<td>{"in" if r["last_field"]=="input" else "out"} {r["last_from"]} → {r["last_to"]}</td></tr>'
+    for r in w)
+
 cuts_rows = ''.join(
     f'<tr><td>{r["name"]}</td><td class="dimc">{r["old"]:.2f}</td>'
     f'<td class="num">{r["new"]:.2f}</td><td class="num">{r["pct"]:+.1f}%</td></tr>'
@@ -136,6 +144,14 @@ html = f'''<!DOCTYPE html>
       <table><tr><th>Biggest rises</th><th>8 Oct</th><th>8 Dec</th><th></th></tr>{rises_rows}</table>
     </div>
   </div>
+
+  <h2>The twelve models that actually move</h2>
+  <p class="note">Every price point with more than thirty logged moves in the window. If you run an
+  agent, these are the ones whose cost moved under you.</p>
+  <table>
+    <tr><th>Model</th><th>Moves</th><th>Last</th><th>Last repricing ($/M)</th></tr>{wl_rows}
+  </table>
+  <p class="note">Full list with all 122 moved models: <a href="/state-of-ai-2026/watchlist.json">watchlist.json</a>.</p>
 
   <h2>Why this matters to a budget</h2>
   <p>Two thirds of the movement sits on ten model ids — the ones most people actually call. A price list
