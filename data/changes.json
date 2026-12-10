@@ -16166,5 +16166,202 @@
 "field": "retired",
 "from": 2.501,
 "to": null
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "input",
+"from": 0.02,
+"to": 0.045,
+"pct": 125.0
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "output",
+"from": 0.2,
+"to": 0.25,
+"pct": 25.0
+},
+{
+"date": "2026-12-10",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "input",
+"from": 0.1294,
+"to": 0.1247,
+"pct": -3.6
+},
+{
+"date": "2026-12-10",
+"id": "~z-ai/glm-flash-latest",
+"name": "Z.ai: GLM Flash Latest",
+"field": "input",
+"from": 0.0399,
+"to": 0.0356,
+"pct": -10.8
+},
+{
+"date": "2026-12-10",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "input",
+"from": 0.042,
+"to": 0.105,
+"pct": 150.0
+},
+{
+"date": "2026-12-10",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "output",
+"from": 0.184,
+"to": 0.34,
+"pct": 84.8
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "input",
+"from": 0.1294,
+"to": 0.1247,
+"pct": -3.6
+},
+{
+"date": "2026-12-10",
+"id": "nvidia/nemotron-3.5-lightning",
+"name": "NVIDIA: Nemotron 3.5 Lightning",
+"field": "input",
+"from": 0.06,
+"to": 0.025,
+"pct": -58.3
+},
+{
+"date": "2026-12-10",
+"id": "nvidia/nemotron-3.5-lightning",
+"name": "NVIDIA: Nemotron 3.5 Lightning",
+"field": "output",
+"from": 0.16,
+"to": 0.1,
+"pct": -37.5
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"field": "input",
+"from": 0.0458,
+"to": 0.06,
+"pct": 31.0
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"field": "output",
+"from": 0.27,
+"to": 0.18,
+"pct": -33.3
+},
+{
+"date": "2026-12-10",
+"id": "thinkingmachines/inkling",
+"name": "Thinking Machines: Inkling",
+"field": "input",
+"from": 1.0,
+"to": 1.25,
+"pct": 25.0
+},
+{
+"date": "2026-12-10",
+"id": "thinkingmachines/inkling",
+"name": "Thinking Machines: Inkling",
+"field": "output",
+"from": 4.05,
+"to": 5.0625,
+"pct": 25.0
+},
+{
+"date": "2026-12-10",
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"field": "input",
+"from": 0.6,
+"to": 0.3,
+"pct": -50.0
+},
+{
+"date": "2026-12-10",
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"field": "output",
+"from": 2.4,
+"to": 1.2,
+"pct": -50.0
+},
+{
+"date": "2026-12-10",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.12,
+"to": 0.116,
+"pct": -3.3
+},
+{
+"date": "2026-12-10",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.9,
+"to": 0.869,
+"pct": -3.4
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8181,
+"to": 0.7657,
+"pct": -6.4
+},
+{
+"date": "2026-12-10",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5499,
+"to": 1.5781,
+"pct": 1.8
+},
+{
+"date": "2026-12-10",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.085,
+"to": 0.083,
+"pct": -2.4
+},
+{
+"date": "2026-12-10",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.125,
+"to": 0.122,
+"pct": -2.4
+},
+{
+"date": "2026-12-10",
+"id": "particle-ai/particle-1:free",
+"name": "Particle AI: Particle-1 (free)",
+"field": "retired",
+"from": null,
+"to": null
 }
 ]

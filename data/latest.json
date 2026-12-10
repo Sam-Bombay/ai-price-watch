@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -46,7 +46,7 @@
 {
 "id": "~z-ai/glm-flash-latest",
 "name": "Z.ai: GLM Flash Latest",
-"in": 0.0399,
+"in": 0.0356,
 "out": 0.0784,
 "ctx": 1048576
 },
@@ -70,6 +70,13 @@
 "in": 0.0241,
 "out": 0.0965,
 "ctx": 262144
+},
+{
+"id": "nvidia/nemotron-3.5-lightning",
+"name": "NVIDIA: Nemotron 3.5 Lightning",
+"in": 0.025,
+"out": 0.1,
+"ctx": 1048576
 },
 {
 "id": "rekaai/reka-edge",
@@ -109,8 +116,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.085,
-"out": 0.125,
+"in": 0.083,
+"out": 0.122,
 "ctx": 262144
 },
 {
@@ -226,13 +233,6 @@
 "ctx": 262144
 },
 {
-"id": "nvidia/nemotron-3.5-lightning",
-"name": "NVIDIA: Nemotron 3.5 Lightning",
-"in": 0.06,
-"out": 0.16,
-"ctx": 1048576
-},
-{
 "id": "google/gemma-3-27b-it",
 "name": "Google: Gemma 3 27B",
 "in": 0.08,
@@ -254,6 +254,13 @@
 "ctx": 131072
 },
 {
+"id": "deepseek/deepseek-v4-flash-0731",
+"name": "DeepSeek: DeepSeek V4 Flash 0731",
+"in": 0.06,
+"out": 0.18,
+"ctx": 1048576
+},
+{
 "id": "deepseek/deepseek-v4-flash",
 "name": "DeepSeek: DeepSeek V4 Flash 0423",
 "in": 0.09,
@@ -268,25 +275,11 @@
 "ctx": 163840
 },
 {
-"id": "z-ai/glm-5.3-flash",
-"name": "Z.ai: GLM 5.3 Flash",
-"in": 0.042,
-"out": 0.184,
-"ctx": 1048576
-},
-{
 "id": "liquid/lfm-3-1.7b",
 "name": "LiquidAI: LFM3-1.7B",
 "in": 0.08,
 "out": 0.2,
 "ctx": 262144
-},
-{
-"id": "deepseek/deepseek-v4.1-flash-1017",
-"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-"in": 0.02,
-"out": 0.2,
-"ctx": 1048576
 },
 {
 "id": "~deepseek/deepseek-flash-latest",
@@ -380,6 +373,13 @@
 "ctx": 300000
 },
 {
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"in": 0.045,
+"out": 0.25,
+"ctx": 1048576
+},
+{
 "id": "anthropic/claude-haiku-5.5:batch",
 "name": "Anthropic: Claude Haiku 5.5 (batch)",
 "in": 0.05,
@@ -410,13 +410,6 @@
 {
 "id": "~deepseek/deepseek-v4-flash-latest",
 "name": "DeepSeek: DeepSeek V4 Flash Latest",
-"in": 0.0458,
-"out": 0.27,
-"ctx": 1048576
-},
-{
-"id": "deepseek/deepseek-v4-flash-0731",
-"name": "DeepSeek: DeepSeek V4 Flash 0731",
 "in": 0.0458,
 "out": 0.27,
 "ctx": 1048576
@@ -525,6 +518,13 @@
 "in": 0.05,
 "out": 0.33,
 "ctx": 131072
+},
+{
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"in": 0.105,
+"out": 0.34,
+"ctx": 1048576
 },
 {
 "id": "inclusionai/lingsante-3.1-air-vl",
@@ -961,6 +961,13 @@
 "ctx": 32768
 },
 {
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.116,
+"out": 0.869,
+"ctx": 262144
+},
+{
 "id": "xiaomi/mimo-v2.6-pro",
 "name": "Xiaomi: MiMo-V2.6-Pro",
 "in": 0.435,
@@ -993,7 +1000,7 @@
 "name": "inclusionAI: Ling 3.2 Flash",
 "in": 0.3,
 "out": 0.9,
-"ctx": 262144
+"ctx": 1048576
 },
 {
 "id": "inclusionai/ling-3.1-flash",
@@ -1001,13 +1008,6 @@
 "in": 0.3,
 "out": 0.9,
 "ctx": 1048576
-},
-{
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.12,
-"out": 0.9,
-"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.6v",
@@ -1241,6 +1241,13 @@
 "ctx": 1050000
 },
 {
+"id": "nvidia/nemotron-3-ultra-550b-a55b",
+"name": "NVIDIA: Nemotron 3 Ultra",
+"in": 0.3,
+"out": 1.2,
+"ctx": 262144
+},
+{
 "id": "minimax/minimax-m3",
 "name": "MiniMax: MiniMax M3",
 "in": 0.3,
@@ -1395,18 +1402,18 @@
 "ctx": 262144
 },
 {
-"id": "deepseek/deepseek-v4-pro",
-"name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.8181,
-"out": 1.5499,
-"ctx": 1048576
-},
-{
 "id": "qwen/qwen3.5-plus-02-15",
 "name": "Qwen: Qwen3.5 Plus 2026-02-15",
 "in": 0.26,
 "out": 1.56,
 "ctx": 1000000
+},
+{
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"in": 0.7657,
+"out": 1.5781,
+"ctx": 1048576
 },
 {
 "id": "aion-labs/aion-2.0",
@@ -1596,13 +1603,6 @@
 "in": 0.765,
 "out": 2.385,
 "ctx": 1048576
-},
-{
-"id": "nvidia/nemotron-3-ultra-550b-a55b",
-"name": "NVIDIA: Nemotron 3 Ultra",
-"in": 0.6,
-"out": 2.4,
-"ctx": 262144
 },
 {
 "id": "openai/gpt-audio-mini",
@@ -1920,13 +1920,6 @@
 "ctx": 1047576
 },
 {
-"id": "thinkingmachines/inkling",
-"name": "Thinking Machines: Inkling",
-"in": 1.0,
-"out": 4.05,
-"ctx": 1048576
-},
-{
 "id": "google/gemini-3.8-flash",
 "name": "Google: Gemini 3.8 Flash",
 "in": 0.825,
@@ -1978,14 +1971,14 @@
 {
 "id": "~deepseek/deepseek-pro-latest",
 "name": "DeepSeek: DeepSeek Pro Latest",
-"in": 0.1294,
+"in": 0.1247,
 "out": 4.4,
 "ctx": 1048576
 },
 {
 "id": "deepseek/deepseek-v4-pro-0813",
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
-"in": 0.1294,
+"in": 0.1247,
 "out": 4.4,
 "ctx": 1048576
 },
@@ -2135,6 +2128,13 @@
 "in": 1.25,
 "out": 5.0,
 "ctx": 128000
+},
+{
+"id": "thinkingmachines/inkling",
+"name": "Thinking Machines: Inkling",
+"in": 1.25,
+"out": 5.0625,
+"ctx": 1048576
 },
 {
 "id": "z-ai/glm-5.3-prime",
@@ -3178,13 +3178,6 @@
 "in": null,
 "out": null,
 "ctx": 262144
-},
-{
-"id": "particle-ai/particle-1:free",
-"name": "Particle AI: Particle-1 (free)",
-"in": null,
-"out": null,
-"ctx": 1048576
 },
 {
 "id": "nvidia/nemotron-3.5-super-vl:free",
