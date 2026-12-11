@@ -64,9 +64,9 @@ cohere/command-a-plus,Cohere: Command A+,0.3,1.5,192000
 cohere/command-r-08-2024,Cohere: Command R (08-2024),0.15,0.6,128000
 cohere/command-r-plus-08-2024,Cohere: Command R+ (08-2024),2.5,10.0,128000
 cohere/command-r7b-12-2024,Cohere: Command R7B (12-2024),0.0375,0.15,128000
-~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,0.02,0.2,1048576
+~deepseek/deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,0.026,0.26,1048576
 ~deepseek/deepseek-flash-latest:tee,DeepSeek: DeepSeek Flash Latest (TEE),0.3,1.2,1048576
-~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,0.1399,0.4198,1048576
+~deepseek/deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,0.5491,1.6474,1048576
 deepseek/deepseek-chat,DeepSeek: DeepSeek V3,0.32,0.89,163840
 deepseek/deepseek-chat-v3-0324,DeepSeek: DeepSeek V3 0324,0.25,1.0,163840
 deepseek/deepseek-chat-v3.1,DeepSeek: DeepSeek V3.1,0.25,0.95,163840
@@ -74,15 +74,15 @@ deepseek/deepseek-v3.1-terminus,DeepSeek: DeepSeek V3.1 Terminus,0.27,1.0,163840
 deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,0.28,0.42,163840
 deepseek/deepseek-v3.2-exp,DeepSeek: DeepSeek V3.2 Exp,0.27,0.41,163840
 deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,0.09,0.18,1048576
-deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,0.0458,0.27,1048576
+deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,0.06,0.18,1048576
 deepseek/deepseek-v4-flash-0731:batch,DeepSeek: DeepSeek V4 Flash 0731 (batch),0.048,0.144,1048576
 ~deepseek/deepseek-v4-flash-latest,DeepSeek: DeepSeek V4 Flash Latest,0.0458,0.27,1048576
 deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,0.2156,0.6468,1048576
-deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,0.808,1.5428,1048576
-deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,0.1401,4.4,1048576
-deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,0.05,0.48,1048576
+deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,0.6947,1.551,1048576
+deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,0.55,2.0,1048576
+deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,0.12,0.48,1048576
 deepseek/deepseek-v4.1-flash:batch,DeepSeek: DeepSeek V4.1 Flash (batch),0.05,0.15,1048576
-deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,0.02,0.2,1048576
+deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,0.045,0.25,1048576
 deepseek/deepseek-v4.1-flash-1017:tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),0.3,1.2,1048576
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),0.035,0.149,1048576
 deepseek/deepseek-r1-0528,DeepSeek: R1 0528,0.5,2.15,163840
@@ -127,11 +127,12 @@ google/gemini-omni-1.2-flash,Google: Gemini Omni 1.2 Flash,1.5,9.0,131072
 google/gemma-2-27b-it,Google: Gemma 2 27B,0.65,0.65,8192
 google/gemma-3-12b-it,Google: Gemma 3 12B,0.05,0.15,131072
 google/gemma-3-27b-it,Google: Gemma 3 27B,0.08,0.16,131072
-google/gemma-3-4b-it,Google: Gemma 3 4B,0.04,0.05,131072
-google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,0.0445,0.1633,262144
-google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),0.045,0.165,262144
+google/gemma-3-4b-it,Google: Gemma 3 4B,0.05,0.1,131072
+google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,0.09,0.27,262144
+google/gemma-4-26b-a4b-it:tee,Google: Gemma 4 26B A4B  (TEE),0.032,0.117,262144
 google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B  (free),,,262144
 google/gemma-4-31b-it,Google: Gemma 4 31B,0.2,0.4,262144
+google/gemma-4-31b-it:tee,Google: Gemma 4 31B (TEE),0.096,0.296,131072
 google/gemma-4-31b-it:free,Google: Gemma 4 31B (free),,,262144
 google/lyria-3-clip-preview,Google: Lyria 3 Clip Preview,,,1048576
 google/lyria-3-pro-preview,Google: Lyria 3 Pro Preview,,,1048576
@@ -142,6 +143,7 @@ google/gemini-3.1-flash-lite-image,Google: Nano Banana 2 Lite (Gemini 3.1 Flash 
 google/gemini-3.1-flash-lite-image:batch,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch),0.125,0.75,65536
 google/gemini-nano-banana-2.1,Google: Nano Banana 2.1,1.5,7.5,65536
 google/gemini-nano-banana-2.1:batch,Google: Nano Banana 2.1 (batch),0.75,3.75,65536
+google/gemini-nano-banana-3,Google: Nano Banana 3,1.5,7.5,131072
 google/gemini-3-pro-image-preview,Google: Nano Banana Pro (Gemini 3 Pro Image Preview),2.0,12.0,65536
 google/gemini-3-pro-image,Google: Nano Banana Pro (Gemini 3 Pro Image),2.0,12.0,131072
 ibm-granite/granite-4.2-8b,IBM: Granite 4.2 8B,0.06,0.15,131072
@@ -159,6 +161,7 @@ meta-llama/llama-4-maverick,Meta: Llama 4 Maverick,0.35,1.0,524288
 meta-llama/llama-4-scout,Meta: Llama 4 Scout,0.1,0.3,1310720
 meta-llama/llama-guard-4-12b,Meta: Llama Guard 4 12B,0.18,0.18,163840
 meta/muse-ember,Meta: Muse Ember,0.1,0.5,1048576
+meta/muse-ember-1.1:free,Meta: Muse Ember 1.1 (free),,,1048576
 meta/muse-glimmer-30b,Meta: Muse Glimmer 30B,0.3,1.2,131072
 meta/muse-glimmer-30b:batch,Meta: Muse Glimmer 30B (batch),0.24,0.96,131072
 meta/muse-spark-1.1,Meta: Muse Spark 1.1,1.25,4.25,1048576
@@ -201,7 +204,7 @@ moonshotai/kimi-k3,MoonshotAI: Kimi K3,0.192,15.9,1048576
 moonshotai/kimi-k3:batch,MoonshotAI: Kimi K3 (batch),2.28,11.4,1048576
 moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,0.253,8.1,1048576
 moonshotai/kimi-k3.1-pro:batch,MoonshotAI: Kimi K3.1 Pro (batch),0.372,5.583,1048576
-~moonshotai/kimi-latest,MoonshotAI: Kimi Latest,0.1453,12.2894,1048576
+~moonshotai/kimi-latest,MoonshotAI: Kimi Latest,0.192,15.9,1048576
 ~moonshotai/kimi-pro-latest,MoonshotAI: Kimi Pro Latest,0.2403,8.1523,1048576
 morph/morph-v3-fast,Morph: Morph V3 Fast,0.8,1.2,262144
 morph/morph-v3-fast:batch,Morph: Morph V3 Fast (batch),0.4,0.6,81920
@@ -212,9 +215,9 @@ gryphe/mythomax-l2-13b,MythoMax 13B,0.08,0.11,4096
 nvidia/nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,0.06,0.24,262144
 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,NVIDIA: Nemotron 3 Nano Omni (free),,,256000
 nvidia/nemotron-3-super-120b-a12b,NVIDIA: Nemotron 3 Super,0.075,0.4,262144
-nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,0.25,2.0,262144
+nvidia/nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,0.3,1.2,262144
 nvidia/nemotron-3-ultra-550b-a55b:free,NVIDIA: Nemotron 3 Ultra (free),,,1000000
-nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,0.06,0.16,1048576
+nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,0.025,0.1,1048576
 nvidia/nemotron-3.5-lightning:free,NVIDIA: Nemotron 3.5 Lightning (free),,,1000000
 nvidia/nemotron-3.5-super-vl,NVIDIA: Nemotron 3.5 Super VL,0.15,0.47,1048576
 nvidia/nemotron-3.5-super-vl:free,NVIDIA: Nemotron 3.5 Super VL (free),,,1000000
@@ -242,14 +245,8 @@ openai/gpt-4o-mini,OpenAI: GPT-4o-mini,0.15,0.6,128000
 openai/gpt-4o-mini-2024-07-18,OpenAI: GPT-4o-mini (2024-07-18),0.15,0.6,128000
 openai/gpt-4o-mini:batch,OpenAI: GPT-4o-mini (batch),0.075,0.3,128000
 openai/gpt-5,OpenAI: GPT-5,1.25,10.0,400000
-openai/gpt-5:batch,OpenAI: GPT-5 (batch),0.625,5.0,400000
-openai/gpt-5-image,OpenAI: GPT-5 Image,10.0,10.0,400000
 openai/gpt-5-mini,OpenAI: GPT-5 Mini,0.25,2.0,400000
-openai/gpt-5-mini:batch,OpenAI: GPT-5 Mini (batch),0.125,1.0,400000
 openai/gpt-5-nano,OpenAI: GPT-5 Nano,0.05,0.4,400000
-openai/gpt-5-nano:batch,OpenAI: GPT-5 Nano (batch),0.025,0.2,400000
-openai/gpt-5-pro,OpenAI: GPT-5 Pro,15.0,120.0,400000
-openai/gpt-5-pro:batch,OpenAI: GPT-5 Pro (batch),7.5,60.0,400000
 openai/gpt-5.1,OpenAI: GPT-5.1,1.25,10.0,400000
 openai/gpt-5.1:batch,OpenAI: GPT-5.1 (batch),0.625,5.0,400000
 openai/gpt-5.1-codex,OpenAI: GPT-5.1-Codex,1.25,10.0,400000
@@ -321,14 +318,10 @@ openai/gpt-oss-120b:batch,OpenAI: gpt-oss-120b (batch),0.0296,0.136,131072
 openai/gpt-oss-20b,OpenAI: gpt-oss-20b,0.03,0.13,131072
 openai/gpt-oss-20b:batch,OpenAI: gpt-oss-20b (batch),0.024,0.112,131072
 openai/gpt-oss-safeguard-20b,OpenAI: gpt-oss-safeguard-20b,0.17,0.36,131072
-openai/o3,OpenAI: o3,2.0,8.0,200000
-openai/o3:batch,OpenAI: o3 (batch),1.0,4.0,200000
-openai/o3-pro,OpenAI: o3 Pro,20.0,80.0,200000
 openrouter/fusion,OpenRouter: Fusion,,,1000000
 openrouter/pareto-code,Pareto Code Router,,,2000000
 ~unbiased/pareto-latest,Pareto Latest,,,262144
 particle-ai/particle-1,Particle AI: Particle-1,0.07,0.5,1048576
-particle-ai/particle-1:free,Particle AI: Particle-1 (free),,,1048576
 perceptron/perceptron-mk1,Perceptron: Perceptron Mk1,0.15,1.5,32768
 perceptron/perceptron-mk1.5,Perceptron: Perceptron Mk1.5,0.15,1.5,36864
 perplexity/sonar,Perplexity: Sonar,1.0,1.0,127072
@@ -343,19 +336,19 @@ qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,0.66,1.0,32768
 qwen/qwen-plus,Qwen: Qwen-Plus,0.26,0.78,1000000
 qwen/qwen2.5-vl-72b-instruct,Qwen: Qwen2.5 VL 72B Instruct,0.8,1.0,128000
 qwen/qwen3-14b,Qwen: Qwen3 14B,0.12,0.24,40960
-qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,0.14,0.8,262144
+qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,0.09,0.55,262144
 qwen/qwen3-30b-a3b,Qwen: Qwen3 30B A3B,0.12,0.5,40960
 qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,0.1,0.3,262144
 qwen/qwen3-32b,Qwen: Qwen3 32B,0.08,0.28,131072
-qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,0.07,0.28,262144
+qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,0.15,0.6,262144
 qwen/qwen3-coder,Qwen: Qwen3 Coder 480B A35B,0.3,1.0,262144
 qwen/qwen3-coder-flash,Qwen: Qwen3 Coder Flash,0.195,0.975,1000000
 qwen/qwen3-coder-next,Qwen: Qwen3 Coder Next,0.12,0.8,262144
-qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,0.1,1.1,262144
+qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,0.09,1.1,262144
 qwen/qwen3-vl-235b-a22b-instruct,Qwen: Qwen3 VL 235B A22B Instruct,0.21,1.9,262144
 qwen/qwen3-vl-30b-a3b-instruct,Qwen: Qwen3 VL 30B A3B Instruct,0.15,0.6,262144
 qwen/qwen3-vl-8b-instruct,Qwen: Qwen3 VL 8B Instruct,0.25,0.75,262144
-qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,0.5,3.6,262144
+qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,0.45,3.0,262144
 qwen/qwen3.5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,0.26,1.56,1000000
 qwen/qwen3.5-plus-20260420,Qwen: Qwen3.5 Plus 2026-04-20,0.3,1.8,1000000
 qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,0.26,2.08,262144
@@ -364,8 +357,9 @@ qwen/qwen3.5-27b:tee,Qwen: Qwen3.5-27B (TEE),0.18,1.5,262144
 qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,0.14,1.0,262144
 qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,0.085,0.125,262144
 qwen/qwen3.5-flash-02-23,Qwen: Qwen3.5-Flash,0.065,0.26,1000000
-qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,0.25,2.43,262144
-qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,0.115,0.864,262144
+qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,0.249,2.43,262144
+qwen/qwen3.6-27b:tee,Qwen: Qwen3.6 27B (TEE),0.249,2.43,262144
+qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,0.113,0.85,262144
 qwen/qwen3.6-flash,Qwen: Qwen3.6 Flash,0.1875,1.125,1000000
 qwen/qwen3.6-plus,Qwen: Qwen3.6 Plus,0.325,1.95,1000000
 qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,0.03,0.13,1000000
@@ -373,14 +367,15 @@ qwen/qwen3.7-max,Qwen: Qwen3.7 Max,1.475,4.425,1000000
 qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,0.2208,0.8808,1000000
 qwen/qwen3.7-plus:batch,Qwen: Qwen3.7 Plus (batch),0.23,0.92,262144
 qwen/qwen3.8-2.4t-a95b,Qwen: Qwen3.8 2.4T A95B,2.0,6.0,1000000
-qwen/qwen3.8-27b,Qwen: Qwen3.8 27B,0.06,1.96,1024000
+qwen/qwen3.8-27b,Qwen: Qwen3.8 27B,0.04,1.35,1024000
+qwen/qwen3.8-27b:tee,Qwen: Qwen3.8 27B (TEE),0.06,1.25,262144
 qwen/qwen3.8-27b:batch,Qwen: Qwen3.8 27B (batch),0.16,2.0,262144
 qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,0.113,0.382,1000000
 qwen/qwen3.8-max-0902,Qwen: Qwen3.8 Max (0902),2.0,6.0,1000000
 qwen/qwen3.8-max-0902:batch,Qwen: Qwen3.8 Max (0902) (batch),1.15,3.45,262144
 qwen/qwen3.8-max-prime,Qwen: Qwen3.8 Max Prime,4.0,12.0,1000000
 qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,0.15,0.47,1000000
-qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,0.06,0.36,1048576
+qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,0.024,0.144,1048576
 qwen/qwen4-35b-a3b:tee,Qwen: Qwen4 35B A3B (TEE),0.039,0.29,1048576
 qwen/qwen4-max,Qwen: Qwen4 Max,1.425,4.275,1000000
 radixark/daisyrose-27b,RadixArk: DaisyRose 27B,0.15,1.875,262144
@@ -415,20 +410,17 @@ tngtech/deepseek-r1t2-chimera,TNG: DeepSeek R1T2 Chimera,1.0,2.625,131072
 tencent/hy-mt2-1.8b,Tencent: Hy-MT2-1.8B,0.044,0.177,8192
 tencent/hy-mt2-30b-a3b,Tencent: Hy-MT2-30B-A3B,0.074,0.295,8192
 tencent/hy-mt2-7b,Tencent: Hy-MT2-7B,0.074,0.295,8192
-tencent/hy3,Tencent: Hy3,0.132,0.528,262144
-tencent/hy4,Tencent: Hy4,0.834,2.501,1048576
+tencent/hy4,Tencent: Hy4,0.417,1.2505,1048576
 tencent/hy4-flash,Tencent: Hy4 flash,0.07,0.281,1048576
-tencent/hy4-preview,Tencent: Hy4 preview,0.834,2.501,1048576
 thedrummer/cydonia-24b-v4.1,TheDrummer: Cydonia 24B V4.1,0.3,0.5,131072
 thedrummer/skyfall-36b-v2,TheDrummer: Skyfall 36B V2,0.55,0.8,32768
 thedrummer/unslopnemo-12b,TheDrummer: UnslopNemo 12B,0.4,0.4,1024000
-thinkingmachines/inkling,Thinking Machines: Inkling,1.0,4.05,1048576
-thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,0.0248,0.099,1048576
-thinkingmachines/inkling-2-mini:tee,Thinking Machines: Inkling 2 Mini (TEE),0.025,0.1,262144
+thinkingmachines/inkling,Thinking Machines: Inkling,1.25,5.0625,1048576
+thinkingmachines/inkling-2-mini,Thinking Machines: Inkling 2 Mini,0.06,0.24,1048576
+thinkingmachines/inkling-2-mini:tee,Thinking Machines: Inkling 2 Mini (TEE),0.0241,0.0965,262144
 thinkingmachines/inkling-2-small,Thinking Machines: Inkling 2 Small,0.15,0.5,1048576
 thinkingmachines/inkling-small,Thinking Machines: Inkling Small,0.45,1.2,524288
 thinkingmachines/inkling-small:batch,Thinking Machines: Inkling Small (batch),0.36,0.96,524288
-stealth/tinsel-alpha,Tinsel Alpha,,,1048576
 typesafe/jev-router,TypeSafe: Jev Router,,,1000000
 upstage/solar-mini-4-5,Upstage: Solar Mini 4.5,0.01,0.04,524288
 upstage/solar-pro4,Upstage: Solar Pro 4,0.15,0.6,524288
@@ -448,12 +440,12 @@ z-ai/glm-4.7,Z.ai: GLM 4.7,0.4,1.75,202752
 z-ai/glm-4.7-flash,Z.ai: GLM 4.7 Flash,0.0605,0.4,131072
 z-ai/glm-5,Z.ai: GLM 5,1.0,3.2,204800
 z-ai/glm-5-turbo,Z.ai: GLM 5 Turbo,1.2,4.0,202752
-z-ai/glm-5.1,Z.ai: GLM 5.1,1.4,4.4,204800
-z-ai/glm-5.1:tee,Z.ai: GLM 5.1 (TEE),0.85,2.75,202752
+z-ai/glm-5.1,Z.ai: GLM 5.1,0.9394,2.9524,204800
+z-ai/glm-5.1:tee,Z.ai: GLM 5.1 (TEE),0.94,2.95,202752
 z-ai/glm-5.2,Z.ai: GLM 5.2,0.007,5.8,1048576
 z-ai/glm-5.3,Z.ai: GLM 5.3,0.0697,1.4,1048576
 z-ai/glm-5.3:batch,Z.ai: GLM 5.3 (batch),0.28,1.249,1048576
-z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,0.0399,0.0784,1048576
+z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,0.105,0.34,1048576
 z-ai/glm-5.3-flash:tee,Z.ai: GLM 5.3 Flash (TEE),0.08,0.5,1048576
 z-ai/glm-5.3-flash:batch,Z.ai: GLM 5.3 Flash (batch),0.023,0.068,1048576
 z-ai/glm-5.3-flashx,Z.ai: GLM 5.3 FlashX,0.37,1.25,1048576
@@ -461,7 +453,7 @@ z-ai/glm-5.3-flashx-legal,Z.ai: GLM 5.3 FlashX Legal,0.37,1.25,1048576
 z-ai/glm-5.3-prime,Z.ai: GLM 5.3 Prime,1.68,5.28,1000000
 z-ai/glm-5.4,Z.ai: GLM 5.4,1.4,4.4,1048576
 z-ai/glm-5v-turbo,Z.ai: GLM 5V Turbo,1.2,4.0,202752
-~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,0.0399,0.0784,1048576
+~z-ai/glm-flash-latest,Z.ai: GLM Flash Latest,0.0356,0.0784,1048576
 ~z-ai/glm-flash-latest:tee,Z.ai: GLM Flash Latest (TEE),0.08,0.5,1048576
 ~z-ai/glm-latest,Z.ai: GLM Latest,1.2,4.0,1048576
 inclusionai/ling-3.0-flash,inclusionAI: Ling 3.0 Flash,0.021,0.063,262144
