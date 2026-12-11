@@ -485,7 +485,7 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.6947,
+"in": 0.6846,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
 "out": 1.551
 },
@@ -2382,9 +2382,9 @@
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.085,
+"in": 0.084,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.125
+"out": 0.123
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2424,9 +2424,9 @@
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.113,
+"in": 0.12,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.85
+"out": 0.9
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2480,9 +2480,9 @@
 "qwen/qwen3.8-27b": {
 "ctx": 1024000,
 "id": "qwen/qwen3.8-27b",
-"in": 0.04,
+"in": 0.06,
 "name": "Qwen: Qwen3.8 27B",
-"out": 1.35
+"out": 1.96
 },
 "qwen/qwen3.8-27b:batch": {
 "ctx": 262144,

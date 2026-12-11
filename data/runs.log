@@ -186,3 +186,4 @@ critical 0 MABA-Studios/Affan-AI-Engine-3-Mini ['powershell']
  "total_downloads_flagged": 0,
  "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
 }
+2026-12-11 fetched=models=464 changes_today=41 changes_bytes=288731->289739

@@ -123,8 +123,8 @@
 {
 "id": "qwen/qwen3.5-9b",
 "name": "Qwen: Qwen3.5-9B",
-"in": 0.085,
-"out": 0.125,
+"in": 0.084,
+"out": 0.123,
 "ctx": 262144
 },
 {
@@ -947,13 +947,6 @@
 "ctx": 32768
 },
 {
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.113,
-"out": 0.85,
-"ctx": 262144
-},
-{
 "id": "xiaomi/mimo-v2.6-pro",
 "name": "Xiaomi: MiMo-V2.6-Pro",
 "in": 0.435,
@@ -994,6 +987,13 @@
 "in": 0.3,
 "out": 0.9,
 "ctx": 1048576
+},
+{
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.12,
+"out": 0.9,
+"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.6v",
@@ -1304,13 +1304,6 @@
 "ctx": 1048576
 },
 {
-"id": "qwen/qwen3.8-27b",
-"name": "Qwen: Qwen3.8 27B",
-"in": 0.04,
-"out": 1.35,
-"ctx": 1024000
-},
-{
 "id": "aion-labs/aion-3.5-mini",
 "name": "AionLabs: Aion 3.5 Mini",
 "in": 0.7,
@@ -1397,7 +1390,7 @@
 {
 "id": "deepseek/deepseek-v4-pro",
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.6947,
+"in": 0.6846,
 "out": 1.551,
 "ctx": 1048576
 },
@@ -1512,6 +1505,13 @@
 "in": 0.325,
 "out": 1.95,
 "ctx": 1000000
+},
+{
+"id": "qwen/qwen3.8-27b",
+"name": "Qwen: Qwen3.8 27B",
+"in": 0.06,
+"out": 1.96,
+"ctx": 1024000
 },
 {
 "id": "qwen/qwen3.8-27b:batch",
