@@ -1,0 +1,5058 @@
+{
+ "summary": {
+  "generated_utc": "2026-12-10T15:49:16Z",
+  "window_days": 7,
+  "repos_scanned": 504,
+  "repos_with_template_hits": 0,
+  "critical": 0,
+  "by_worst": {
+   "clean": 504
+  },
+  "total_downloads": 301802,
+  "total_downloads_flagged": 0,
+  "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+ },
+ "flagged": [],
+ "scanned": [
+  {
+   "id": "mradermacher/Ta7ki-Tounsi-12B-i1-GGUF",
+   "created": "2026-12-10T15:46:12.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/NLE-1.0-GGUF",
+   "created": "2026-12-10T15:45:51.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "saidthefox/systema-v6-qwen3-4b-GGUF",
+   "created": "2026-12-10T15:45:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "AuWhale/auwhale-nemotron3-diarization-gguf",
+   "created": "2026-12-10T15:38:54.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "saidthefox/systema-v6-minicpm5-2b-GGUF",
+   "created": "2026-12-10T15:35:12.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5556,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ShadowNull/Qwen4-35B-A3B-Uncensored-GGUF",
+   "created": "2026-12-10T15:35:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "saidthefox/systema-v6-qwen3-0.6b-GGUF",
+   "created": "2026-12-10T15:32:34.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4289,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "FJ-Martinez/Kolibri-1.1-VortiaxFlow-GGUF",
+   "created": "2026-12-10T15:29:13.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6236,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "raymerjacque/Electra-Micro-Q4_K_M-GGUF",
+   "created": "2026-12-10T15:25:51.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 12129,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "orphytype/Qwen4-35B-A3B-Ora-3.5bpw-kestrel",
+   "created": "2026-12-10T15:24:05.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "avgrocketman/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-10T15:22:30.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/rivet-1-i1-GGUF",
+   "created": "2026-12-10T15:19:09.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "walydevelopers/kitten-tts-2-Backup",
+   "created": "2026-12-10T15:17:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 68,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Lmoore78/Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-10T15:15:32.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Zzzzooo/Nanbeige4.3-3B-PHOTON",
+   "created": "2026-12-10T15:09:47.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Ta7ki-Tounsi-12B-GGUF",
+   "created": "2026-12-10T15:07:55.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 19383,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Jumping-Coder-Agent-Gemma-4-26B-A4B-Uncensored-GGUF",
+   "created": "2026-12-10T15:03:51.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "anak10thn/unsensor-qwen3.6-35b-a3b-v10",
+   "created": "2026-12-10T15:00:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7816,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "MagistrTheOne/NULLXES-KLAREN4E-GGUFF",
+   "created": "2026-12-10T14:58:14.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 19749,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/OmniDimen-e-31B-GGUF",
+   "created": "2026-12-10T14:56:22.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Llama-NenoCore-8B-i1-GGUF",
+   "created": "2026-12-10T14:55:56.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4614,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/stet-9b-i1-GGUF",
+   "created": "2026-12-10T14:54:04.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Llama-NenoCore-8B-GGUF",
+   "created": "2026-12-10T14:49:52.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4614,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "pually1720/Qwen4-35B-A3B-RTX3060-12GB-4Tier-ScaleQAD-GGUF",
+   "created": "2026-12-10T14:47:37.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dendriteholdings/Ingot-LI-27B-Q2",
+   "created": "2026-12-10T14:46:51.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Thanh34/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+   "created": "2026-12-10T14:36:36.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 10648,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "thejegededeji/Qwen4-35B-A3B-OBLITERATED",
+   "created": "2026-12-10T14:35:46.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1573,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Xylolabs/WeMM-Embedding-Omni-3B-GGUF",
+   "created": "2026-12-10T14:34:22.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ProtScribe-CoT-GGUF",
+   "created": "2026-12-10T14:29:38.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "puzankevichvanya/qwen3.5-0.8b-ru-code-gguf",
+   "created": "2026-12-10T14:29:13.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bytebanyan/anamika-0.6b-gguf",
+   "created": "2026-12-10T14:28:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "AXERA-TECH/Qwen3.5-9B-MXFP8-AX8860-llama.cpp",
+   "created": "2026-12-10T14:26:30.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7816,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/rivet-1-GGUF",
+   "created": "2026-12-10T14:25:58.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Andrew-Cocchi/Elia-Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-10T14:20:34.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "qxyz/5b4802922ba62c47",
+   "created": "2026-12-10T14:14:50.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "qxyz/0452b1ccdc8b315d",
+   "created": "2026-12-10T14:14:50.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "WellDunDun/wakesym-4b-v1-GGUF",
+   "created": "2026-12-10T14:13:47.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "paleblue-2032/mio-zenz-v1",
+   "created": "2026-12-10T14:11:40.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "aramiskessler/meddroid-v9-v9-surgical-q4km",
+   "created": "2026-12-10T14:10:03.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1517,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Rumiii/Inkling-2-Mini-CodeThinker-GGUF",
+   "created": "2026-12-10T14:08:18.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/AQLight-GGUF",
+   "created": "2026-12-10T14:07:50.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SimWalther/Yalda-Embedding-GGUF",
+   "created": "2026-12-10T14:07:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4116,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dastharak/python-Q4_K_M",
+   "created": "2026-12-10T14:02:22.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ThinkingCap-Qwen4-35B-A3B-i1-GGUF",
+   "created": "2026-12-10T13:56:32.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "LYS2004/wku-chatbot-run08",
+   "created": "2026-12-10T13:46:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Ministral-3-8B-Glimmer-CI-GGUF",
+   "created": "2026-12-10T13:43:53.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 14529,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vycecrash/zaya1-8b-vyce",
+   "created": "2026-12-10T13:41:54.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 10700,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vycecrash/winnow-e4b-vyce",
+   "created": "2026-12-10T13:41:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vycecrash/qwen36-35b-iq2-vyce",
+   "created": "2026-12-10T13:41:06.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8057,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vycecrash/inkling2-mini-iq2-vyce",
+   "created": "2026-12-10T13:39:59.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vycecrash/glm47-flash-iq2-vyce",
+   "created": "2026-12-10T13:39:35.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 3120,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "AstraFire/Qwen3-1.7B-Q4_K_M-GGUF",
+   "created": "2026-12-10T13:39:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4116,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "xxrickyxx/Qwen4-35B-A3B-Turbo-Q3K-GGUF",
+   "created": "2026-12-10T13:39:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vycecrash/gemma4-26b-a4b-iq2-vyce",
+   "created": "2026-12-10T13:38:52.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18922,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Rumiii/Qwen4-35B-A3B-Supervise-GGUF",
+   "created": "2026-12-10T13:33:04.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ThinkingCap-Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-10T13:32:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Synheart/Syni-1-GGUF",
+   "created": "2026-12-10T13:32:18.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Lucasgitguy-co/Olmicro-275M-Sentiment",
+   "created": "2026-12-10T13:32:08.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "philbert440/rh-embed-1-GGUF",
+   "created": "2026-12-10T13:29:35.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "xxrickyxx/Qwen4-Turbo",
+   "created": "2026-12-10T13:26:54.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Gerombo/Qwen4-35B-A3B-Unbound-MTPv6-R395-GGUF",
+   "created": "2026-12-10T13:24:43.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "twistqj/Supra2-100M-Instruct-GGUF",
+   "created": "2026-12-10T13:21:39.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 155,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "automation-bodensee/Wade-E4B-GGUF",
+   "created": "2026-12-10T13:20:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/raiw-text-rewriter-9b-GGUF",
+   "created": "2026-12-10T13:19:11.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Betelgeuse-AI/sagittarius-a",
+   "created": "2026-12-10T13:14:24.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "AnyuLabs/Qwen4-35B-A3B-AnyuLabsCanary-JA-GGUF",
+   "created": "2026-12-10T13:06:50.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/flipper-one-assistant-gpt-oss-120b-i1-GGUF",
+   "created": "2026-12-10T13:04:18.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 16714,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "xand3r40r93/Qwen4-35B-A3B-Cyber-UD-GGUF",
+   "created": "2026-12-10T13:02:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Nanbeige4.3-3B-Abliterated-i1-GGUF",
+   "created": "2026-12-10T13:02:18.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Darwin-35B-ZTC-ColdWeight-i1-GGUF",
+   "created": "2026-12-10T13:00:29.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "oneiron-dev/gemma-4-31B-it-DFlash2-GGUF",
+   "created": "2026-12-10T12:59:06.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ScaleEarth-GGUF",
+   "created": "2026-12-10T12:56:38.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5292,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "LemniscAILabs/Qwen3.5-4B-Lemnisc-v3-GGUF",
+   "created": "2026-12-10T12:53:45.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/flipper-one-assistant-gpt-oss-120b-GGUF",
+   "created": "2026-12-10T12:49:43.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 16714,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Austriani/Qwen4-35B-A3B-Unbound-PaxOptima",
+   "created": "2026-12-10T12:47:15.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "canhettg113/tft-qwen35-2b-gguf",
+   "created": "2026-12-10T12:45:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7991,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/mai_replier-9b-rp-i1-GGUF",
+   "created": "2026-12-10T12:45:03.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "DLEETSYS/swe-index-translate-9b",
+   "created": "2026-12-10T12:44:07.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "oo2223/PlantID-Qwen3.5-2B-GGUF",
+   "created": "2026-12-10T12:39:03.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/mai_replier-9b-rp-GGUF",
+   "created": "2026-12-10T12:38:23.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/LFM3-1.7B-RP-GGUF",
+   "created": "2026-12-10T12:38:10.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 155,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nimaii/Qwen4-35B-A3B-OBLITERATED",
+   "created": "2026-12-10T12:37:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1573,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Polite-GGUF",
+   "created": "2026-12-10T12:27:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "KrynexLabs/KrynexAI-1.6-350M-Instruct-Mobile-GGUF",
+   "created": "2026-12-10T12:25:44.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mazrba/Qwen4-35B-A3B-GGUF-old-Duplicate",
+   "created": "2026-12-10T12:25:29.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Danishali273/qwen35-9b-finetome-lora-GGUF",
+   "created": "2026-12-10T12:22:21.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7992,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Duong27/qwen-pentest-ft-gguf",
+   "created": "2026-12-10T12:19:29.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wlgge/wku-chatbot-model",
+   "created": "2026-12-10T12:19:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sheigl/gemma-4-pii-systemone-GGUF",
+   "created": "2026-12-10T12:17:25.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "John7654321/LFM2.5-230M-QAD-Research-d271313d6e5d-GGUF",
+   "created": "2026-12-10T12:15:11.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4762,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "LuffyTheFox/Qwen4-35B-A3B-Genesis-Hermes-IQ4_XS-GGUF",
+   "created": "2026-12-10T12:14:56.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vantagewithai/Ideogram-4.6-dev-Comfy-GGUF",
+   "created": "2026-12-10T12:11:41.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Rumiii/Qwen4-35B-A3B-EHR-GGUF",
+   "created": "2026-12-10T12:05:48.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Super-Vision-Ministral3-8B-GGUF",
+   "created": "2026-12-10T12:03:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 14529,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vantbhp/QVan-30B-GGUF",
+   "created": "2026-12-10T12:02:55.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9004,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "MiaoWuMiaoWuy/stardew-wt-v3.1-lora",
+   "created": "2026-12-10T12:01:14.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Noctorne-12B-i1-GGUF",
+   "created": "2026-12-10T11:56:25.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 17466,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SadikNawazAI/sadik-ai-ollama-tinyllama-1.1b",
+   "created": "2026-12-10T11:53:37.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 410,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SadikNawazAI/sadik-ai-ollama-qwen2.5-0.5b",
+   "created": "2026-12-10T11:53:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2509,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SadikNawazAI/sadik-ai-ollama-smollm2-135m",
+   "created": "2026-12-10T11:53:16.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SadikNawazAI/sadik-ai-ollama-nomic-embed-v1.5",
+   "created": "2026-12-10T11:53:09.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SadikNawazAI/sadik-ai-ollama-gemma3-270m",
+   "created": "2026-12-10T11:52:57.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1532,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "yeopeter1031/aiot-fall-qwen3.5-2b-gguf-r2",
+   "created": "2026-12-10T11:48:35.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "hliabie/daiwa-scarlet-2b-gguf",
+   "created": "2026-12-10T11:43:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Mindpool-Labs/keel-gov-oscal-v1",
+   "created": "2026-12-10T11:41:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "HardenedLinux/Animula-Boom-Sec-Blue-0.5B-Community",
+   "created": "2026-12-10T11:38:07.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2509,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Super-Vision-Qwen3.5-9B-GGUF",
+   "created": "2026-12-10T11:36:56.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "golmiti5/Cyber-Ornith-1.5-9B-OBLITERATED-i1-GGUF",
+   "created": "2026-12-10T11:33:29.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7593,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Dpn82/Rolea",
+   "created": "2026-12-10T11:31:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "qxyz/7e3aed5701a4b0d7",
+   "created": "2026-12-10T11:25:11.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Majipa/LFM3-1.7B-GGUF",
+   "created": "2026-12-10T11:25:03.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 12129,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "satost112/Qwen4-28B-A3B-ja-clean-GGUF",
+   "created": "2026-12-10T11:20:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "FactorialGenrativeModals/wilfred-alpha-unsensored-4b-gguf",
+   "created": "2026-12-10T11:20:09.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 14523,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-10T11:16:12.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ailang-gemma-4-12b-GGUF",
+   "created": "2026-12-10T11:14:47.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 17466,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ProCAD-spec-manager-GGUF",
+   "created": "2026-12-10T11:13:14.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/K2-Horizon-0.9B-FreshInk-GGUF",
+   "created": "2026-12-10T11:09:15.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Nodylo/Qwen3-TTS-12Hz-Base-mmproj-GGUF",
+   "created": "2026-12-10T11:06:09.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Noctorne-12B-GGUF",
+   "created": "2026-12-10T11:05:30.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 17466,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Mark-1.6B-GGUF",
+   "created": "2026-12-10T11:04:12.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "luluw/MiniCPM5-15B-A2.5B-en-64k-trim-GGUF",
+   "created": "2026-12-10T11:04:06.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5860,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/LFM3-VL-2B-TW-v3-BF16-GGUF",
+   "created": "2026-12-10T10:59:40.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 12129,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "rezuca/zeux",
+   "created": "2026-12-10T10:56:22.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7991,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/LFM3-1.7B-erpnext-sql-v1-merged-GGUF",
+   "created": "2026-12-10T10:55:18.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 12129,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/tino-tutor-0.6b-GGUF",
+   "created": "2026-12-10T10:53:23.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sovythoslab/SYTHS-1.0-GUFF",
+   "created": "2026-12-10T10:51:41.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/LvW-CLI-Copilot-2B-GGUF",
+   "created": "2026-12-10T10:47:49.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Mage-VL-i1-GGUF",
+   "created": "2026-12-10T10:46:24.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1017,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ego-ai/Gemma-4-31b-Persona-Voice-GGUF",
+   "created": "2026-12-10T10:40:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Luminescent-Kitchoon-31B-i1-GGUF",
+   "created": "2026-12-10T10:38:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18680,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Xylolabs/WeMM-Embedding-Omni-9B-GGUF",
+   "created": "2026-12-10T10:37:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ilknurkoparir/qwen3-8b-base-gguf",
+   "created": "2026-12-10T10:29:29.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4116,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "MobiusDevelopment/Qwen3-Embedding-8B-Q4_K_M",
+   "created": "2026-12-10T10:24:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2427,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/stet-9b-GGUF",
+   "created": "2026-12-10T10:19:52.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "MobiusDevelopment/Qwen3-Embedding-4B-Q4_K_M",
+   "created": "2026-12-10T10:16:41.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2427,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/fixit-4b-sft-GGUF",
+   "created": "2026-12-10T10:11:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/zhiyi-ime-translator-0.5B-GGUF",
+   "created": "2026-12-10T10:09:55.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 202,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Majipa/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-10T10:09:08.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/tiny-extract-0.8b-GGUF",
+   "created": "2026-12-10T10:07:08.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "syth1230/wku-chatbot",
+   "created": "2026-12-10T10:05:26.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "jagrit/SafeFill-VL-4B-WebGuard-GGUF",
+   "created": "2026-12-10T09:59:11.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5292,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sinkect/PaddleOCR-VL-1.8-GGUF-Q4",
+   "created": "2026-12-10T09:58:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1474,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Huihui-Qwen4-35B-A3B-abliterated-i1-GGUF",
+   "created": "2026-12-10T09:58:02.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Darwin-35B-ZTC-ColdWeight-GGUF",
+   "created": "2026-12-10T09:57:58.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Attestor-6.3-GGUF",
+   "created": "2026-12-10T09:55:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Mage-VL-GGUF",
+   "created": "2026-12-10T09:52:38.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1017,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "MobiusDevelopment/Qwen3-Embedding-0.6B-Q8_0",
+   "created": "2026-12-10T09:50:45.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4116,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BoxyFit/DeepSeekV41Flash-280B",
+   "created": "2026-12-10T09:49:35.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 17536,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "justacoderwhocodes/Falcon-Perception-0.6B-GGUF",
+   "created": "2026-12-10T09:49:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ZGCM-1.5-27B-i1-GGUF",
+   "created": "2026-12-10T09:47:59.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "201STS102/STS_V4",
+   "created": "2026-12-10T09:47:58.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Kvark-Sparkle-2.1-35B-A3B-i1-GGUF",
+   "created": "2026-12-10T09:47:49.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Craftyskills17/DeepSeek-R1-Distill-Llama-8B-Abliterated-GGUF",
+   "created": "2026-12-10T09:45:53.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2081,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Farggin/robo-iq3",
+   "created": "2026-12-10T09:45:47.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ADM-Decoder-4B-GGUF",
+   "created": "2026-12-10T09:44:48.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5199,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "albralemam/akkah-bonsai-4b",
+   "created": "2026-12-10T09:40:06.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "geoign/Stockmark-OCR-GGUF",
+   "created": "2026-12-10T09:39:44.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/LogiDoc-2B-GGUF",
+   "created": "2026-12-10T09:39:08.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7991,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Luminescent-Kitchoon-31B-GGUF",
+   "created": "2026-12-10T09:32:44.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18680,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/manteclaw-32b-GGUF",
+   "created": "2026-12-10T09:30:59.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4673,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "LemniscAILabs/Qwen3.5-4B-Lemnisc-GGUF",
+   "created": "2026-12-10T09:30:37.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/AGLET-GGUF",
+   "created": "2026-12-10T09:28:15.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4049,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "hanzfr/its-codellama-v3-q4",
+   "created": "2026-12-10T09:27:44.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 813,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "eightman999/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "created": "2026-12-10T09:27:25.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Nanbeige4.3-3B-Abliterated-GGUF",
+   "created": "2026-12-10T09:25:01.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "created": "2026-12-10T09:24:51.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "deepisthatdeep/Aphrodite-83B",
+   "created": "2026-12-10T09:22:40.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "John7654321/LFM2.5-230M-QAD-Research-b88f2cc76d6f-GGUF",
+   "created": "2026-12-10T09:16:16.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4762,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "NANI-Nithin/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-10T09:15:46.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/auditguard-adapt-4b-GGUF",
+   "created": "2026-12-10T09:15:29.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7651,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Kernel-RSI-35B-A3B-Alpha-GGUF",
+   "created": "2026-12-10T09:11:30.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "201STS102/STS_V5-GGUF",
+   "created": "2026-12-10T09:09:12.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sup2ch/Qwen2.5-CQ-GGUF",
+   "created": "2026-12-10T09:06:38.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sominseo06/wku-chatbot-run07",
+   "created": "2026-12-10T09:03:38.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/whisper-large-v3-gguf",
+   "created": "2026-12-10T09:01:44.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/whisper-large-v2-gguf",
+   "created": "2026-12-10T09:01:42.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/whisper-large-gguf",
+   "created": "2026-12-10T09:01:39.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/whisper-base.en-gguf",
+   "created": "2026-12-10T09:01:37.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/whisper-base-gguf",
+   "created": "2026-12-10T09:01:35.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-ultra-gguf",
+   "created": "2026-12-10T09:01:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-tdt_ctc-110m-gguf",
+   "created": "2026-12-10T09:01:30.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-tdt_ctc-1.1b-gguf",
+   "created": "2026-12-10T09:01:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-tdt-1.1b-gguf",
+   "created": "2026-12-10T09:01:26.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-rnnt-1.1b-gguf",
+   "created": "2026-12-10T09:01:24.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-rnnt-0.6b-gguf",
+   "created": "2026-12-10T09:01:21.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-primeline-gguf",
+   "created": "2026-12-10T09:01:19.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-ctc-1.1b-gguf",
+   "created": "2026-12-10T09:01:17.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/parakeet-ctc-0.6b-gguf",
+   "created": "2026-12-10T09:01:15.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Solimatics/trellis2-gguf-q8",
+   "created": "2026-12-10T09:01:15.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ghostwriter-app/orukeet-gguf",
+   "created": "2026-12-10T09:01:12.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "justacoderwhocodes/GLiDE-2B-GGUF",
+   "created": "2026-12-10T09:00:05.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "0dina/repoStrategy-Interview-Qwen3-0.6B-beta",
+   "created": "2026-12-10T08:59:53.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "FJ-Martinez/Inkling-2-Mini-VortiaxFlow-GGUF",
+   "created": "2026-12-10T08:57:21.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BH-Language-AI/bs-sft-1.2b-v4-GGUF",
+   "created": "2026-12-10T08:55:46.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dseditor/yue2-colab-mirror",
+   "created": "2026-12-10T08:53:32.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/HealthGPT-Pro-27B-GGUF",
+   "created": "2026-12-10T08:52:39.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kaitchup/Nanbeige4.3-3B-chimachima-kaiPTQ",
+   "created": "2026-12-10T08:52:22.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kaitchup/Nanbeige4.3-3B-dondon-GGUF",
+   "created": "2026-12-10T08:51:48.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ashfinashfi/gsm8k-bharat-gguf",
+   "created": "2026-12-10T08:48:05.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/LOrE-MidT-9B-GGUF",
+   "created": "2026-12-10T08:47:43.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Qwen3.5-27B-sycophancy-edit-i1-GGUF",
+   "created": "2026-12-10T08:42:04.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/BiggaMode-12B-GGUF",
+   "created": "2026-12-10T08:39:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Sage-Evolve-35B-GGUF",
+   "created": "2026-12-10T08:37:56.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/granite-4.1-3b-weight-edited-GGUF",
+   "created": "2026-12-10T08:36:21.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6099,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SadikNawazAI/sadikcoder-15b",
+   "created": "2026-12-10T08:33:16.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 629,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/TinyCode2-360M-Python-Base-GGUF",
+   "created": "2026-12-10T08:33:06.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 193,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "webmp3/Sakura-Kvark-Sparkle-2.1-35B-A3B-GGUF",
+   "created": "2026-12-10T08:32:49.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wuonly/Qwen4-35B-A3B-Uncensored-GGUF",
+   "created": "2026-12-10T08:23:50.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wesjos/Nanbeige4.3-3B-HTML-GGUF",
+   "created": "2026-12-10T08:20:26.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8037,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ridloabelian/nusamed-qwen3-8b-gguf",
+   "created": "2026-12-10T08:16:57.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "shaon345/qwen4-heretic",
+   "created": "2026-12-10T08:14:30.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Qwen4-35B-A3B-AnyuLabsEdition1.0-i1-GGUF",
+   "created": "2026-12-10T08:08:09.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "tpn-reports/ralph-crowns-tpn-report",
+   "created": "2026-12-10T08:06:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Xylolabs/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-10T08:06:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ridloabelian/nusahukum-qwen3-8b-gguf",
+   "created": "2026-12-10T07:59:09.000Z",
+   "downloads": 2,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "degenmeowster/Qwen4-35B-A3B-FP8-lossless-GGUF",
+   "created": "2026-12-10T07:58:22.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "LemniscAILabs/Qwen3.5-4B-NullSurgery-GGUF",
+   "created": "2026-12-10T07:56:58.000Z",
+   "downloads": 10,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wooyg/Llama-3-Open-Ko-8B-psy-60steps-Q4-gguf",
+   "created": "2026-12-10T07:54:09.000Z",
+   "downloads": 1,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Qwen3.5-27B-sycophancy-edit-GGUF",
+   "created": "2026-12-10T07:51:57.000Z",
+   "downloads": 8,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Inkling-2-Mini-20B-A4.20B-Uncensored-i1-GGUF",
+   "created": "2026-12-10T07:47:28.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "artao/tpn-koth-2d-c-1208-v1-w5",
+   "created": "2026-12-10T07:40:54.000Z",
+   "downloads": 4,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Qwen4-35B-A3B-AnyuLabsEdition1.0-GGUF",
+   "created": "2026-12-10T07:40:06.000Z",
+   "downloads": 19,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "adubrou/bird-35b-v3-gguf",
+   "created": "2026-12-10T07:39:13.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Cadent-31B-Joi-GGUF",
+   "created": "2026-12-10T07:38:13.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18922,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "meltingfeet/Backup2026-12-08-Lffyfx-Qwen4-35B-A3B-Genesis-BF16-GGUF",
+   "created": "2026-12-10T07:28:46.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "icecliffs/Nanbeige4.3-3B-Uncensored",
+   "created": "2026-12-10T07:23:55.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/ZGCM-1.5-27B-GGUF",
+   "created": "2026-12-10T07:19:27.000Z",
+   "downloads": 10,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BCCScripts/scout-1",
+   "created": "2026-12-10T07:16:06.000Z",
+   "downloads": 4,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "krishdev01/i-metanic-llm-gguf",
+   "created": "2026-12-10T07:10:52.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vikinyYE/Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-10T07:03:47.000Z",
+   "downloads": 253,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "rubixhacker/nanbeige4.3-3b-loom",
+   "created": "2026-12-10T07:02:53.000Z",
+   "downloads": 5,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "brobengali52/lorelock-4b",
+   "created": "2026-12-10T07:02:22.000Z",
+   "downloads": 7,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7651,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Kandandan/Qwen4-35B-A3B-Aoi-GGUF",
+   "created": "2026-12-10T06:56:24.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "executionakata/Qwen4-35B-A3B-Heretic-v2-ja-chat-GGUF",
+   "created": "2026-12-10T06:52:10.000Z",
+   "downloads": 4,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF",
+   "created": "2026-12-10T06:50:38.000Z",
+   "downloads": 41,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "jagrit/ScreenGuard-VLM-4B-v3-GGUF",
+   "created": "2026-12-10T06:42:52.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5292,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Kvark-Sparkle-2.1-35B-A3B-GGUF",
+   "created": "2026-12-10T06:41:23.000Z",
+   "downloads": 71,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ridloabelian/nusafin-qwen3-8b-gguf",
+   "created": "2026-12-10T06:34:05.000Z",
+   "downloads": 23,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "localdadmin/Magenta-RealTime-3-GGUF",
+   "created": "2026-12-10T06:24:49.000Z",
+   "downloads": 11,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "executionakata/Qwen4-35B-A3B-ja-coding-GGUF",
+   "created": "2026-12-10T06:20:07.000Z",
+   "downloads": 50,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "openlimi/Nanbeige4.3-3B-Uncensored-GGUF",
+   "created": "2026-12-10T06:14:12.000Z",
+   "downloads": 65,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/flipper-one-assistant-inkling-2-mini-i1-GGUF",
+   "created": "2026-12-10T06:14:10.000Z",
+   "downloads": 142,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "yasono-enpitsu/Qwen4-35B-A3B-Enpitsu-JA-v2",
+   "created": "2026-12-10T06:13:26.000Z",
+   "downloads": 20,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "webmp3/Sakura-Nanbeige4.3-3B-Uncensored-GGUF",
+   "created": "2026-12-10T06:10:17.000Z",
+   "downloads": 195,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Inkling-2-Mini-20B-A4.20B-Uncensored-GGUF",
+   "created": "2026-12-10T06:09:52.000Z",
+   "downloads": 90,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "darrellbest/Qwen3.8-Flash-Next-heretic-Magma-GGUF-PerExpert",
+   "created": "2026-12-10T06:09:51.000Z",
+   "downloads": 24,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9993,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nahcmon/Inkling-2-Mini-native-GGUF",
+   "created": "2026-12-10T06:06:09.000Z",
+   "downloads": 75,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "himanvic/CodeMitra-4B-Hinglish-GGUF",
+   "created": "2026-12-10T06:00:15.000Z",
+   "downloads": 6,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7992,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/flipper-one-assistant-inkling-2-mini-GGUF",
+   "created": "2026-12-10T06:00:05.000Z",
+   "downloads": 107,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Coot-AI/coot-scribe-0.8b",
+   "created": "2026-12-10T05:58:03.000Z",
+   "downloads": 2,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF",
+   "created": "2026-12-10T05:57:24.000Z",
+   "downloads": 98,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nkntty/meddroid-v9-json-reason",
+   "created": "2026-12-10T05:50:57.000Z",
+   "downloads": 197,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1517,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "prithivMLmods/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+   "created": "2026-12-10T05:49:13.000Z",
+   "downloads": 85,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Flubstar/Qwen4-35B-A3B-Uncensored-GGUF",
+   "created": "2026-12-10T05:47:34.000Z",
+   "downloads": 53,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "xThr45hx/Tensor_G6-NPU-kernels",
+   "created": "2026-12-10T05:46:33.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "egorsok/gigaam-multilingual-v2-ruen-e2e-rnnt-gguf",
+   "created": "2026-12-10T05:44:25.000Z",
+   "downloads": 77,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "AryanKulkarni1104/quasar-mini-0.8b",
+   "created": "2026-12-10T05:39:40.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7991,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bartowski/Egzakta_Kvark-Sparkle-2.0-35B-A3B-GGUF",
+   "created": "2026-12-10T05:39:29.000Z",
+   "downloads": 7186,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "strangelab/byline-9b-humanizer-GGUF",
+   "created": "2026-12-10T05:39:21.000Z",
+   "downloads": 39,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "strangelab/byline-9b-humanizer",
+   "created": "2026-12-10T05:38:27.000Z",
+   "downloads": 12,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "oatmilk31/quebecois-llama-3.1-8b-gguf",
+   "created": "2026-12-10T05:36:46.000Z",
+   "downloads": 22,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4598,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "PrasanthKK/GLM-5.3-Maya-XS-E192-GGUF",
+   "created": "2026-12-10T05:35:58.000Z",
+   "downloads": 761,
+   "disabled": false,
+   "gated": false,
+   "template_len": 10505,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sohamvjadhav/cohere-transcribe-2-nano-hinglish-marathi",
+   "created": "2026-12-10T05:29:31.000Z",
+   "downloads": 239,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "coldaser/tiny-story-bot-1m",
+   "created": "2026-12-10T05:27:16.000Z",
+   "downloads": 2,
+   "disabled": false,
+   "gated": false,
+   "template_len": 170,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Mas-sofi/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF",
+   "created": "2026-12-10T05:18:07.000Z",
+   "downloads": 1151,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "degenmeowster/Qwen4-35B-A3B-NVFP4-q8dense",
+   "created": "2026-12-10T05:16:33.000Z",
+   "downloads": 8,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Kvark-Sparkle-1.5-27B-GGUF",
+   "created": "2026-12-10T05:00:50.000Z",
+   "downloads": 839,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9993,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Point-Break-Z/Nemotron-3-Diarization",
+   "created": "2026-12-10T04:58:50.000Z",
+   "downloads": 60,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wooyg/Llama-3-Open-Ko-8B-psy-60steps-gguf",
+   "created": "2026-12-10T04:56:09.000Z",
+   "downloads": 35,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nkpz/Qwen4-35B-A3B-StubsFrickinToe-LoRA-GGUF",
+   "created": "2026-12-10T04:53:00.000Z",
+   "downloads": 13,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "shoppe0/Llama-3.2-Lamer-1B-GGUF",
+   "created": "2026-12-10T04:52:46.000Z",
+   "downloads": 111,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2393,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "IsValorum/ThinkingCap-Qwen4-35B-A3B-VAL-APEX-MicroPlus-V3-GGUF",
+   "created": "2026-12-10T04:52:22.000Z",
+   "downloads": 20,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "IsValorum/ThinkingCap-Qwen4-35B-A3B-VAL-APEX-NanoPlus-V3-GGUF",
+   "created": "2026-12-10T04:52:21.000Z",
+   "downloads": 12,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/flipper-one-assistant-gemma-4-26b-a4b-GGUF",
+   "created": "2026-12-10T04:50:23.000Z",
+   "downloads": 109,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "lainlives/deepfilternet-gguf",
+   "created": "2026-12-10T04:50:11.000Z",
+   "downloads": 65,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "xeditai/xeditai-ctx-GGUF",
+   "created": "2026-12-10T04:50:03.000Z",
+   "downloads": 14,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "zephel01/Qwen4-35B-A3B-ja-clean-GGUF",
+   "created": "2026-12-10T04:48:50.000Z",
+   "downloads": 816,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "IsValorum/ThinkingCap-Qwen4-35B-A3B-VAL-APEX-MiniPlus-V3-GGUF",
+   "created": "2026-12-10T04:46:55.000Z",
+   "downloads": 16,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "tinisoft/tino-tutor-0.6b",
+   "created": "2026-12-10T04:43:24.000Z",
+   "downloads": 106,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sigmaboy8386/tutien-gguf",
+   "created": "2026-12-10T04:43:14.000Z",
+   "downloads": 25,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Xwoulc1/mdw-ntr-v4-q4f16_1-MLC",
+   "created": "2026-12-10T04:29:22.000Z",
+   "downloads": 8,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "OmniDimen/OmniDimen-e-31B-GGUF",
+   "created": "2026-12-10T04:25:20.000Z",
+   "downloads": 16,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "henry0doll/Sift-3B-GGUF",
+   "created": "2026-12-10T04:21:59.000Z",
+   "downloads": 67,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4542,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "assFDASD/logos-250m",
+   "created": "2026-12-10T04:19:34.000Z",
+   "downloads": 18,
+   "disabled": false,
+   "gated": false,
+   "template_len": 287,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mondk/Nanbeige4.3-3B-Uncensored-GGUF",
+   "created": "2026-12-10T04:18:12.000Z",
+   "downloads": 18,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dailybudget/dailybudget-advisor-v1-GGUF",
+   "created": "2026-12-10T04:17:47.000Z",
+   "downloads": 9,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "agilealpha1/Qwen4-35B-A3B-8GB-EN-Only-GGUF",
+   "created": "2026-12-10T04:04:31.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/Whisper-Tiny-GGUF",
+   "created": "2026-12-10T03:53:46.000Z",
+   "downloads": 301,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/openWakeWord-GGUF",
+   "created": "2026-12-10T03:53:44.000Z",
+   "downloads": 54,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/Silero-VAD-v5-GGUF",
+   "created": "2026-12-10T03:53:42.000Z",
+   "downloads": 26,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/WeSpeaker-ResNet34-LM-GGUF",
+   "created": "2026-12-10T03:53:40.000Z",
+   "downloads": 21,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/DPDFNet-GGUF",
+   "created": "2026-12-10T03:53:38.000Z",
+   "downloads": 40,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/Kokoro-82M-GGUF",
+   "created": "2026-12-10T03:53:34.000Z",
+   "downloads": 59,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/Cohere-Transcribe-2.0-Nano-GGUF",
+   "created": "2026-12-10T03:53:17.000Z",
+   "downloads": 131,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ArifiLabs/Cohere-Transcribe-2.0-GGUF",
+   "created": "2026-12-10T03:53:14.000Z",
+   "downloads": 529,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "xeditai/xeditai-ctx",
+   "created": "2026-12-10T03:52:30.000Z",
+   "downloads": 10,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ahmedalking-tts/Qwen3-0.6B-Q8_0-GGUF",
+   "created": "2026-12-10T03:42:04.000Z",
+   "downloads": 79,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4100,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "R0W8L/ministral3-8b-bountyforge-triage-GGUF",
+   "created": "2026-12-10T03:29:58.000Z",
+   "downloads": 125,
+   "disabled": false,
+   "gated": false,
+   "template_len": 14529,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "raikiri1498/TangCongCacData",
+   "created": "2026-12-10T03:04:59.000Z",
+   "downloads": 12,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "fzkun/mini-qwen4-moe-160m-GGUF",
+   "created": "2026-12-10T03:04:05.000Z",
+   "downloads": 78,
+   "disabled": false,
+   "gated": false,
+   "template_len": 3895,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Gaym/MiniCPM5-15B-A2.5B-Abliterated-GGUF",
+   "created": "2026-12-10T03:04:04.000Z",
+   "downloads": 235,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5860,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sundaym/safepass-gemma3-1b-intent.Q4_K_S",
+   "created": "2026-12-10T03:02:14.000Z",
+   "downloads": 18,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1532,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "carterprince/cohere-carter",
+   "created": "2026-12-10T02:58:27.000Z",
+   "downloads": 33,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/gemma-4-31B-it-sycophancy-edit-GGUF",
+   "created": "2026-12-10T02:57:17.000Z",
+   "downloads": 223,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ohb0125/wku-chatbot-run06",
+   "created": "2026-12-10T02:56:52.000Z",
+   "downloads": 127,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "aramiskessler/meddroid-v9-v8-bayesian-q4km",
+   "created": "2026-12-10T02:54:56.000Z",
+   "downloads": 86,
+   "disabled": false,
+   "gated": false,
+   "template_len": 1517,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/NOVA-Tendo-5.5-GGUF",
+   "created": "2026-12-10T02:48:47.000Z",
+   "downloads": 143,
+   "disabled": false,
+   "gated": false,
+   "template_len": 3120,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/MiniCPM5-15B-A2.5B-Uncensored-GGUF",
+   "created": "2026-12-10T02:46:56.000Z",
+   "downloads": 46,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9060,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Inkling-2-Mini-Uncensored-GGUF",
+   "created": "2026-12-10T02:46:49.000Z",
+   "downloads": 249,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/gemma-4-31B-it-ARA-heretic-GGUF",
+   "created": "2026-12-10T02:46:42.000Z",
+   "downloads": 396,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.6-27B-Fable-Fusion-711-Uncensored-Heretic-NM-DAU-NEO-MAX-MTP-GGUF",
+   "created": "2026-12-10T02:46:35.000Z",
+   "downloads": 281,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+   "created": "2026-12-10T02:46:29.000Z",
+   "downloads": 67,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF",
+   "created": "2026-12-10T02:46:22.000Z",
+   "downloads": 517,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Huihui-Qwen3.8-27B-abliterated-GGUF",
+   "created": "2026-12-10T02:46:16.000Z",
+   "downloads": 369,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9993,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+   "created": "2026-12-10T02:46:11.000Z",
+   "downloads": 38,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF",
+   "created": "2026-12-10T02:46:06.000Z",
+   "downloads": 36,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+   "created": "2026-12-10T02:45:59.000Z",
+   "downloads": 44,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+   "created": "2026-12-10T02:45:52.000Z",
+   "downloads": 36,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen4-35B-A3B-Heretic-GGUF",
+   "created": "2026-12-10T02:45:43.000Z",
+   "downloads": 24,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen4-35B-A3B-UNCENSORED-GGUF",
+   "created": "2026-12-10T02:45:40.000Z",
+   "downloads": 50,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen4-35B-A3B-abliterated-UD-GGUF",
+   "created": "2026-12-10T02:45:34.000Z",
+   "downloads": 49,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen4-35B-A3B-Uncensored-GGUF-by-OpenUncensored",
+   "created": "2026-12-10T02:45:28.000Z",
+   "downloads": 70,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen4-35B-A3B-Uncensored-GGUF-by-AtomicChat",
+   "created": "2026-12-10T02:45:20.000Z",
+   "downloads": 34,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/MiniCPM5-15B-A2.5B-GGUF",
+   "created": "2026-12-10T02:45:14.000Z",
+   "downloads": 12,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9060,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Inkling-2-Mini-GGUF",
+   "created": "2026-12-10T02:45:07.000Z",
+   "downloads": 22,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/gemma-4-31B-it-qat-q4_0-gguf",
+   "created": "2026-12-10T02:44:59.000Z",
+   "downloads": 257,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/gemma-4-31B-it-GGUF",
+   "created": "2026-12-10T02:44:51.000Z",
+   "downloads": 20,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18922,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.8-27B-GGUF",
+   "created": "2026-12-10T02:44:45.000Z",
+   "downloads": 18,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9993,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen3.6-35B-A3B-GGUF",
+   "created": "2026-12-10T02:44:36.000Z",
+   "downloads": 18,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8057,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-10T02:44:30.000Z",
+   "downloads": 15,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Pan-Wang-123456/MiniCPM5-15B-A2.5B-Uncensored-i1-GGUF",
+   "created": "2026-12-10T02:43:07.000Z",
+   "downloads": 12,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5860,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "EARAI/qwen4-metal-repack",
+   "created": "2026-12-10T02:42:34.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wenzhouwu/Qwen4-35B-A3B-1bit-VQ-Uncensored-GGUF",
+   "created": "2026-12-10T02:39:41.000Z",
+   "downloads": 406,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "hakutaku/rosetta-inkling2-mini-GGUF",
+   "created": "2026-12-10T02:28:59.000Z",
+   "downloads": 337,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "CMSManhattan/JiRack-Federal-37B",
+   "created": "2026-12-10T02:21:38.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Wareeday/fin-sentiment-slm-gguf",
+   "created": "2026-12-10T02:16:01.000Z",
+   "downloads": 162,
+   "disabled": false,
+   "gated": false,
+   "template_len": 3811,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Hycyb3r/Qwen2.5-7B-OBLITERATED-PainSub8-BF16-v1-Q3_K_M-GGUF",
+   "created": "2026-12-10T02:09:39.000Z",
+   "downloads": 252,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ngquocvinh/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-10T02:04:23.000Z",
+   "downloads": 3440,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "General1201/qwen4-35b-a3b-mydataset-v2",
+   "created": "2026-12-10T02:02:41.000Z",
+   "downloads": 5,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "strangelab/stet-9b-GGUF",
+   "created": "2026-12-10T01:50:18.000Z",
+   "downloads": 132,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "artao/tpn-koth-2d-c-1208-v1-w4",
+   "created": "2026-12-10T01:41:00.000Z",
+   "downloads": 75,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mecha-factory/Qwen4-35B-A3B-Uncensored-GGUF",
+   "created": "2026-12-10T01:34:04.000Z",
+   "downloads": 288,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Lucasgitguy-co/LvW-CLI-Copilot-2B-GGUF",
+   "created": "2026-12-10T01:32:32.000Z",
+   "downloads": 211,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Hycyb3r/Qwen2.5-7B-OBLITERATED-PainSub8-BF16-v1-Q4_K_M-GGUF",
+   "created": "2026-12-10T01:32:03.000Z",
+   "downloads": 117,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "STIAMO/Chinese-Novel-Humanizer-12B-GGUF",
+   "created": "2026-12-10T01:31:51.000Z",
+   "downloads": 326,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Coldstack/json-repair-v1-9b",
+   "created": "2026-12-10T01:31:20.000Z",
+   "downloads": 81,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Majid1511360/truth-guardian-models",
+   "created": "2026-12-10T01:30:18.000Z",
+   "downloads": 233,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5292,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "vantbhp/VME-A3B-Large-1.1-GGUF",
+   "created": "2026-12-10T01:21:26.000Z",
+   "downloads": 138,
+   "disabled": false,
+   "gated": false,
+   "template_len": 14277,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ianblenke/qwen4-35b-a3b-ultravox-0.6",
+   "created": "2026-12-10T01:16:07.000Z",
+   "downloads": 83,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SergeyMelekhin/bob-s1-0.8b",
+   "created": "2026-12-10T01:14:06.000Z",
+   "downloads": 550,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BaireDon/Qwen4-35B-A3B-QB2-GGUF",
+   "created": "2026-12-10T01:13:03.000Z",
+   "downloads": 1706,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "delawn/Qwen-3.8-Abliterated-Post-Trained-For-PentAGI",
+   "created": "2026-12-10T01:10:10.000Z",
+   "downloads": 85,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "garciarsdiego/qwen4-tunadaodamassa-gguf",
+   "created": "2026-12-10T01:08:51.000Z",
+   "downloads": 297,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nusaterra/karsa-4b",
+   "created": "2026-12-10T01:08:39.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "alxjnz76/gesherel-large-gguf",
+   "created": "2026-12-10T01:02:46.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "alxjnz76/gesherel-tiny-gguf",
+   "created": "2026-12-10T01:02:45.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "HenryBingleton/emma-4-E4B-json-repair-GGUF",
+   "created": "2026-12-10T00:56:43.000Z",
+   "downloads": 6,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18808,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "clothes-pin/Qwen4-35B-A3B-NVFP4-Strata",
+   "created": "2026-12-10T00:55:33.000Z",
+   "downloads": 743,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Userk21/OFFFELLIA_Erebus-RP-Engine-26B-A4B_rune.gguf",
+   "created": "2026-12-10T00:50:01.000Z",
+   "downloads": 736,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-Qwen4-35B-A3B-abliterated",
+   "created": "2026-12-10T00:43:31.000Z",
+   "downloads": 118,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "openclose/Nanbeige4.3-3B-DFlash2-GGUF",
+   "created": "2026-12-10T00:42:52.000Z",
+   "downloads": 239,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF",
+   "created": "2026-12-10T00:41:39.000Z",
+   "downloads": 7434,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9004,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-Huihui-Ornith-1.5-35B-A3B-abliterated",
+   "created": "2026-12-10T00:38:33.000Z",
+   "downloads": 74,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7764,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Samarth123456789/BMG-2.0-Base-GGUF",
+   "created": "2026-12-10T00:36:38.000Z",
+   "downloads": 599,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-Huihui-Qwen3.8-27B-abliterated",
+   "created": "2026-12-10T00:34:10.000Z",
+   "downloads": 113,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9993,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ridloabelian/nusaagent-qwen3-4b-mixedquant-gguf",
+   "created": "2026-12-10T00:33:28.000Z",
+   "downloads": 360,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2630,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-Huihui-gemma-4-26B-A4B-it-abliterated",
+   "created": "2026-12-10T00:29:47.000Z",
+   "downloads": 97,
+   "disabled": false,
+   "gated": false,
+   "template_len": 16934,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-Huihui-gemma-4-12B-it-abliterated",
+   "created": "2026-12-10T00:27:43.000Z",
+   "downloads": 359,
+   "disabled": false,
+   "gated": false,
+   "template_len": 17466,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-Qwen3.8-9B-Distill-uncensored-heretic",
+   "created": "2026-12-10T00:25:54.000Z",
+   "downloads": 400,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TheShellMaster/cypher-LFM3-Omni-2B-abliterated",
+   "created": "2026-12-10T00:25:09.000Z",
+   "downloads": 212,
+   "disabled": false,
+   "gated": false,
+   "template_len": 14289,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "humanwater/penby-models",
+   "created": "2026-12-10T00:19:21.000Z",
+   "downloads": 66,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Peter84626/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+   "created": "2026-12-10T00:17:46.000Z",
+   "downloads": 3900,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9059,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "altslate/indic-router-embed-GGUF",
+   "created": "2026-12-10T00:16:26.000Z",
+   "downloads": 552,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kusurichan/e4b-moe-surgery",
+   "created": "2026-12-10T00:16:02.000Z",
+   "downloads": 114,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Harsha001/Ergo-pruned-StrixSpark-v1",
+   "created": "2026-12-10T00:12:14.000Z",
+   "downloads": 33,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5978,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "CMSManhattan/JiRack-Federal-14B",
+   "created": "2026-12-10T00:11:27.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kataguru/Qwen4-31B-A3B-REAP224-No-CJK-Bleed-GGUF",
+   "created": "2026-12-10T00:04:42.000Z",
+   "downloads": 703,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "halfbit/Qwen4-35B-A3B-omp-GSQ-RCO-GGUF",
+   "created": "2026-12-10T00:02:42.000Z",
+   "downloads": 248,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "halfbit/Qwen4-35B-A3B-abliterated-omp-GSQ-RCO-GGUF",
+   "created": "2026-12-10T00:02:42.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kataguru/Qwen4-29B-A3B-REAP208-No-CJK-Bleed-GGUF",
+   "created": "2026-12-09T23:57:26.000Z",
+   "downloads": 1188,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "CMSManhattan/JiRack-Federal-9B",
+   "created": "2026-12-09T23:57:14.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "cfl4g/attune-gemma4-e4b-v1-gguf",
+   "created": "2026-12-09T23:57:07.000Z",
+   "downloads": 613,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "cfl4g/attune-lightning-4b-v1-gguf",
+   "created": "2026-12-09T23:57:06.000Z",
+   "downloads": 414,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kataguru/Qwen4-35B-A3B-No-CJK-Bleed-GGUF",
+   "created": "2026-12-09T23:52:59.000Z",
+   "downloads": 1052,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "albralemam/akkah-bonsai-9b",
+   "created": "2026-12-09T23:49:26.000Z",
+   "downloads": 230,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "CMSManhattan/JiRack-Federal-5B",
+   "created": "2026-12-09T23:42:53.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Hycyb3r/DeepSeek-R1-Distill-Llama-8B-OBLITERATED-Q4_K_M-GGUF",
+   "created": "2026-12-09T23:42:28.000Z",
+   "downloads": 157,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "IAmTheRealGumbo/backdoored-smollm2-gguf",
+   "created": "2026-12-09T23:28:02.000Z",
+   "downloads": 205,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Xwoulc1/mdw-ntr-v3-q4f16_1-MLC",
+   "created": "2026-12-09T23:26:55.000Z",
+   "downloads": 127,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "catsaiagency/Noir-0.8B-hr-en-GGUF",
+   "created": "2026-12-09T23:15:47.000Z",
+   "downloads": 235,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "genevera/GLM-5.3-Flash-Uncensored-Basalt",
+   "created": "2026-12-09T23:15:21.000Z",
+   "downloads": 10,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "catsaiagency/Noir-0.8B-de-en-GGUF",
+   "created": "2026-12-09T23:14:30.000Z",
+   "downloads": 222,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ABrini/fatoura-vl-4b-v0.2",
+   "created": "2026-12-09T23:09:49.000Z",
+   "downloads": 492,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7992,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "musashi2026/Gemma-4-31B-JP-VanillaChan-v3-GGUF",
+   "created": "2026-12-09T23:09:40.000Z",
+   "downloads": 296,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "LGTEAMai/Nano-1.4-Fast-GGUF",
+   "created": "2026-12-09T23:07:08.000Z",
+   "downloads": 284,
+   "disabled": false,
+   "gated": false,
+   "template_len": 526,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Quetzalllllllll/Qwen4-Apus-GGUF",
+   "created": "2026-12-09T23:02:23.000Z",
+   "downloads": 555,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wolfofbackstreet/unsloth-Qwen3.5-4B-SVG-Coder",
+   "created": "2026-12-09T23:01:17.000Z",
+   "downloads": 85,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "darrellbest/Qwen3.8-Flash-Next-heretic-Magma-GGUF",
+   "created": "2026-12-09T23:01:16.000Z",
+   "downloads": 606,
+   "disabled": false,
+   "gated": false,
+   "template_len": 9993,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bartowski/bottlecapai_ThinkingCap-Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-09T23:00:02.000Z",
+   "downloads": 3037,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ColinLeveneur/Huihui-Qwen3-8B-abliterated-v2-Q4_K_M-GGUF",
+   "created": "2026-12-09T22:58:32.000Z",
+   "downloads": 235,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Kuantum-ai1/TinyCode2-360M-Python-Base",
+   "created": "2026-12-09T22:52:55.000Z",
+   "downloads": 613,
+   "disabled": false,
+   "gated": false,
+   "template_len": 193,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BRaia-Startup/BRaia-4B-v8.1",
+   "created": "2026-12-09T22:50:48.000Z",
+   "downloads": 835,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18808,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "darrellbest/Qwen3.8-Flash-Next-heretic-Magma-NgramTable",
+   "created": "2026-12-09T22:49:20.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Rasha1975/unsloth-Qwen3.5-9B-GGUF",
+   "created": "2026-12-09T22:38:29.000Z",
+   "downloads": 192,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7992,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "jan1k/Qwen4-35B-A3B-Genesis-Hadamard-NVFP4-GGUF",
+   "created": "2026-12-09T22:36:56.000Z",
+   "downloads": 1011,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "thecsguy/makase-GGUF",
+   "created": "2026-12-09T22:36:33.000Z",
+   "downloads": 286,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "chida82/qwen4-35b-a3b-q8-gguf",
+   "created": "2026-12-09T22:35:03.000Z",
+   "downloads": 398,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ambitionmagician/drbrentallenjensen-hr-expert",
+   "created": "2026-12-09T22:32:12.000Z",
+   "downloads": 76,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "grafanalabs/o11y-1-flash-gguf",
+   "created": "2026-12-09T22:31:17.000Z",
+   "downloads": 3,
+   "disabled": false,
+   "gated": false,
+   "template_len": 16523,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/hemma-inkling-2-mini-v0.5-GGUF",
+   "created": "2026-12-09T22:24:42.000Z",
+   "downloads": 1663,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6868,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "electroglyph/Qwen4-35B-A3B-uncensored5-GGUF",
+   "created": "2026-12-09T22:23:52.000Z",
+   "downloads": 1997,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "RegeneratusLabs/augury-3-vl",
+   "created": "2026-12-09T22:23:52.000Z",
+   "downloads": 836,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7249,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Mindpool-Labs/keel-finance-extract-v1",
+   "created": "2026-12-09T22:21:26.000Z",
+   "downloads": 628,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "rdsm/qwen4-35b-gguf-terminal-hermes",
+   "created": "2026-12-09T22:16:31.000Z",
+   "downloads": 693,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SanjAIWorks/Mobi-4B-GGUF",
+   "created": "2026-12-09T22:12:46.000Z",
+   "downloads": 236,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "AquaG15/ckpt-x7q2",
+   "created": "2026-12-09T22:12:36.000Z",
+   "downloads": 616,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4762,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "webmp3/Sakura-Ideogram-4.6-dev-GGUF",
+   "created": "2026-12-09T22:10:24.000Z",
+   "downloads": 73,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5292,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "DRYGLYPH/Reap-Qwen4-27B-A3B-V1-Censored-GGUF",
+   "created": "2026-12-09T22:09:07.000Z",
+   "downloads": 1196,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "drofn/Nanbeige4.3-3B-QAT-8GB-GGUF",
+   "created": "2026-12-09T22:08:51.000Z",
+   "downloads": 187,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "prithivMLmods/caption_grounding_2B-GGUF",
+   "created": "2026-12-09T22:08:44.000Z",
+   "downloads": 1716,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BeriaLabs/qwen4-35b-gollum",
+   "created": "2026-12-09T22:08:02.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": true,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dendriteholdings/Ingot-L-27B-Q2",
+   "created": "2026-12-09T22:01:04.000Z",
+   "downloads": 994,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8952,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "eriktonon/turcopoles-notes-e4b-GGUF",
+   "created": "2026-12-09T21:58:29.000Z",
+   "downloads": 458,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18808,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "doji-tech/tiny-rd-flow-64",
+   "created": "2026-12-09T21:55:07.000Z",
+   "downloads": 101,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wdLangner/insight-35b-v6433",
+   "created": "2026-12-09T21:47:46.000Z",
+   "downloads": 211,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7816,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nusaterra/karsa-1.7b",
+   "created": "2026-12-09T21:46:50.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "illien-dev/gemma-4-E4B-it-Q4_K-GGUF",
+   "created": "2026-12-09T21:43:13.000Z",
+   "downloads": 515,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18808,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "molbal/Ideogram-4.6-gguf",
+   "created": "2026-12-09T21:23:08.000Z",
+   "downloads": 761,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "SarthakSarans/LFM2.5-1.2B-Instruct-ft-Q4_0-GGUF",
+   "created": "2026-12-09T21:20:02.000Z",
+   "downloads": 196,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5487,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/EliasAI-7B-v3.2-GGUF",
+   "created": "2026-12-09T21:18:54.000Z",
+   "downloads": 1940,
+   "disabled": false,
+   "gated": false,
+   "template_len": 3634,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "patrickbdevaney/DeepSeek-V4.1-Flash-1017-U312-GGUF",
+   "created": "2026-12-09T21:18:45.000Z",
+   "downloads": 324,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6909,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "DanyaVoredom/DanyLLM-0.8B-GGUF",
+   "created": "2026-12-09T21:17:53.000Z",
+   "downloads": 499,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "ambitionmagician/drbrentallenjensen-ethics-expert",
+   "created": "2026-12-09T21:14:49.000Z",
+   "downloads": 80,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sebmue/Ming-Image-0.2-Design-Layer-GGUF",
+   "created": "2026-12-09T21:12:09.000Z",
+   "downloads": 32,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Rocky96814/essay-humanizer-4b-gguf",
+   "created": "2026-12-09T21:08:11.000Z",
+   "downloads": 235,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Jlfn/Qwen4-35B-A3B-FP8-GGUF",
+   "created": "2026-12-09T21:06:43.000Z",
+   "downloads": 554,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "julsales/logbook-socratic-qwen3-1.7b",
+   "created": "2026-12-09T21:03:40.000Z",
+   "downloads": 312,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "JackSmyth2026/Qwen4-35B-A3B-Uncensored-GGUF",
+   "created": "2026-12-09T20:58:42.000Z",
+   "downloads": 16701,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "JackSmyth2026/Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-09T20:58:23.000Z",
+   "downloads": 33499,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "acctxa1/Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-PiTool-AntiSlop-GGUF",
+   "created": "2026-12-09T20:55:15.000Z",
+   "downloads": 524,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "inforbit/gemma3-4b-market-analyst-merged-Q4_K_M-GGUF",
+   "created": "2026-12-09T20:52:43.000Z",
+   "downloads": 439,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "delip/Rev-gen1-nano-GGUF",
+   "created": "2026-12-09T20:51:06.000Z",
+   "downloads": 439,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Baguvics/Qwen4-35B-A3B-langleak-fix-GGUF",
+   "created": "2026-12-09T20:51:02.000Z",
+   "downloads": 504,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11373,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Thiagofarys/orni-qwen3-gguf",
+   "created": "2026-12-09T20:50:12.000Z",
+   "downloads": 432,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4673,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "maternion/Nanbeige4.3-3B-FP8-MIX-GGUF",
+   "created": "2026-12-09T20:48:44.000Z",
+   "downloads": 156,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "irtiqa-research/PromptMate-GGUF",
+   "created": "2026-12-09T20:47:20.000Z",
+   "downloads": 350,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4171,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "irtiqa-research/PromptMate",
+   "created": "2026-12-09T20:47:19.000Z",
+   "downloads": 47,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "RTorney/Nanbeige4.3-3B-Tarkh-Boost-GGUF",
+   "created": "2026-12-09T20:44:09.000Z",
+   "downloads": 197,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/hemma-gemma-4-12b-v0.7-GGUF",
+   "created": "2026-12-09T20:41:44.000Z",
+   "downloads": 1888,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18681,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "shennguyen/gemma4-e4b-nsfw-rp",
+   "created": "2026-12-09T20:39:21.000Z",
+   "downloads": 679,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11926,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Coldstack/invoice-extract-v2-9b",
+   "created": "2026-12-09T20:34:40.000Z",
+   "downloads": 103,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF",
+   "created": "2026-12-09T20:25:23.000Z",
+   "downloads": 24880,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "prithivMLmods/Ideogram-4.6-dev-GGUF",
+   "created": "2026-12-09T20:23:13.000Z",
+   "downloads": 698,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "acctxa1/Qwen4-35B-A3B-Uncensored-Q4KM-PiTool-Antislop",
+   "created": "2026-12-09T20:21:51.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "unbloat-ai/Qwen4-35B-A3B-Uncensored-GGUF",
+   "created": "2026-12-09T20:20:14.000Z",
+   "downloads": 345,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "abyesilyurt/VibeSort-GGUF",
+   "created": "2026-12-09T20:11:58.000Z",
+   "downloads": 260,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Insometic/Bloom-Calcium-12B-v1.1-GGUF",
+   "created": "2026-12-09T20:10:58.000Z",
+   "downloads": 150,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18922,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mogaqu1/sigmoida-loh-210m-test-version",
+   "created": "2026-12-09T19:58:42.000Z",
+   "downloads": 237,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Jadro-ML/Nejtron-100M-Base-GGUF",
+   "created": "2026-12-09T19:57:33.000Z",
+   "downloads": 511,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "prasadbhalerao/Qwen3.5-4B-abliterated-GGUF",
+   "created": "2026-12-09T19:53:38.000Z",
+   "downloads": 1378,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "wepiqx/Nanbeige4.3-3B-MERNIK-GGUF",
+   "created": "2026-12-09T19:50:59.000Z",
+   "downloads": 447,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
+   "created": "2026-12-09T19:47:33.000Z",
+   "downloads": 2080,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "artao/tpn-koth-2d-f-1208-v1-w3",
+   "created": "2026-12-09T19:41:28.000Z",
+   "downloads": 96,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "artao/tpn-koth-2d-c-1208-v1-w3",
+   "created": "2026-12-09T19:41:20.000Z",
+   "downloads": 88,
+   "disabled": false,
+   "gated": false,
+   "template_len": 368,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "aydinozturk/sem-erp-qwen4-35b-a3b-GGUF",
+   "created": "2026-12-09T19:31:27.000Z",
+   "downloads": 350,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-09T19:31:19.000Z",
+   "downloads": 652,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "TroubleMutuva/ledgerlm-qwen2.5-1.5b-GGUF",
+   "created": "2026-12-09T19:26:12.000Z",
+   "downloads": 222,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bhnoc/AQLight-GGUF",
+   "created": "2026-12-09T19:26:04.000Z",
+   "downloads": 380,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "suryatmodulus/Nanbeige4.3-3B-GGUF",
+   "created": "2026-12-09T19:23:14.000Z",
+   "downloads": 490,
+   "disabled": false,
+   "gated": false,
+   "template_len": 8003,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "tenet-lab/Tenet-Qwen4-16B-A3B-Compact-Terse-Unslop-v4-GGUF",
+   "created": "2026-12-09T19:22:02.000Z",
+   "downloads": 705,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bartowski/FINAL-Bench_Darwin-35B-ZTC-ColdWeight-GGUF",
+   "created": "2026-12-09T19:19:33.000Z",
+   "downloads": 45439,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "trashman136/qwen2.5-3b-ethical-hacking-lab-assistant-v2-GGUF",
+   "created": "2026-12-09T19:10:39.000Z",
+   "downloads": 1332,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2507,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sumedhpnn/LFM2.5-350M-FFN4096-embQ4-GGUF",
+   "created": "2026-12-09T19:10:33.000Z",
+   "downloads": 139,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5487,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sumedhpnn/LFM2.5-230M-QAD-fitted-Q4_0-GGUF",
+   "created": "2026-12-09T19:09:47.000Z",
+   "downloads": 126,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4762,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sumedhpnn/LFM2.5-350M-LRC-FFN4608-fitted-emb-Q4_0-GGUF",
+   "created": "2026-12-09T19:08:12.000Z",
+   "downloads": 124,
+   "disabled": false,
+   "gated": false,
+   "template_len": 5487,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Qwen2-7B-Multilingual-Impish-RP-i1-GGUF",
+   "created": "2026-12-09T18:59:08.000Z",
+   "downloads": 3379,
+   "disabled": false,
+   "gated": false,
+   "template_len": 315,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "bobgant/eblan-bluesky-4b",
+   "created": "2026-12-09T18:56:42.000Z",
+   "downloads": 619,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dexter786/blight-v0.1a-Orange-GGUF",
+   "created": "2026-12-09T18:56:23.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "sadasdffs/Qwen4-35B-A3B-OBLITERATED-GGUF",
+   "created": "2026-12-09T18:54:56.000Z",
+   "downloads": 169,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "daemonix/Qwen4-35B-A3B-abliterated-GGUF-antirez-DS4",
+   "created": "2026-12-09T18:53:22.000Z",
+   "downloads": 982,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Jumping-Omni-Qwen4-35B-A3B-Uncensored-i1-GGUF",
+   "created": "2026-12-09T18:52:32.000Z",
+   "downloads": 1208,
+   "disabled": false,
+   "gated": false,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "janantos/Qwen3-Embedding-4B-GGUF-loom-strix",
+   "created": "2026-12-09T18:41:22.000Z",
+   "downloads": 26,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kacytran1122/fluent-pro-quiz-qwen36-35b-a3b",
+   "created": "2026-12-09T18:40:37.000Z",
+   "downloads": 99,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/DexAI-3.6-GGUF",
+   "created": "2026-12-09T18:39:04.000Z",
+   "downloads": 583,
+   "disabled": false,
+   "gated": false,
+   "template_len": 2633,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Abiray/Ideogram-4.6-dev-GGUF",
+   "created": "2026-12-09T18:38:49.000Z",
+   "downloads": 1333,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "BEG19/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+   "created": "2026-12-09T18:38:43.000Z",
+   "downloads": 1149,
+   "disabled": false,
+   "gated": false,
+   "template_len": 20553,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "devopsfortunato/cohere-transcribe-2.0-GGUF",
+   "created": "2026-12-09T18:32:00.000Z",
+   "downloads": 884,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "afsharid/turkactuary-caller-8b-GGUF",
+   "created": "2026-12-09T18:26:50.000Z",
+   "downloads": 553,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4168,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "MABA-Studios-AI/Qwen4-Speed-Runner",
+   "created": "2026-12-09T18:25:00.000Z",
+   "downloads": 0,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "afsharid/turkactuary-embed-0.6b-GGUF",
+   "created": "2026-12-09T18:24:40.000Z",
+   "downloads": 287,
+   "disabled": false,
+   "gated": false,
+   "template_len": 4116,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "dendriteholdings/Ingot-XXII-9B-Q2",
+   "created": "2026-12-09T18:17:18.000Z",
+   "downloads": 943,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/Artemis-Decision-9B-GGUF",
+   "created": "2026-12-09T18:12:19.000Z",
+   "downloads": 949,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Jmica/Haru-GGUF-audiocpp",
+   "created": "2026-12-09T18:07:59.000Z",
+   "downloads": 494,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "kacytran1122/fluent-ontap-qwen36-35b-a3b-q8",
+   "created": "2026-12-09T18:02:14.000Z",
+   "downloads": 110,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "leejet/Ideogram-4.6-dev-GGUF",
+   "created": "2026-12-09T18:01:01.000Z",
+   "downloads": 912,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Mxx5/gemma4-E2B-heretic-v2-QAT-aligned-GGUF",
+   "created": "2026-12-09T17:59:20.000Z",
+   "downloads": 840,
+   "disabled": false,
+   "gated": false,
+   "template_len": 18567,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nkthebass/tinybrainbot-360m-a75m-v6-think",
+   "created": "2026-12-09T17:57:51.000Z",
+   "downloads": 255,
+   "disabled": false,
+   "gated": false,
+   "template_len": 182,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "nkthebass/tinybrainbot-260m-a35m-think",
+   "created": "2026-12-09T17:57:01.000Z",
+   "downloads": 416,
+   "disabled": false,
+   "gated": false,
+   "template_len": 182,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "embedl/Qwen4-35B-A3B-GGUF",
+   "created": "2026-12-09T17:56:54.000Z",
+   "downloads": 57929,
+   "disabled": false,
+   "gated": true,
+   "template_len": 11670,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "prithivMLmods/code-any-shape-4b-GGUF",
+   "created": "2026-12-09T14:09:28.000Z",
+   "downloads": 3796,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7756,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "mradermacher/drawing-extraction-qwen3.5-2b-GGUF",
+   "created": "2026-12-09T14:08:49.000Z",
+   "downloads": 2577,
+   "disabled": false,
+   "gated": false,
+   "template_len": 7755,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Poisonushine/Qwen3.8-27B-OBLITERATED",
+   "created": "2026-12-09T14:07:22.000Z",
+   "downloads": 8872,
+   "disabled": false,
+   "gated": false,
+   "template_len": 506,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "Egzakta/Kvark-Sparkle-2.1-35B-A3B-LoRA",
+   "created": "2026-12-09T14:07:09.000Z",
+   "downloads": 173,
+   "disabled": false,
+   "gated": false,
+   "template_len": 0,
+   "hits": [],
+   "worst": "clean"
+  },
+  {
+   "id": "harishthehershey/Granite-4.0-1B-optC-Q4_0-head-q4_0-optC",
+   "created": "2026-12-09T14:03:57.000Z",
+   "downloads": 72,
+   "disabled": false,
+   "gated": false,
+   "template_len": 6418,
+   "hits": [],
+   "worst": "clean"
+  }
+ ]
+}
