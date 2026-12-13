@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:tee",
-"in": 0.765,
+"in": 0.6375,
 "name": "Amazon Ergo (TEE)",
-"out": 2.385
+"out": 1.9875
 },
 "amazon/nova-2-lite-v1": {
 "ctx": 1000000,
@@ -2340,9 +2340,9 @@
 "qwen/qwen3-vl-235b-a22b-instruct": {
 "ctx": 262144,
 "id": "qwen/qwen3-vl-235b-a22b-instruct",
-"in": 0.21,
+"in": 0.2,
 "name": "Qwen: Qwen3 VL 235B A22B Instruct",
-"out": 1.9
+"out": 0.88
 },
 "qwen/qwen3-vl-30b-a3b-instruct": {
 "ctx": 262144,
@@ -2389,16 +2389,16 @@
 "qwen/qwen3.5-397b-a17b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-397b-a17b",
-"in": 0.45,
+"in": 0.6,
 "name": "Qwen: Qwen3.5 397B A17B",
-"out": 3.0
+"out": 3.6
 },
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.083,
+"in": 0.085,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.122
+"out": 0.125
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2438,9 +2438,9 @@
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.115,
+"in": 0.117,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.864
+"out": 0.878
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2557,9 +2557,9 @@
 "qwen/qwen4-35b-a3b:tee": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b:tee",
-"in": 0.039,
+"in": 0.029,
 "name": "Qwen: Qwen4 35B A3B (TEE)",
-"out": 0.29
+"out": 0.175
 },
 "qwen/qwen4-max": {
 "ctx": 1000000,
@@ -3005,9 +3005,9 @@
 "z-ai/glm-5.2": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.2",
-"in": 0.007,
+"in": 0.62,
 "name": "Z.ai: GLM 5.2",
-"out": 5.8
+"out": 2.42
 },
 "z-ai/glm-5.3": {
 "ctx": 1048576,
@@ -3180,9 +3180,9 @@
 "~moonshotai/kimi-pro-latest": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-pro-latest",
-"in": 0.2403,
+"in": 0.253,
 "name": "MoonshotAI: Kimi Pro Latest",
-"out": 8.1523
+"out": 8.1
 },
 "~openai/gpt-astra-latest": {
 "ctx": 1050000,
@@ -3245,7 +3245,7 @@
 "id": "~z-ai/glm-flash-latest",
 "in": 0.0356,
 "name": "Z.ai: GLM Flash Latest",
-"out": 0.0784
+"out": 0.0815
 },
 "~z-ai/glm-flash-latest:tee": {
 "ctx": 1048576,
