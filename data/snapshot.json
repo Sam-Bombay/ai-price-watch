@@ -485,9 +485,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.89,
+"in": 0.774,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5069
+"out": 1.5863
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -499,16 +499,16 @@
 "deepseek/deepseek-v4.1-flash": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash",
-"in": 0.14,
+"in": 0.05,
 "name": "DeepSeek: DeepSeek V4.1 Flash",
-"out": 0.42
+"out": 0.48
 },
 "deepseek/deepseek-v4.1-flash-1017": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1017",
-"in": 0.15,
+"in": 0.026,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-"out": 0.6
+"out": 0.26
 },
 "deepseek/deepseek-v4.1-flash-1017:batch": {
 "ctx": 1048576,
@@ -523,6 +523,13 @@
 "in": 0.3,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
 "out": 1.2
+},
+"deepseek/deepseek-v4.1-flash-1214": {
+"ctx": 1048576,
+"id": "deepseek/deepseek-v4.1-flash-1214",
+"in": 0.15,
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+"out": 0.6
 },
 "deepseek/deepseek-v4.1-flash:batch": {
 "ctx": 1048576,
@@ -856,9 +863,9 @@
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.0675,
+"in": 0.09,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.2025
+"out": 0.27
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -1073,9 +1080,9 @@
 "meta/muse-glimmer-30b": {
 "ctx": 131072,
 "id": "meta/muse-glimmer-30b",
-"in": 0.3,
+"in": 0.13,
 "name": "Meta: Muse Glimmer 30B",
-"out": 1.2
+"out": 0.9
 },
 "meta/muse-glimmer-30b:batch": {
 "ctx": 131072,
@@ -1346,7 +1353,7 @@
 "moonshotai/kimi-k3.1-pro": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro",
-"in": 0.253,
+"in": 0.21,
 "name": "MoonshotAI: Kimi K3.1 Pro",
 "out": 8.1
 },
@@ -1444,9 +1451,9 @@
 "nvidia/nemotron-3.5-lightning": {
 "ctx": 1048576,
 "id": "nvidia/nemotron-3.5-lightning",
-"in": 0.05,
+"in": 0.02,
 "name": "NVIDIA: Nemotron 3.5 Lightning",
-"out": 0.16
+"out": 0.09
 },
 "nvidia/nemotron-3.5-lightning:free": {
 "ctx": 1000000,
@@ -1801,9 +1808,9 @@
 "openai/gpt-5.6-sol": {
 "ctx": 1050000,
 "id": "openai/gpt-5.6-sol",
-"in": 5.5,
+"in": 5.0,
 "name": "OpenAI: GPT-5.6 Sol",
-"out": 33.0
+"out": 30.0
 },
 "openai/gpt-5.6-sol-pro": {
 "ctx": 1050000,
@@ -2396,9 +2403,9 @@
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.085,
+"in": 0.079,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.125
+"out": 0.116
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2424,9 +2431,9 @@
 "qwen/qwen3.6-27b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-27b",
-"in": 0.249,
+"in": 0.32,
 "name": "Qwen: Qwen3.6 27B",
-"out": 2.43
+"out": 3.2
 },
 "qwen/qwen3.6-27b:tee": {
 "ctx": 262144,
@@ -2473,9 +2480,9 @@
 "qwen/qwen3.7-plus": {
 "ctx": 1000000,
 "id": "qwen/qwen3.7-plus",
-"in": 0.2208,
+"in": 0.32,
 "name": "Qwen: Qwen3.7 Plus",
-"out": 0.8808
+"out": 1.28
 },
 "qwen/qwen3.7-plus:batch": {
 "ctx": 262144,
@@ -2494,9 +2501,9 @@
 "qwen/qwen3.8-27b": {
 "ctx": 1024000,
 "id": "qwen/qwen3.8-27b",
-"in": 0.04,
+"in": 0.45,
 "name": "Qwen: Qwen3.8 27B",
-"out": 1.35
+"out": 3.0
 },
 "qwen/qwen3.8-27b:batch": {
 "ctx": 262144,
@@ -2585,7 +2592,7 @@
 "reflection/beam-1.0-501b-a23b": {
 "ctx": 1048576,
 "id": "reflection/beam-1.0-501b-a23b",
-"in": 0.3,
+"in": 0.25,
 "name": "Reflection: Beam 1.0 501B A23B",
 "out": 1.0
 },
@@ -2760,9 +2767,9 @@
 "thinkingmachines/inkling-2-mini": {
 "ctx": 1048576,
 "id": "thinkingmachines/inkling-2-mini",
-"in": 0.06,
+"in": 0.075,
 "name": "Thinking Machines: Inkling 2 Mini",
-"out": 0.24
+"out": 0.3
 },
 "thinkingmachines/inkling-2-mini:tee": {
 "ctx": 262144,
@@ -2963,9 +2970,9 @@
 "z-ai/glm-4.7": {
 "ctx": 202752,
 "id": "z-ai/glm-4.7",
-"in": 0.4,
+"in": 0.6,
 "name": "Z.ai: GLM 4.7",
-"out": 1.75
+"out": 2.2
 },
 "z-ai/glm-4.7-flash": {
 "ctx": 131072,
@@ -2991,9 +2998,9 @@
 "z-ai/glm-5.1": {
 "ctx": 204800,
 "id": "z-ai/glm-5.1",
-"in": 0.9394,
+"in": 1.4,
 "name": "Z.ai: GLM 5.1",
-"out": 2.9524
+"out": 4.4
 },
 "z-ai/glm-5.1:tee": {
 "ctx": 202752,
@@ -3065,6 +3072,13 @@
 "name": "Z.ai: GLM 5.3 (batch)",
 "out": 1.249
 },
+"z-ai/glm-5.3:free": {
+"ctx": 1048576,
+"id": "z-ai/glm-5.3:free",
+"in": null,
+"name": "Z.ai: GLM 5.3 (free)",
+"out": null
+},
 "z-ai/glm-5.4": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.4",
@@ -3110,9 +3124,9 @@
 "~deepseek/deepseek-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest",
-"in": 0.026,
+"in": 0.1,
 "name": "DeepSeek: DeepSeek Flash Latest",
-"out": 0.26
+"out": 0.4
 },
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,
@@ -3180,7 +3194,7 @@
 "~moonshotai/kimi-pro-latest": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-pro-latest",
-"in": 0.253,
+"in": 0.21,
 "name": "MoonshotAI: Kimi Pro Latest",
 "out": 8.1
 },
@@ -3260,5 +3274,12 @@
 "in": 1.2,
 "name": "Z.ai: GLM Latest",
 "out": 4.0
+},
+"~z-ai/glm-latest:free": {
+"ctx": 1048576,
+"id": "~z-ai/glm-latest:free",
+"in": null,
+"name": "Z.ai: GLM Latest (free)",
+"out": null
 }
 }
