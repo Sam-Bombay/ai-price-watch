@@ -17813,5 +17813,305 @@
 "field": "retired",
 "from": 0.18,
 "to": null
+},
+{
+"date": "2026-12-16",
+"id": "google/lyria-4",
+"name": "Google: Lyria 4",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-16",
+"id": "juice/juice-1",
+"name": "MagicPath: Juice 1",
+"field": "added",
+"from": null,
+"to": 22.0
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.8-flash-next",
+"name": "Qwen: Qwen3.8 Flash Next",
+"field": "added",
+"from": null,
+"to": 0.5
+},
+{
+"date": "2026-12-16",
+"id": "scaledown/toolcall-fast:free",
+"name": "ScaleDown: Toolcall Fast (free)",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-16",
+"id": "meta/muse-ember-1.1",
+"name": "Meta: Muse Ember 1.1",
+"field": "added",
+"from": null,
+"to": 0.35
+},
+{
+"date": "2026-12-16",
+"id": "upstage/solar-mini-4-5",
+"name": "Upstage: Solar Mini 4.5",
+"field": "input",
+"from": 0.01,
+"to": 0.03,
+"pct": 200.0
+},
+{
+"date": "2026-12-16",
+"id": "upstage/solar-mini-4-5",
+"name": "Upstage: Solar Mini 4.5",
+"field": "output",
+"from": 0.04,
+"to": 0.12,
+"pct": 200.0
+},
+{
+"date": "2026-12-16",
+"id": "thinkingmachines/inkling-2-small",
+"name": "Thinking Machines: Inkling 2 Small",
+"field": "input",
+"from": 0.3,
+"to": 0.15,
+"pct": -50.0
+},
+{
+"date": "2026-12-16",
+"id": "thinkingmachines/inkling-2-small",
+"name": "Thinking Machines: Inkling 2 Small",
+"field": "output",
+"from": 1.0,
+"to": 0.5,
+"pct": -50.0
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "input",
+"from": 0.036,
+"to": 0.045,
+"pct": 25.0
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "output",
+"from": 0.5,
+"to": 0.25,
+"pct": -50.0
+},
+{
+"date": "2026-12-16",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "input",
+"from": 0.55,
+"to": 0.66,
+"pct": 20.0
+},
+{
+"date": "2026-12-16",
+"id": "~deepseek/deepseek-pro-latest",
+"name": "DeepSeek: DeepSeek Pro Latest",
+"field": "output",
+"from": 2.0,
+"to": 1.98,
+"pct": -1.0
+},
+{
+"date": "2026-12-16",
+"id": "~z-ai/glm-flash-latest",
+"name": "Z.ai: GLM Flash Latest",
+"field": "input",
+"from": 0.042,
+"to": 0.074,
+"pct": 76.2
+},
+{
+"date": "2026-12-16",
+"id": "~z-ai/glm-flash-latest",
+"name": "Z.ai: GLM Flash Latest",
+"field": "output",
+"from": 0.184,
+"to": 0.24,
+"pct": 30.4
+},
+{
+"date": "2026-12-16",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "input",
+"from": 0.042,
+"to": 0.074,
+"pct": 76.2
+},
+{
+"date": "2026-12-16",
+"id": "z-ai/glm-5.3-flash",
+"name": "Z.ai: GLM 5.3 Flash",
+"field": "output",
+"from": 0.184,
+"to": 0.24,
+"pct": 30.4
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "input",
+"from": 0.55,
+"to": 0.66,
+"pct": 20.0
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v4-pro-0813",
+"name": "DeepSeek: DeepSeek V4 Pro 0813",
+"field": "output",
+"from": 2.0,
+"to": 1.98,
+"pct": -1.0
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.111,
+"to": 0.117,
+"pct": 5.4
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.835,
+"to": 0.878,
+"pct": 5.1
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.857,
+"to": 0.8671,
+"pct": 1.2
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.085,
+"to": 0.075,
+"pct": -11.8
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.125,
+"to": 0.11,
+"pct": -12.0
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.5-35b-a3b",
+"name": "Qwen: Qwen3.5-35B-A3B",
+"field": "input",
+"from": 0.14,
+"to": 0.065,
+"pct": -53.6
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.5-35b-a3b",
+"name": "Qwen: Qwen3.5-35B-A3B",
+"field": "output",
+"from": 1.0,
+"to": 0.75,
+"pct": -25.0
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v3.2",
+"name": "DeepSeek: DeepSeek V3.2",
+"field": "input",
+"from": 0.26,
+"to": 0.28,
+"pct": 7.7
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v3.2",
+"name": "DeepSeek: DeepSeek V3.2",
+"field": "output",
+"from": 0.38,
+"to": 0.42,
+"pct": 10.5
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-chat",
+"name": "DeepSeek: DeepSeek V3",
+"field": "input",
+"from": 0.32,
+"to": 0.2574,
+"pct": -19.6
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-chat",
+"name": "DeepSeek: DeepSeek V3",
+"field": "output",
+"from": 0.89,
+"to": 1.0287,
+"pct": 15.6
+},
+{
+"date": "2026-12-16",
+"id": "meta/muse-ember-1.1:free",
+"name": "Meta: Muse Ember 1.1 (free)",
+"field": "retired",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-16",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8671,
+"to": 0.857,
+"pct": -1.2
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "input",
+"from": 0.075,
+"to": 0.067,
+"pct": -10.7
+},
+{
+"date": "2026-12-16",
+"id": "qwen/qwen3.5-9b",
+"name": "Qwen: Qwen3.5-9B",
+"field": "output",
+"from": 0.11,
+"to": 0.099,
+"pct": -10.0
 }
 ]

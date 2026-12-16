@@ -245,3 +245,18 @@ critical 0 MABA-Studios/Affan-AI-Engine-3-Mini ['powershell']
  "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
 }
 2026-12-15 fetched=models=469 changes_today=37 changes_bytes=302596->308299
+2026-12-15 indexnow status=200 body=
+{
+ "generated_utc": "2026-12-15T15:49:01Z",
+ "window_days": 7,
+ "repos_scanned": 499,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 499
+ },
+ "total_downloads": 5602,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-12-16 fetched=models=473 changes_today=34 changes_bytes=312975->313415
