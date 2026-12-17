@@ -443,9 +443,9 @@
 "deepseek/deepseek-v3.2": {
 "ctx": 163840,
 "id": "deepseek/deepseek-v3.2",
-"in": 0.28,
+"in": 0.26,
 "name": "DeepSeek: DeepSeek V3.2",
-"out": 0.42
+"out": 0.38
 },
 "deepseek/deepseek-v3.2-exp": {
 "ctx": 163840,
@@ -485,7 +485,7 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.857,
+"in": 0.8553,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
 "out": 1.5228
 },
@@ -506,9 +506,9 @@
 "deepseek/deepseek-v4.1-flash-1017": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1017",
-"in": 0.045,
+"in": 0.1,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-"out": 0.25
+"out": 0.4
 },
 "deepseek/deepseek-v4.1-flash-1017:batch": {
 "ctx": 1048576,
@@ -536,7 +536,7 @@
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
 "in": 0.05,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.2
+"out": 0.15
 },
 "deepseek/deepseek-v4.1-flash:batch": {
 "ctx": 1048576,
@@ -996,9 +996,9 @@
 "juice/juice-1": {
 "ctx": 32000,
 "id": "juice/juice-1",
-"in": 4.0,
+"in": 3.2,
 "name": "MagicPath: Juice 1",
-"out": 22.0
+"out": 17.6
 },
 "kt/midm-k-3.0-pro": {
 "ctx": 261795,
@@ -1367,16 +1367,16 @@
 "moonshotai/kimi-k3.1-pro": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro",
-"in": 0.21,
+"in": 0.207,
 "name": "MoonshotAI: Kimi K3.1 Pro",
 "out": 8.1
 },
 "moonshotai/kimi-k3.1-pro:batch": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro:batch",
-"in": 0.372,
+"in": 0.7,
 "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
-"out": 5.583
+"out": 6.0
 },
 "moonshotai/kimi-k3:batch": {
 "ctx": 1048576,
@@ -1392,26 +1392,12 @@
 "name": "Morph: Morph V3 Fast",
 "out": 1.2
 },
-"morph/morph-v3-fast:batch": {
-"ctx": 81920,
-"id": "morph/morph-v3-fast:batch",
-"in": 0.4,
-"name": "Morph: Morph V3 Fast (batch)",
-"out": 0.6
-},
 "morph/morph-v3-large": {
 "ctx": 262144,
 "id": "morph/morph-v3-large",
 "in": 0.9,
 "name": "Morph: Morph V3 Large",
 "out": 1.9
-},
-"morph/morph-v3-large:batch": {
-"ctx": 262144,
-"id": "morph/morph-v3-large:batch",
-"in": 0.45,
-"name": "Morph: Morph V3 Large (batch)",
-"out": 0.95
 },
 "motif-technologies/motif-3": {
 "ctx": 262144,
@@ -1451,9 +1437,9 @@
 "nvidia/nemotron-3-ultra-550b-a55b": {
 "ctx": 262144,
 "id": "nvidia/nemotron-3-ultra-550b-a55b",
-"in": 0.5,
+"in": 0.3,
 "name": "NVIDIA: Nemotron 3 Ultra",
-"out": 2.2
+"out": 1.2
 },
 "nvidia/nemotron-3-ultra-550b-a55b:free": {
 "ctx": 1000000,
@@ -2354,16 +2340,16 @@
 "qwen/qwen3-next-80b-a3b-instruct": {
 "ctx": 262144,
 "id": "qwen/qwen3-next-80b-a3b-instruct",
-"in": 0.09,
+"in": 0.1,
 "name": "Qwen: Qwen3 Next 80B A3B Instruct",
 "out": 1.1
 },
 "qwen/qwen3-vl-235b-a22b-instruct": {
 "ctx": 262144,
 "id": "qwen/qwen3-vl-235b-a22b-instruct",
-"in": 0.2,
+"in": 0.21,
 "name": "Qwen: Qwen3 VL 235B A22B Instruct",
-"out": 0.88
+"out": 1.9
 },
 "qwen/qwen3-vl-30b-a3b-instruct": {
 "ctx": 262144,
@@ -2410,16 +2396,16 @@
 "qwen/qwen3.5-397b-a17b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-397b-a17b",
-"in": 0.6,
+"in": 0.45,
 "name": "Qwen: Qwen3.5 397B A17B",
-"out": 3.6
+"out": 3.0
 },
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-9b",
-"in": 0.067,
+"in": 0.085,
 "name": "Qwen: Qwen3.5-9B",
-"out": 0.099
+"out": 0.125
 },
 "qwen/qwen3.5-flash-02-23": {
 "ctx": 1000000,
@@ -2459,9 +2445,9 @@
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.117,
+"in": 0.12,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.878
+"out": 0.9
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2515,9 +2501,9 @@
 "qwen/qwen3.8-27b": {
 "ctx": 1024000,
 "id": "qwen/qwen3.8-27b",
-"in": 0.035,
+"in": 0.45,
 "name": "Qwen: Qwen3.8 27B",
-"out": 1.5
+"out": 3.0
 },
 "qwen/qwen3.8-27b:batch": {
 "ctx": 262144,
@@ -2539,13 +2525,6 @@
 "in": 0.15,
 "name": "Qwen: Qwen3.8 Flash",
 "out": 0.47
-},
-"qwen/qwen3.8-flash-next": {
-"ctx": 262144,
-"id": "qwen/qwen3.8-flash-next",
-"in": 0.15,
-"name": "Qwen: Qwen3.8 Flash Next",
-"out": 0.5
 },
 "qwen/qwen3.8-max-0902": {
 "ctx": 1000000,
@@ -2578,9 +2557,9 @@
 "qwen/qwen4-35b-a3b": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b",
-"in": 0.024,
+"in": 0.02,
 "name": "Qwen: Qwen4 35B A3B",
-"out": 0.144
+"out": 0.15
 },
 "qwen/qwen4-35b-a3b:tee": {
 "ctx": 1048576,
@@ -2599,9 +2578,9 @@
 "radixark/daisyrose-27b": {
 "ctx": 262144,
 "id": "radixark/daisyrose-27b",
-"in": 0.15,
+"in": 0.2,
 "name": "RadixArk: DaisyRose 27B",
-"out": 1.875
+"out": 2.5
 },
 "recursive/flint-v1.1:free": {
 "ctx": 262144,
@@ -2613,9 +2592,9 @@
 "reflection/beam-1.0-501b-a23b": {
 "ctx": 1048576,
 "id": "reflection/beam-1.0-501b-a23b",
-"in": 0.3,
+"in": 0.125,
 "name": "Reflection: Beam 1.0 501B A23B",
-"out": 1.0
+"out": 0.4
 },
 "rekaai/reka-edge": {
 "ctx": 16384,
@@ -3054,9 +3033,9 @@
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3-flash",
-"in": 0.074,
+"in": 0.042,
 "name": "Z.ai: GLM 5.3 Flash",
-"out": 0.24
+"out": 0.184
 },
 "z-ai/glm-5.3-flash:batch": {
 "ctx": 1048576,
@@ -3222,7 +3201,7 @@
 "~moonshotai/kimi-pro-latest": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-pro-latest",
-"in": 0.21,
+"in": 0.207,
 "name": "MoonshotAI: Kimi Pro Latest",
 "out": 8.1
 },
@@ -3285,9 +3264,9 @@
 "~z-ai/glm-flash-latest": {
 "ctx": 1048576,
 "id": "~z-ai/glm-flash-latest",
-"in": 0.074,
+"in": 0.042,
 "name": "Z.ai: GLM Flash Latest",
-"out": 0.24
+"out": 0.184
 },
 "~z-ai/glm-flash-latest:tee": {
 "ctx": 1048576,
