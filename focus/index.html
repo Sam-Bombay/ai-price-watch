@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI model prices in FOCUS 1.5 SKU Price shape — AI Price Watch</title>
+<meta name="description" content="918 AI model token SKUs as a FOCUS 1.5 SKU Price dataset (preview), effective dates reconstructed from 2141 dated price events.">
+<style>
+:root{--bg:#0b0c0e;--panel:#14161a;--line:#23272e;--txt:#e8eaed;--dim:#8b929c;--acc:#7dd3a7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:32px 20px 80px}
+main{max-width:860px;margin:0 auto}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px}
+h2{font-size:18px;margin:36px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li{color:#c9ced6}
+.dim{color:var(--dim);font-size:14px}
+a{color:var(--acc)}
+code{background:var(--panel);padding:1px 5px;border-radius:4px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.cell{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.cell b{display:block;font-size:22px;letter-spacing:-.02em}
+.cell span{color:var(--dim);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:500}
+ul{padding-left:20px}
+.btn{display:inline-block;background:var(--acc);color:#08120c;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;margin:6px 8px 6px 0}
+</style></head><body><main>
+<p class="dim"><a href="/ai-price-watch/">AI Price Watch</a> · <a href="/ai-price-watch/digest/">daily digests</a> · <a href="/ai-price-watch/finops">partner worksheet</a></p>
+<h1>FOCUS 1.5 SKU Price shape: 918 AI model token SKUs, with the history</h1>
+<p>The FinOps Foundation ratified FOCUS 1.5 on 3 December 2026 and announced it on 10 December. Its largest new piece is the SKU Price dataset, and it ships as a <b>preview</b>. The spec says the dataset is a snapshot of the current price list, that a provider may not deliver history at all, and that history is reconstructed "by combining successive snapshots and comparing them using SKU Price Effective Start and Effective End".</p>
+<p>That reconstruction is the work, and it is the reason this file exists. 2,657 records, every period dated, from 2,141 price events logged over 71 days.</p>
+<div class="grid">
+<div class="cell"><b>918</b><span>SKUs (input + output)</span></div>
+<div class="cell"><b>2,657</b><span>dated price records</span></div>
+<div class="cell"><b>280</b><span>SKUs repriced at least once</span></div>
+<div class="cell"><b>134</b><span>higher than first seen</span></div>
+<div class="cell"><b>94</b><span>lower than first seen</span></div>
+<div class="cell"><b>2026-12-18</b><span>snapshot date</span></div>
+</div>
+<a class="btn" href="/ai-price-watch/focus/sku_price.csv">Download sku_price.csv</a>
+<a class="btn" href="/ai-price-watch/focus/sku_price_details.json">Model properties (JSON)</a>
+<h2>What is in the file</h2>
+<p>All 23 columns of the dataset in the spec's alphabetical order. Pricing unit <code>1,000,000 Tokens</code>, currency <code>USD</code>, price type <code>List</code>, charge category <code>Usage</code>, eligibility <code>{"IsGlobalScope":true}</code>. One <code>SkuPriceId</code> per SKU+direction, with several records under it — one per effective period — which is the one-to-many relationship the spec describes.</p>
+<table><tr><th>Question a buyer asks</th><th>What this file answers</th></tr>
+<tr><td>Which model was that charge for?</td><td>The model is in <code>SkuPriceDescription</code>; developer, family and id are in <code>sku_price_details.json</code> for the SkuPriceDetails join.</td></tr>
+<tr><td>What did it cost on the day we were billed?</td><td>Effective Start and Effective End on each record, from 2141 dated events since 8 Oct 2026.</td></tr>
+<tr><td>Is input or output the expensive half?</td><td>Separate SKUs per direction, so output prices can be totalled on their own.</td></tr>
+<tr><td>What changed after we signed?</td><td>280 SKUs repriced at least once, 134 now above their first observed price and 94 below.</td></tr>
+<tr><td>Can you trust every move as a repricing?</td><td>No — see below. 444 of the reprice events are reversals, where a price snapped back to exactly its previous value on the next change. That pattern is catalogue churn, not a rate card change.</td></tr>
+</table>
+<h2>What this file does not do</h2><ul>
+<li><b>Service provider is OpenRouter.</b> These are the list prices OpenRouter publishes for routing to these models. They are not each developer's own rate card, and they are not what a direct-billed enterprise pays.</li>
+<li><b>No cache SKUs.</b> FOCUS 1.5 separates cached from uncached tokens. The catalogue we read does not publish cache-read or cache-write prices, so neither is invented here.</li>
+<li><b>First records can have an empty Effective Start</b>, which the spec defines as "earliest available". We know the price before that point but not the date it began, because tracking started 8 Oct 2026.</li>
+<li><b>No conformance claim.</b> The dataset is a preview: its requirements are not evaluated for conformance. This is an implementation to test the shape against, not a certified delivery.</li>
+<li><b>No contracted or negotiated prices.</b> Everything is <code>UnitPriceType=List</code> with an empty Contract ID.</li>
+<li><b>The log has churn in it, and the file shows the churn rather than hiding it.</b> 151 SKUs contain 444 reversals — a price moving and then returning to exactly its previous value on the next change. That is what a catalogue with several upstream providers behind one model slug looks like when a scraper takes whichever listing is first that day. The periods are real observations; not all of them are rate card changes. Percent-change claims built on this log should exclude reversals. Fixing it means reading per-provider endpoints instead of the model-level listing, which is the next version of this dataset.</li>
+</ul>
+<h2>Why we published it</h2>
+<p>FOCUS 1.5 says practitioners must keep successive snapshots to resolve older charges. Most will not have them. We have 71 days of them, because the log was built to answer one question a day: what moved, and by how much. If you maintain a cost platform and want the daily diff pushed to you as FOCUS rows instead of polling this page, that is a paid feed — otherwise take the file, it is free to use and attribution is welcome but not required.</p>
+<p class="dim">Generated 2026-12-18 from the OpenRouter public catalogue by AI Price Watch. Source spec: focus.finops.org, FOCUS 1.5 (ratified 3 Dec 2026, announced 10 Dec 2026). Questions: <a href="/ai-price-watch/">the tracker</a>.</p>
+</main></body></html>
