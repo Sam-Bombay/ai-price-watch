@@ -44,16 +44,16 @@
 "amazon/ergo-1.0": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0",
-"in": 1.0,
+"in": 0.78,
 "name": "Amazon Ergo",
-"out": 3.0
+"out": 2.34
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:tee",
-"in": 0.6375,
+"in": 0.85,
 "name": "Amazon Ergo (TEE)",
-"out": 1.9875
+"out": 2.65
 },
 "amazon/nova-2-lite-v1": {
 "ctx": 1000000,
@@ -485,9 +485,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.8553,
+"in": 0.8812,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5228
+"out": 1.5082
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -537,6 +537,13 @@
 "in": 0.05,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
 "out": 0.15
+},
+"deepseek/deepseek-v4.1-flash-1214:tee": {
+"ctx": 1048576,
+"id": "deepseek/deepseek-v4.1-flash-1214:tee",
+"in": 0.6,
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+"out": 1.45
 },
 "deepseek/deepseek-v4.1-flash:batch": {
 "ctx": 1048576,
@@ -870,9 +877,9 @@
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.09,
+"in": 0.0329,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.27
+"out": 0.1206
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -884,16 +891,16 @@
 "google/gemma-4-26b-a4b-it:tee": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it:tee",
-"in": 0.032,
+"in": 0.04,
 "name": "Google: Gemma 4 26B A4B  (TEE)",
-"out": 0.117
+"out": 0.146
 },
 "google/gemma-4-31b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-31b-it",
-"in": 0.2,
+"in": 0.1,
 "name": "Google: Gemma 4 31B",
-"out": 0.4
+"out": 0.34
 },
 "google/gemma-4-31b-it:free": {
 "ctx": 262144,
@@ -905,9 +912,9 @@
 "google/gemma-4-31b-it:tee": {
 "ctx": 131072,
 "id": "google/gemma-4-31b-it:tee",
-"in": 0.096,
+"in": 0.12,
 "name": "Google: Gemma 4 31B (TEE)",
-"out": 0.296
+"out": 0.37
 },
 "google/lyria-3-clip-preview": {
 "ctx": 1048576,
@@ -1119,26 +1126,12 @@
 "name": "Meta: Muse Spark 1.2",
 "out": 4.25
 },
-"meta/muse-spark-1.2-contributor": {
-"ctx": 1048576,
-"id": "meta/muse-spark-1.2-contributor",
-"in": 0.1,
-"name": "Meta: Muse Spark 1.2 Contributor",
-"out": 0.2
-},
 "meta/muse-spark-1.3": {
 "ctx": 1048576,
 "id": "meta/muse-spark-1.3",
 "in": 1.25,
 "name": "Meta: Muse Spark 1.3",
 "out": 4.25
-},
-"meta/muse-spark-1.3-contributor": {
-"ctx": 1048576,
-"id": "meta/muse-spark-1.3-contributor",
-"in": 0.1,
-"name": "Meta: Muse Spark 1.3 Contributor",
-"out": 0.2
 },
 "meta/muse-spark-open": {
 "ctx": 1048576,
@@ -1197,7 +1190,7 @@
 "out": 0.88
 },
 "minimax/minimax-m4": {
-"ctx": 1000000,
+"ctx": 1048576,
 "id": "minimax/minimax-m4",
 "in": 0.8,
 "name": "MiniMax: MiniMax M4",
@@ -1244,6 +1237,20 @@
 "in": 0.075,
 "name": "Mistral: Ministral 3 8B 2512 (batch)",
 "out": 0.075
+},
+"mistralai/mistral-5-flash": {
+"ctx": 1048576,
+"id": "mistralai/mistral-5-flash",
+"in": 0.084,
+"name": "Mistral: Mistral 5 Flash",
+"out": 0.24
+},
+"mistralai/mistral-5-nano": {
+"ctx": 1048576,
+"id": "mistralai/mistral-5-nano",
+"in": 0.042,
+"name": "Mistral: Mistral 5 Nano",
+"out": 0.12
 },
 "mistralai/mistral-large-2512": {
 "ctx": 262144,
@@ -1374,9 +1381,9 @@
 "moonshotai/kimi-k3.1-pro:batch": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro:batch",
-"in": 0.7,
+"in": 0.372,
 "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
-"out": 6.0
+"out": 5.583
 },
 "moonshotai/kimi-k3:batch": {
 "ctx": 1048576,
@@ -1398,6 +1405,13 @@
 "in": 0.9,
 "name": "Morph: Morph V3 Large",
 "out": 1.9
+},
+"morph/morph-v3-large:batch": {
+"ctx": 262144,
+"id": "morph/morph-v3-large:batch",
+"in": 0.45,
+"name": "Morph: Morph V3 Large (batch)",
+"out": 0.95
 },
 "motif-technologies/motif-3": {
 "ctx": 262144,
@@ -2382,9 +2396,9 @@
 "qwen/qwen3.5-27b:tee": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-27b:tee",
-"in": 0.18,
+"in": 0.225,
 "name": "Qwen: Qwen3.5-27B (TEE)",
-"out": 1.5
+"out": 1.88
 },
 "qwen/qwen3.5-35b-a3b": {
 "ctx": 262144,
@@ -2431,23 +2445,23 @@
 "qwen/qwen3.6-27b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-27b",
-"in": 0.32,
+"in": 0.45,
 "name": "Qwen: Qwen3.6 27B",
 "out": 3.2
 },
 "qwen/qwen3.6-27b:tee": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-27b:tee",
-"in": 0.249,
+"in": 0.31,
 "name": "Qwen: Qwen3.6 27B (TEE)",
-"out": 2.43
+"out": 3.04
 },
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.12,
+"in": 0.117,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.9
+"out": 0.878
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
@@ -2501,9 +2515,9 @@
 "qwen/qwen3.8-27b": {
 "ctx": 1024000,
 "id": "qwen/qwen3.8-27b",
-"in": 0.45,
+"in": 0.04,
 "name": "Qwen: Qwen3.8 27B",
-"out": 3.0
+"out": 1.35
 },
 "qwen/qwen3.8-27b:batch": {
 "ctx": 262144,
@@ -2515,9 +2529,9 @@
 "qwen/qwen3.8-27b:tee": {
 "ctx": 262144,
 "id": "qwen/qwen3.8-27b:tee",
-"in": 0.06,
+"in": 0.075,
 "name": "Qwen: Qwen3.8 27B (TEE)",
-"out": 1.25
+"out": 1.56
 },
 "qwen/qwen3.8-flash": {
 "ctx": 1000000,
@@ -2557,16 +2571,16 @@
 "qwen/qwen4-35b-a3b": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b",
-"in": 0.02,
+"in": 0.06,
 "name": "Qwen: Qwen4 35B A3B",
-"out": 0.15
+"out": 0.36
 },
 "qwen/qwen4-35b-a3b:tee": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b:tee",
-"in": 0.029,
+"in": 0.036,
 "name": "Qwen: Qwen4 35B A3B (TEE)",
-"out": 0.175
+"out": 0.22
 },
 "qwen/qwen4-max": {
 "ctx": 1000000,
@@ -2774,16 +2788,16 @@
 "thinkingmachines/inkling-2-mini": {
 "ctx": 1048576,
 "id": "thinkingmachines/inkling-2-mini",
-"in": 0.075,
+"in": 0.0248,
 "name": "Thinking Machines: Inkling 2 Mini",
-"out": 0.3
+"out": 0.099
 },
 "thinkingmachines/inkling-2-mini:tee": {
 "ctx": 262144,
 "id": "thinkingmachines/inkling-2-mini:tee",
-"in": 0.0241,
+"in": 0.06,
 "name": "Thinking Machines: Inkling 2 Mini (TEE)",
-"out": 0.0965
+"out": 0.24
 },
 "thinkingmachines/inkling-2-small": {
 "ctx": 1048576,
@@ -2977,9 +2991,9 @@
 "z-ai/glm-4.7": {
 "ctx": 202752,
 "id": "z-ai/glm-4.7",
-"in": 0.4,
+"in": 0.6,
 "name": "Z.ai: GLM 4.7",
-"out": 1.75
+"out": 2.2
 },
 "z-ai/glm-4.7-flash": {
 "ctx": 131072,
@@ -3138,9 +3152,9 @@
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest:tee",
-"in": 0.3,
+"in": 0.6,
 "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-"out": 1.2
+"out": 1.45
 },
 "~deepseek/deepseek-pro-latest": {
 "ctx": 1048576,

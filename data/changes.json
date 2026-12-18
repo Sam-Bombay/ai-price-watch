@@ -18533,5 +18533,404 @@
 "field": "retired",
 "from": 0.95,
 "to": null
+},
+{
+"date": "2026-12-18",
+"id": "mistralai/mistral-5-flash",
+"name": "Mistral: Mistral 5 Flash",
+"field": "added",
+"from": null,
+"to": 0.24
+},
+{
+"date": "2026-12-18",
+"id": "mistralai/mistral-5-nano",
+"name": "Mistral: Mistral 5 Nano",
+"field": "added",
+"from": null,
+"to": 0.12
+},
+{
+"date": "2026-12-18",
+"id": "deepseek/deepseek-v4.1-flash-1214:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+"field": "added",
+"from": null,
+"to": 1.45
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen4-35b-a3b",
+"name": "Qwen: Qwen4 35B A3B",
+"field": "input",
+"from": 0.02,
+"to": 0.06,
+"pct": 200.0
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen4-35b-a3b",
+"name": "Qwen: Qwen4 35B A3B",
+"field": "output",
+"from": 0.15,
+"to": 0.36,
+"pct": 140.0
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen4-35b-a3b:tee",
+"name": "Qwen: Qwen4 35B A3B (TEE)",
+"field": "input",
+"from": 0.029,
+"to": 0.036,
+"pct": 24.1
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen4-35b-a3b:tee",
+"name": "Qwen: Qwen4 35B A3B (TEE)",
+"field": "output",
+"from": 0.175,
+"to": 0.22,
+"pct": 25.7
+},
+{
+"date": "2026-12-18",
+"id": "amazon/ergo-1.0",
+"name": "Amazon Ergo",
+"field": "input",
+"from": 1.0,
+"to": 0.78,
+"pct": -22.0
+},
+{
+"date": "2026-12-18",
+"id": "amazon/ergo-1.0",
+"name": "Amazon Ergo",
+"field": "output",
+"from": 3.0,
+"to": 2.34,
+"pct": -22.0
+},
+{
+"date": "2026-12-18",
+"id": "amazon/ergo-1.0:tee",
+"name": "Amazon Ergo (TEE)",
+"field": "input",
+"from": 0.6375,
+"to": 0.85,
+"pct": 33.3
+},
+{
+"date": "2026-12-18",
+"id": "amazon/ergo-1.0:tee",
+"name": "Amazon Ergo (TEE)",
+"field": "output",
+"from": 1.9875,
+"to": 2.65,
+"pct": 33.3
+},
+{
+"date": "2026-12-18",
+"id": "thinkingmachines/inkling-2-mini",
+"name": "Thinking Machines: Inkling 2 Mini",
+"field": "input",
+"from": 0.075,
+"to": 0.0248,
+"pct": -66.9
+},
+{
+"date": "2026-12-18",
+"id": "thinkingmachines/inkling-2-mini",
+"name": "Thinking Machines: Inkling 2 Mini",
+"field": "output",
+"from": 0.3,
+"to": 0.099,
+"pct": -67.0
+},
+{
+"date": "2026-12-18",
+"id": "thinkingmachines/inkling-2-mini:tee",
+"name": "Thinking Machines: Inkling 2 Mini (TEE)",
+"field": "input",
+"from": 0.0241,
+"to": 0.06,
+"pct": 149.0
+},
+{
+"date": "2026-12-18",
+"id": "thinkingmachines/inkling-2-mini:tee",
+"name": "Thinking Machines: Inkling 2 Mini (TEE)",
+"field": "output",
+"from": 0.0965,
+"to": 0.24,
+"pct": 148.7
+},
+{
+"date": "2026-12-18",
+"id": "moonshotai/kimi-k3.1-pro:batch",
+"name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+"field": "input",
+"from": 0.7,
+"to": 0.372,
+"pct": -46.9
+},
+{
+"date": "2026-12-18",
+"id": "moonshotai/kimi-k3.1-pro:batch",
+"name": "MoonshotAI: Kimi K3.1 Pro (batch)",
+"field": "output",
+"from": 6.0,
+"to": 5.583,
+"pct": -6.9
+},
+{
+"date": "2026-12-18",
+"id": "~deepseek/deepseek-flash-latest:tee",
+"name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+"field": "input",
+"from": 0.3,
+"to": 0.6,
+"pct": 100.0
+},
+{
+"date": "2026-12-18",
+"id": "~deepseek/deepseek-flash-latest:tee",
+"name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+"field": "output",
+"from": 1.2,
+"to": 1.45,
+"pct": 20.8
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.8-27b",
+"name": "Qwen: Qwen3.8 27B",
+"field": "input",
+"from": 0.45,
+"to": 0.04,
+"pct": -91.1
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.8-27b",
+"name": "Qwen: Qwen3.8 27B",
+"field": "output",
+"from": 3.0,
+"to": 1.35,
+"pct": -55.0
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.8-27b:tee",
+"name": "Qwen: Qwen3.8 27B (TEE)",
+"field": "input",
+"from": 0.06,
+"to": 0.075,
+"pct": 25.0
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.8-27b:tee",
+"name": "Qwen: Qwen3.8 27B (TEE)",
+"field": "output",
+"from": 1.25,
+"to": 1.56,
+"pct": 24.8
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.12,
+"to": 0.117,
+"pct": -2.5
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.9,
+"to": 0.878,
+"pct": -2.4
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-27b",
+"name": "Qwen: Qwen3.6 27B",
+"field": "input",
+"from": 0.32,
+"to": 0.45,
+"pct": 40.6
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-27b:tee",
+"name": "Qwen: Qwen3.6 27B (TEE)",
+"field": "input",
+"from": 0.249,
+"to": 0.31,
+"pct": 24.5
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-27b:tee",
+"name": "Qwen: Qwen3.6 27B (TEE)",
+"field": "output",
+"from": 2.43,
+"to": 3.04,
+"pct": 25.1
+},
+{
+"date": "2026-12-18",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.8553,
+"to": 0.8812,
+"pct": 3.0
+},
+{
+"date": "2026-12-18",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5228,
+"to": 1.5082,
+"pct": -1.0
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"field": "input",
+"from": 0.09,
+"to": 0.0329,
+"pct": -63.4
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"field": "output",
+"from": 0.27,
+"to": 0.1206,
+"pct": -55.3
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-26b-a4b-it:tee",
+"name": "Google: Gemma 4 26B A4B  (TEE)",
+"field": "input",
+"from": 0.032,
+"to": 0.04,
+"pct": 25.0
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-26b-a4b-it:tee",
+"name": "Google: Gemma 4 26B A4B  (TEE)",
+"field": "output",
+"from": 0.117,
+"to": 0.146,
+"pct": 24.8
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-31b-it",
+"name": "Google: Gemma 4 31B",
+"field": "input",
+"from": 0.2,
+"to": 0.1,
+"pct": -50.0
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-31b-it",
+"name": "Google: Gemma 4 31B",
+"field": "output",
+"from": 0.4,
+"to": 0.34,
+"pct": -15.0
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-31b-it:tee",
+"name": "Google: Gemma 4 31B (TEE)",
+"field": "input",
+"from": 0.096,
+"to": 0.12,
+"pct": 25.0
+},
+{
+"date": "2026-12-18",
+"id": "google/gemma-4-31b-it:tee",
+"name": "Google: Gemma 4 31B (TEE)",
+"field": "output",
+"from": 0.296,
+"to": 0.37,
+"pct": 25.0
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.5-27b:tee",
+"name": "Qwen: Qwen3.5-27B (TEE)",
+"field": "input",
+"from": 0.18,
+"to": 0.225,
+"pct": 25.0
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.5-27b:tee",
+"name": "Qwen: Qwen3.5-27B (TEE)",
+"field": "output",
+"from": 1.5,
+"to": 1.88,
+"pct": 25.3
+},
+{
+"date": "2026-12-18",
+"id": "z-ai/glm-4.7",
+"name": "Z.ai: GLM 4.7",
+"field": "input",
+"from": 0.4,
+"to": 0.6,
+"pct": 50.0
+},
+{
+"date": "2026-12-18",
+"id": "z-ai/glm-4.7",
+"name": "Z.ai: GLM 4.7",
+"field": "output",
+"from": 1.75,
+"to": 2.2,
+"pct": 25.7
+},
+{
+"date": "2026-12-18",
+"id": "morph/morph-v3-large:batch",
+"name": "Morph: Morph V3 Large (batch)",
+"field": "added",
+"from": null,
+"to": 0.95
+},
+{
+"date": "2026-12-18",
+"id": "meta/muse-spark-1.2-contributor",
+"name": "Meta: Muse Spark 1.2 Contributor",
+"field": "retired",
+"from": 0.2,
+"to": null
+},
+{
+"date": "2026-12-18",
+"id": "meta/muse-spark-1.3-contributor",
+"name": "Meta: Muse Spark 1.3 Contributor",
+"field": "retired",
+"from": 0.2,
+"to": null
 }
 ]
