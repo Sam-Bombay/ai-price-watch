@@ -18932,5 +18932,23 @@
 "field": "retired",
 "from": 0.2,
 "to": null
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "input",
+"from": 0.117,
+"to": 0.12,
+"pct": 2.6
+},
+{
+"date": "2026-12-18",
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"field": "output",
+"from": 0.878,
+"to": 0.9,
+"pct": 2.5
 }
 ]

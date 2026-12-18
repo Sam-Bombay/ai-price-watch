@@ -982,13 +982,6 @@
 "ctx": 1048576
 },
 {
-"id": "qwen/qwen3.6-35b-a3b",
-"name": "Qwen: Qwen3.6 35B A3B",
-"in": 0.117,
-"out": 0.878,
-"ctx": 262144
-},
-{
 "id": "minimax/minimax-m3:batch",
 "name": "MiniMax: MiniMax M3 (batch)",
 "in": 0.224,
@@ -1008,6 +1001,13 @@
 "in": 0.13,
 "out": 0.9,
 "ctx": 131072
+},
+{
+"id": "qwen/qwen3.6-35b-a3b",
+"name": "Qwen: Qwen3.6 35B A3B",
+"in": 0.12,
+"out": 0.9,
+"ctx": 262144
 },
 {
 "id": "z-ai/glm-4.6v",

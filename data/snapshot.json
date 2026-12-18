@@ -2459,9 +2459,9 @@
 "qwen/qwen3.6-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-35b-a3b",
-"in": 0.117,
+"in": 0.12,
 "name": "Qwen: Qwen3.6 35B A3B",
-"out": 0.878
+"out": 0.9
 },
 "qwen/qwen3.6-flash": {
 "ctx": 1000000,
