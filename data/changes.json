@@ -19448,5 +19448,140 @@
 "from": 0.068,
 "to": 0.125,
 "pct": 83.8
+},
+{
+"date": "2026-12-20",
+"id": "deepseek/deepseek-v4.1-flash-1214",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+"field": "input",
+"from": 0.15,
+"to": 0.034,
+"pct": -77.3
+},
+{
+"date": "2026-12-20",
+"id": "deepseek/deepseek-v4.1-flash-1214:batch",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+"field": "input",
+"from": 0.05,
+"to": 0.045,
+"pct": -10.0
+},
+{
+"date": "2026-12-20",
+"id": "deepseek/deepseek-v4.1-flash-1214:batch",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+"field": "output",
+"from": 0.15,
+"to": 0.2,
+"pct": 33.3
+},
+{
+"date": "2026-12-20",
+"id": "amazon/ergo-1.0",
+"name": "Amazon Ergo",
+"field": "input",
+"from": 0.78,
+"to": 1.0,
+"pct": 28.2
+},
+{
+"date": "2026-12-20",
+"id": "amazon/ergo-1.0",
+"name": "Amazon Ergo",
+"field": "output",
+"from": 2.34,
+"to": 3.0,
+"pct": 28.2
+},
+{
+"date": "2026-12-20",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "input",
+"from": 0.1,
+"to": 0.098,
+"pct": -2.0
+},
+{
+"date": "2026-12-20",
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"field": "output",
+"from": 0.4,
+"to": 0.294,
+"pct": -26.5
+},
+{
+"date": "2026-12-20",
+"id": "~deepseek/deepseek-flash-latest",
+"name": "DeepSeek: DeepSeek Flash Latest",
+"field": "input",
+"from": 0.15,
+"to": 0.034,
+"pct": -77.3
+},
+{
+"date": "2026-12-20",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "input",
+"from": 0.94,
+"to": 0.966,
+"pct": 2.8
+},
+{
+"date": "2026-12-20",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "output",
+"from": 2.95,
+"to": 3.036,
+"pct": 2.9
+},
+{
+"date": "2026-12-20",
+"id": "z-ai/glm-5.1:tee",
+"name": "Z.ai: GLM 5.1 (TEE)",
+"field": "input",
+"from": 0.94,
+"to": 1.25,
+"pct": 33.0
+},
+{
+"date": "2026-12-20",
+"id": "z-ai/glm-5.1:tee",
+"name": "Z.ai: GLM 5.1 (TEE)",
+"field": "output",
+"from": 2.95,
+"to": 4.0,
+"pct": 35.6
+},
+{
+"date": "2026-12-20",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "input",
+"from": 0.05,
+"to": 0.04,
+"pct": -20.0
+},
+{
+"date": "2026-12-20",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "output",
+"from": 0.1,
+"to": 0.05,
+"pct": -50.0
+},
+{
+"date": "2026-12-20",
+"id": "google/gemma-3-27b-it",
+"name": "Google: Gemma 3 27B",
+"field": "output",
+"from": 0.16,
+"to": 0.45,
+"pct": 181.3
 }
 ]

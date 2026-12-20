@@ -1,11 +1,18 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
 "name": "Mistral: Mistral Nemo",
 "in": 0.029,
 "out": 0.03,
+"ctx": 131072
+},
+{
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"in": 0.04,
+"out": 0.05,
 "ctx": 131072
 },
 {
@@ -75,13 +82,6 @@
 "id": "mistralai/ministral-3b-2512",
 "name": "Mistral: Ministral 3 3B 2512",
 "in": 0.1,
-"out": 0.1,
-"ctx": 131072
-},
-{
-"id": "google/gemma-3-4b-it",
-"name": "Google: Gemma 3 4B",
-"in": 0.05,
 "out": 0.1,
 "ctx": 131072
 },
@@ -184,13 +184,6 @@
 "ctx": 1048576
 },
 {
-"id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"in": 0.05,
-"out": 0.15,
-"ctx": 1048576
-},
-{
 "id": "qwen/qwen4-35b-a3b",
 "name": "Qwen: Qwen4 35B A3B",
 "in": 0.02,
@@ -238,13 +231,6 @@
 "in": 0.0375,
 "out": 0.15,
 "ctx": 128000
-},
-{
-"id": "google/gemma-3-27b-it",
-"name": "Google: Gemma 3 27B",
-"in": 0.08,
-"out": 0.16,
-"ctx": 131072
 },
 {
 "id": "google/gemma-4-26b-a4b-it",
@@ -321,6 +307,13 @@
 "name": "Z.ai: GLM 5.3 Flash",
 "in": 0.042,
 "out": 0.184,
+"ctx": 1048576
+},
+{
+"id": "deepseek/deepseek-v4.1-flash-1214:batch",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+"in": 0.045,
+"out": 0.2,
 "ctx": 1048576
 },
 {
@@ -457,6 +450,13 @@
 "ctx": 1048576
 },
 {
+"id": "deepseek/deepseek-v4.1-flash-1017",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+"in": 0.098,
+"out": 0.294,
+"ctx": 1048576
+},
+{
 "id": "tencent/hy-mt2-30b-a3b",
 "name": "Tencent: Hy-MT2-30B-A3B",
 "in": 0.074,
@@ -569,13 +569,6 @@
 "ctx": 1048576
 },
 {
-"id": "deepseek/deepseek-v4.1-flash-1017",
-"name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-"in": 0.1,
-"out": 0.4,
-"ctx": 1048576
-},
-{
 "id": "reflection/beam-1.0-501b-a23b",
 "name": "Reflection: Beam 1.0 501B A23B",
 "in": 0.125,
@@ -658,6 +651,13 @@
 "in": 0.15,
 "out": 0.45,
 "ctx": 256000
+},
+{
+"id": "google/gemma-3-27b-it",
+"name": "Google: Gemma 3 27B",
+"in": 0.08,
+"out": 0.45,
+"ctx": 131072
 },
 {
 "id": "nvidia/nemotron-3.5-super-vl",
@@ -795,7 +795,7 @@
 {
 "id": "deepseek/deepseek-v4.1-flash-1214",
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-"in": 0.15,
+"in": 0.034,
 "out": 0.6,
 "ctx": 1048576
 },
@@ -809,7 +809,7 @@
 {
 "id": "~deepseek/deepseek-flash-latest",
 "name": "DeepSeek: DeepSeek Flash Latest",
-"in": 0.15,
+"in": 0.034,
 "out": 0.6,
 "ctx": 1048576
 },
@@ -1626,13 +1626,6 @@
 "ctx": 400000
 },
 {
-"id": "amazon/ergo-1.0",
-"name": "Amazon Ergo",
-"in": 0.78,
-"out": 2.34,
-"ctx": 1048576
-},
-{
 "id": "nex-agi/nex-ic",
 "name": "Nex AGI: Nex-IC",
 "in": 0.6,
@@ -1766,18 +1759,11 @@
 "ctx": 1000000
 },
 {
-"id": "z-ai/glm-5.1",
-"name": "Z.ai: GLM 5.1",
-"in": 0.94,
-"out": 2.95,
-"ctx": 204800
-},
-{
-"id": "z-ai/glm-5.1:tee",
-"name": "Z.ai: GLM 5.1 (TEE)",
-"in": 0.94,
-"out": 2.95,
-"ctx": 202752
+"id": "amazon/ergo-1.0",
+"name": "Amazon Ergo",
+"in": 1.0,
+"out": 3.0,
+"ctx": 1048576
 },
 {
 "id": "elorian/glimpse",
@@ -1827,6 +1813,13 @@
 "in": 1.0,
 "out": 3.0,
 "ctx": 131072
+},
+{
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"in": 0.966,
+"out": 3.036,
+"ctx": 204800
 },
 {
 "id": "qwen/qwen3.6-27b:tee",
@@ -1925,6 +1918,13 @@
 "in": 1.13,
 "out": 3.94,
 "ctx": 1024000
+},
+{
+"id": "z-ai/glm-5.1:tee",
+"name": "Z.ai: GLM 5.1 (TEE)",
+"in": 1.25,
+"out": 4.0,
+"ctx": 202752
 },
 {
 "id": "z-ai/glm-5v-turbo",

@@ -44,9 +44,9 @@
 "amazon/ergo-1.0": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0",
-"in": 0.78,
+"in": 1.0,
 "name": "Amazon Ergo",
-"out": 2.34
+"out": 3.0
 },
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
@@ -513,9 +513,9 @@
 "deepseek/deepseek-v4.1-flash-1017": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1017",
-"in": 0.1,
+"in": 0.098,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-"out": 0.4
+"out": 0.294
 },
 "deepseek/deepseek-v4.1-flash-1017:batch": {
 "ctx": 1048576,
@@ -534,16 +534,16 @@
 "deepseek/deepseek-v4.1-flash-1214": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214",
-"in": 0.15,
+"in": 0.034,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
 "out": 0.6
 },
 "deepseek/deepseek-v4.1-flash-1214:batch": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"in": 0.05,
+"in": 0.045,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.15
+"out": 0.2
 },
 "deepseek/deepseek-v4.1-flash-1214:tee": {
 "ctx": 1048576,
@@ -886,14 +886,14 @@
 "id": "google/gemma-3-27b-it",
 "in": 0.08,
 "name": "Google: Gemma 3 27B",
-"out": 0.16
+"out": 0.45
 },
 "google/gemma-3-4b-it": {
 "ctx": 131072,
 "id": "google/gemma-3-4b-it",
-"in": 0.05,
+"in": 0.04,
 "name": "Google: Gemma 3 4B",
-"out": 0.1
+"out": 0.05
 },
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
@@ -3061,16 +3061,16 @@
 "z-ai/glm-5.1": {
 "ctx": 204800,
 "id": "z-ai/glm-5.1",
-"in": 0.94,
+"in": 0.966,
 "name": "Z.ai: GLM 5.1",
-"out": 2.95
+"out": 3.036
 },
 "z-ai/glm-5.1:tee": {
 "ctx": 202752,
 "id": "z-ai/glm-5.1:tee",
-"in": 0.94,
+"in": 1.25,
 "name": "Z.ai: GLM 5.1 (TEE)",
-"out": 2.95
+"out": 4.0
 },
 "z-ai/glm-5.2": {
 "ctx": 1048576,
@@ -3187,7 +3187,7 @@
 "~deepseek/deepseek-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest",
-"in": 0.15,
+"in": 0.034,
 "name": "DeepSeek: DeepSeek Flash Latest",
 "out": 0.6
 },
