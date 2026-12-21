@@ -355,3 +355,4 @@ critical 0 MABA-Studios/Affan-AI-Engine-3-Mini ['powershell']
 }
 2026-12-20 canonical_digest=200
 2026-12-20 indexnow status=200 body=
+2026-12-21 fetched=models=484 changes_today=28 changes_bytes=338694->343000

@@ -1,18 +1,11 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
 "name": "Mistral: Mistral Nemo",
 "in": 0.029,
 "out": 0.03,
-"ctx": 131072
-},
-{
-"id": "google/gemma-3-4b-it",
-"name": "Google: Gemma 3 4B",
-"in": 0.04,
-"out": 0.05,
 "ctx": 131072
 },
 {
@@ -58,18 +51,18 @@
 "ctx": 131072
 },
 {
-"id": "nvidia/nemotron-3.5-lightning",
-"name": "NVIDIA: Nemotron 3.5 Lightning",
-"in": 0.02,
-"out": 0.096,
-"ctx": 262144
-},
-{
 "id": "thinkingmachines/inkling-2-mini",
 "name": "Thinking Machines: Inkling 2 Mini",
 "in": 0.0248,
 "out": 0.099,
 "ctx": 1048576
+},
+{
+"id": "nvidia/nemotron-3.5-lightning",
+"name": "NVIDIA: Nemotron 3.5 Lightning",
+"in": 0.025,
+"out": 0.1,
+"ctx": 262144
 },
 {
 "id": "rekaai/reka-edge",
@@ -82,6 +75,13 @@
 "id": "mistralai/ministral-3b-2512",
 "name": "Mistral: Ministral 3 3B 2512",
 "in": 0.1,
+"out": 0.1,
+"ctx": 131072
+},
+{
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"in": 0.05,
 "out": 0.1,
 "ctx": 131072
 },
@@ -233,11 +233,11 @@
 "ctx": 128000
 },
 {
-"id": "google/gemma-4-26b-a4b-it",
-"name": "Google: Gemma 4 26B A4B ",
-"in": 0.0562,
-"out": 0.1688,
-"ctx": 262144
+"id": "google/gemma-3-27b-it",
+"name": "Google: Gemma 3 27B",
+"in": 0.08,
+"out": 0.16,
+"ctx": 131072
 },
 {
 "id": "openai/gpt-oss-120b",
@@ -313,7 +313,7 @@
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
 "in": 0.045,
-"out": 0.2,
+"out": 0.196,
 "ctx": 1048576
 },
 {
@@ -357,6 +357,13 @@
 "in": 0.075,
 "out": 0.225,
 "ctx": 1048576
+},
+{
+"id": "google/gemma-4-26b-a4b-it",
+"name": "Google: Gemma 4 26B A4B ",
+"in": 0.075,
+"out": 0.225,
+"ctx": 262144
 },
 {
 "id": "inference-net/schematron-v2-small",
@@ -653,13 +660,6 @@
 "ctx": 256000
 },
 {
-"id": "google/gemma-3-27b-it",
-"name": "Google: Gemma 3 27B",
-"in": 0.08,
-"out": 0.45,
-"ctx": 131072
-},
-{
 "id": "nvidia/nemotron-3.5-super-vl",
 "name": "NVIDIA: Nemotron 3.5 Super VL",
 "in": 0.15,
@@ -679,13 +679,6 @@
 "in": 0.15,
 "out": 0.47,
 "ctx": 1000000
-},
-{
-"id": "deepseek/deepseek-v4.1-flash",
-"name": "DeepSeek: DeepSeek V4.1 Flash",
-"in": 0.05,
-"out": 0.48,
-"ctx": 1048576
 },
 {
 "id": "thinkingmachines/inkling-2-small",
@@ -779,18 +772,18 @@
 "ctx": 40960
 },
 {
-"id": "qwen/qwen3-235b-a22b-2507",
-"name": "Qwen: Qwen3 235B A22B Instruct 2507",
-"in": 0.09,
-"out": 0.55,
-"ctx": 262144
-},
-{
 "id": "mistralai/mistral-small-3.1-24b-instruct",
 "name": "Mistral: Mistral Small 3.1 24B",
 "in": 0.351,
 "out": 0.555,
 "ctx": 128000
+},
+{
+"id": "deepseek/deepseek-v4.1-flash",
+"name": "DeepSeek: DeepSeek V4.1 Flash",
+"in": 0.13,
+"out": 0.59,
+"ctx": 1048576
 },
 {
 "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -975,6 +968,13 @@
 "ctx": 262144
 },
 {
+"id": "qwen/qwen3-235b-a22b-2507",
+"name": "Qwen: Qwen3 235B A22B Instruct 2507",
+"in": 0.14,
+"out": 0.8,
+"ctx": 262144
+},
+{
 "id": "openai/gpt-4.1-mini:batch",
 "name": "OpenAI: GPT-4.1 Mini (batch)",
 "in": 0.2,
@@ -1092,6 +1092,13 @@
 "in": 0.5,
 "out": 1.0,
 "ctx": 1048576
+},
+{
+"id": "thinkingmachines/inkling-2-small:tee",
+"name": "Thinking Machines: Inkling 2 Small (TEE)",
+"in": 0.3,
+"out": 1.0,
+"ctx": 524288
 },
 {
 "id": "deepseek/deepseek-v3.1-terminus",
@@ -1283,6 +1290,13 @@
 "ctx": 1048576
 },
 {
+"id": "qwen/qwen3.8-27b:tee",
+"name": "Qwen: Qwen3.8 27B (TEE)",
+"in": 0.04,
+"out": 1.25,
+"ctx": 262144
+},
+{
 "id": "google/gemini-3.5-flash-lite:batch",
 "name": "Google: Gemini 3.5 Flash Lite (batch)",
 "in": 0.15,
@@ -1335,13 +1349,6 @@
 "id": "~deepseek/deepseek-flash-latest:tee",
 "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
 "in": 0.55,
-"out": 1.4,
-"ctx": 1048576
-},
-{
-"id": "z-ai/glm-5.3",
-"name": "Z.ai: GLM 5.3",
-"in": 0.0697,
 "out": 1.4,
 "ctx": 1048576
 },
@@ -1418,16 +1425,16 @@
 {
 "id": "deepseek/deepseek-v4-pro",
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.8812,
+"in": 0.8882,
 "out": 1.5082,
 "ctx": 1048576
 },
 {
-"id": "qwen/qwen3.8-27b:tee",
-"name": "Qwen: Qwen3.8 27B (TEE)",
-"in": 0.075,
-"out": 1.56,
-"ctx": 262144
+"id": "z-ai/glm-5.3",
+"name": "Z.ai: GLM 5.3",
+"in": 0.0774,
+"out": 1.554,
+"ctx": 1048576
 },
 {
 "id": "qwen/qwen3.5-plus-02-15",
@@ -1703,13 +1710,6 @@
 "ctx": 2000000
 },
 {
-"id": "moonshotai/kimi-k2.5",
-"name": "MoonshotAI: Kimi K2.5",
-"in": 0.5,
-"out": 2.5,
-"ctx": 262144
-},
-{
 "id": "anthropic/claude-haiku-4.5:batch",
 "name": "Anthropic: Claude Haiku 4.5 (batch)",
 "in": 0.5,
@@ -1790,6 +1790,13 @@
 "id": "qwen/qwen3.5-397b-a17b",
 "name": "Qwen: Qwen3.5 397B A17B",
 "in": 0.45,
+"out": 3.0,
+"ctx": 262144
+},
+{
+"id": "moonshotai/kimi-k2.5",
+"name": "MoonshotAI: Kimi K2.5",
+"in": 0.6,
 "out": 3.0,
 "ctx": 262144
 },
@@ -2158,6 +2165,20 @@
 "ctx": 1048576
 },
 {
+"id": "~z-ai/glm-latest:tee",
+"name": "Z.ai: GLM Latest (TEE)",
+"in": 1.8,
+"out": 5.75,
+"ctx": 1048576
+},
+{
+"id": "z-ai/glm-5.3:tee",
+"name": "Z.ai: GLM 5.3 (TEE)",
+"in": 1.8,
+"out": 5.75,
+"ctx": 1048576
+},
+{
 "id": "mistralai/pixtral-large-2502",
 "name": "Mistral: Pixtral Large 2502",
 "in": 2.0,
@@ -2361,24 +2382,24 @@
 "ctx": 128000
 },
 {
+"id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+"name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+"in": 4.35,
+"out": 8.7,
+"ctx": 1048576
+},
+{
 "id": "~moonshotai/kimi-pro-latest",
 "name": "MoonshotAI: Kimi Pro Latest",
-"in": 0.207,
-"out": 8.1,
+"in": 0.2298,
+"out": 8.991,
 "ctx": 1048576
 },
 {
 "id": "moonshotai/kimi-k3.1-pro",
 "name": "MoonshotAI: Kimi K3.1 Pro",
-"in": 0.207,
-"out": 8.1,
-"ctx": 1048576
-},
-{
-"id": "xiaomi/mimo-v2.6-pro-ultraspeed",
-"name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
-"in": 4.35,
-"out": 8.7,
+"in": 0.2298,
+"out": 8.991,
 "ctx": 1048576
 },
 {
@@ -2830,6 +2851,13 @@
 "ctx": 1048576
 },
 {
+"id": "~moonshotai/kimi-pro-latest:tee",
+"name": "MoonshotAI: Kimi Pro Latest (TEE)",
+"in": 4.0,
+"out": 20.0,
+"ctx": 1048576
+},
+{
 "id": "openai/gpt-6.2-astra-pro:batch",
 "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
 "in": 4.0,
@@ -2856,6 +2884,13 @@
 "in": 4.0,
 "out": 20.0,
 "ctx": 1000000
+},
+{
+"id": "moonshotai/kimi-k3.1-pro:tee",
+"name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+"in": 4.0,
+"out": 20.0,
+"ctx": 1048576
 },
 {
 "id": "google/gemini-4-argon",
