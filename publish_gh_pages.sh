@@ -11,8 +11,8 @@ TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
 
 # static assets only — no python, no caches, no git metadata
-for f in index.html feed.xml; do [ -f "$f" ] && cp "$f" "$TMP/"; done
-for d in state-of-ai-2026 data dataset clinic receipts audit volatility local-stt embed workbench msp repricing benchmark cle finops claude-check tagcheck cve-2026-98432 fortigate-147577 cost-index credits selfhost seatcost agentcost agentmeter agentaccess api api-docs openssl-check laptop datapath zdr digest gguf hetzner cascade mix; do
+for f in index.html feed.xml sitemap.xml robots.txt 8f3c1d9a7e2b46c5a0d4f6b81c9372e5.txt; do [ -f "$f" ] && cp "$f" "$TMP/"; done
+for d in state-of-ai-2026 focus voice column data dataset clinic receipts audit volatility local-stt embed workbench msp repricing benchmark cle finops claude-check claude-rates leaving-claude tagcheck cve-2026-98432 fortigate-147577 cost-index credits selfhost seatcost agentcost agentmeter agentaccess api api-docs openssl-check laptop datapath zdr digest week gguf hetzner cascade mix; do
   [ -d "$d" ] && cp -R "$d" "$TMP/"
 done
 rm -rf "$TMP"/workbench/__pycache__ "$TMP"/workbench/*.py "$TMP"/workbench/*.csv
@@ -42,10 +42,19 @@ PY
 
 cd "$TMP" || exit 1
 git init -q -b gh-pages
+# macOS + GitHub over HTTPS drops large packs mid-push with "unexpected disconnect
+# while reading sideband packet" (hit 17 Dec 2026 on a 4.6 MB tree). HTTP/1.1 plus a
+# big post buffer is the fix that actually holds; retry twice before declaring failure.
+git config http.postBuffer 524288000
+git config http.version HTTP/1.1
 git add -A
 git -c user.email=sambombayoffice@gmail.com -c user.name="Sam Bombay" \
     commit -q -m "pages: $(date +%Y-%m-%d)"
-git push -q --force "https://github.com/Sam-Bombay/ai-price-watch.git" gh-pages
-RC=$?
-if [ $RC -eq 0 ]; then echo "pushed gh-pages"; else echo "push FAILED"; fi
-exit $RC
+PUSHED=0
+for attempt in 1 2 3; do
+  if git push -q --force "https://github.com/Sam-Bombay/ai-price-watch.git" gh-pages; then PUSHED=1; break; fi
+  echo "push attempt $attempt failed; retrying in 10s"
+  sleep 10
+done
+if [ $PUSHED -eq 1 ]; then echo "pushed gh-pages"; else echo "push FAILED"; fi
+exit $((1 - PUSHED))

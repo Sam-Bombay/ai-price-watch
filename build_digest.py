@@ -59,6 +59,7 @@ CSS = """
 
 FOOT = """  <div class="foot">
     <p>AI Price Watch · <a href="/">live tracker</a> · <a href="/digest/">all daily digests</a> ·
+    <a href="/focus/">FOCUS 1.5 SKU Price export</a> ·
     <a href="/receipts">my own audit, line by line</a> · <a href="/feed.xml">feed</a></p>
     <p>Source: OpenRouter's public model catalogue, snapshotted daily. USD per million tokens.
     Generated %s. Nothing on this page is estimated; every line is a logged value.</p>

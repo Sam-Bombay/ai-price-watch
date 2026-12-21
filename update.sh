@@ -29,11 +29,24 @@ fi
 # journalist or an agent crawling "what changed on this date" has a stable address.
 "$PY" ./build_digest.py >/dev/null 2>&1 || echo "digest build failed"
 
+# the week in model prices: one dated issue per week ending Saturday (first issue 19 Dec 2026)
+"$PY" ./build_week.py >/dev/null 2>&1 || echo "week build failed"
+
 # rebuild the CFO benchmark from today's prices
 "$PY" ./build_benchmark.py >/dev/null 2>&1 || echo "benchmark build failed"
 
+# the MSP wholesale terms page: keeps the live counts and the "moves today" line honest
+"$PY" ./build_msp_resell.py >/dev/null 2>&1 || echo "msp resell build failed"
+
+# re-derive today's published column from today's log, if one exists for today
+[ -f "column/$(date +%Y-%m-%d)/index.html" ] && { "$PY" ./build_column.py >/dev/null 2>&1 || echo "column build failed"; }
+
 # the partner-side assessment worksheet, rebuilt from today's prices
 "$PY" ./build_finops.py >/dev/null 2>&1 || echo "finops build failed"
+
+# the log in FOCUS 1.5 SKU Price shape (preview) — the FinOps standard's new price dataset,
+# with effective periods reconstructed from the dated events. Added 16 Dec 2026.
+"$PY" ./build_focus.py >/dev/null 2>&1 || echo "focus build failed"
 
 # the self-host vs pay-per-token break-even, recomputed from today's prices
 "$PY" ./build_selfhost.py >/dev/null 2>&1 || echo "selfhost build failed"
@@ -43,6 +56,14 @@ fi
 "$PY" ./fetch_routes.py >/dev/null 2>&1 || echo "route fetch failed"
 "$PY" ./build_datapath.py >/dev/null 2>&1 || echo "datapath build failed"
 "$PY" ./build_zdr.py >/dev/null 2>&1 || echo "zdr build failed"
+
+# /claude-rates: what the dated log says about Anthropic's list prices, built for the
+# "Don't Pay Claude API Rates" thread (HN front page, 20 Dec)
+"$PY" ./build_claude.py >/dev/null 2>&1 || echo "claude rates build failed"
+
+# /leaving-claude: the leavers' swap sheet — same workload priced on non-Anthropic models,
+# with provider routes. Built 21 Dec on the Anthropic research-safeguard backlash.
+"$PY" ./build_exit.py >/dev/null 2>&1 || echo "exit build failed"
 
 # refresh the RSS feed from the briefs, so the feed is never staler than the page
 "$PY" ./gen_feed.py >/dev/null 2>&1 || echo "feed generation failed"
