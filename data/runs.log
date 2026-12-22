@@ -375,3 +375,5 @@ critical 0 MABA-Studios/Affan-AI-Engine-3-Mini ['powershell']
 LIST FAILED — Hugging Face returned nothing
 2026-12-22 canonical_digest=404
 2026-12-22 indexnow status=200 body=
+wrote sitemap.xml (99 urls), robots.txt, 8f3c1d9a7e2b46c5a0d4f6b81c9372e5.txt
+indexnow status=200 body=
