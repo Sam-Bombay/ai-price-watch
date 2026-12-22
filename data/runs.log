@@ -356,3 +356,22 @@ critical 0 MABA-Studios/Affan-AI-Engine-3-Mini ['powershell']
 2026-12-20 canonical_digest=200
 2026-12-20 indexnow status=200 body=
 2026-12-21 fetched=models=484 changes_today=28 changes_bytes=338694->343000
+{
+ "generated_utc": "2026-12-21T15:48:28Z",
+ "window_days": 7,
+ "repos_scanned": 499,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 499
+ },
+ "total_downloads": 94403,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-12-21 canonical_digest=200
+2026-12-21 indexnow status=200 body=
+2026-12-22 fetched=source unavailable, keeping last snapshot: <urlopen error [Errno 8] nodename nor servname provided, or not known> changes_bytes=343000->343000
+LIST FAILED — Hugging Face returned nothing
+2026-12-22 canonical_digest=404
+2026-12-22 indexnow status=200 body=

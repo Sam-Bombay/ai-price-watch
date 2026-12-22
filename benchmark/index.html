@@ -43,7 +43,7 @@
 <body>
 <div class="wrap">
 
-  <h1>The same AI work is billed 7.4x apart</h1>
+  <h1>The same AI work is billed 7.3x apart</h1>
   <p class="sub">A monthly benchmark, recomputed every day from published model prices.
   If your AI bill was set more than a month ago, the number on it is out of date — in both
   directions.</p>
@@ -51,19 +51,19 @@
   <div class="hero">
     <p><b>A 40-person company running 120M input tokens and 18M output tokens a
     month bills anywhere from $3.65 (cheapest capable model) to $840 (90th percentile) for the same volume.</b>
-    That is a 7.4x gap on an input nobody negotiates, across 479 models listed
-    publicly today. The median bill for that volume is $113 a month — so a company sitting at
-    the top of the range is overpaying roughly $727 a month — $8,726 a year — against the middle of the market.</p>
+    That is a 7.3x gap on an input nobody negotiates, across 487 models listed
+    publicly today. The median bill for that volume is $115 a month — so a company sitting at
+    the top of the range is overpaying roughly $725 a month — $8,702 a year — against the middle of the market.</p>
   </div>
 
   <div class="grid">
-    <div class="card"><span class="big">479</span><span class="lbl">models priced daily</span></div>
-    <div class="card"><span class="big">422</span><span class="lbl">workhorse class (100k+ ctx)</span></div>
-    <div class="card"><span class="big">2,213</span><span class="lbl">price changes logged</span></div>
-    <div class="card"><span class="big">15</span><span class="lbl">moves today</span></div>
+    <div class="card"><span class="big">487</span><span class="lbl">models priced daily</span></div>
+    <div class="card"><span class="big">429</span><span class="lbl">workhorse class (100k+ ctx)</span></div>
+    <div class="card"><span class="big">2,265</span><span class="lbl">price changes logged</span></div>
+    <div class="card"><span class="big">24</span><span class="lbl">moves today</span></div>
   </div>
 
-  <h2>What a month of ordinary AI work should cost — 2026-12-20</h2>
+  <h2>What a month of ordinary AI work should cost — 2026-12-22</h2>
   <table>
     <tr><th>Company</th><th>Monthly volume</th><th>Cheapest workhorse</th><th>Median of market</th>
         <th>Premium (90th pct)</th><th>Annualised at premium</th></tr>
@@ -71,7 +71,7 @@
       <td><b>10-person shop</b><br><span class="dimc">a support bot, some drafting, a little code help</span></td>
       <td class="dimc">25M in / 3M out</td>
       <td>$0.71</td>
-      <td>$21.60</td>
+      <td>$22.20</td>
       <td class="hi">$160</td>
       <td class="num">$1,920<br><span class="dimc">yr</span></td>
     </tr>
@@ -79,7 +79,7 @@
       <td><b>40-person company</b><br><span class="dimc">everyone has a seat, one product feature uses a model</span></td>
       <td class="dimc">120M in / 18M out</td>
       <td>$3.65</td>
-      <td>$113</td>
+      <td>$115</td>
       <td class="hi">$840</td>
       <td class="num">$10,080<br><span class="dimc">yr</span></td>
     </tr>
@@ -87,16 +87,16 @@
       <td><b>150-person company</b><br><span class="dimc">seats plus two production features and a document pipeline</span></td>
       <td class="dimc">500M in / 90M out</td>
       <td>$16.17</td>
-      <td>$502</td>
+      <td>$513</td>
       <td class="hi">$3,800</td>
       <td class="num">$45,600<br><span class="dimc">yr</span></td>
     </tr>
   </table>
-  <p class="note">Method: every one of the 479 models in OpenRouter's public catalogue with a
-  context window of 100k tokens or more (422 of them), priced at the published rate per million
+  <p class="note">Method: every one of the 487 models in OpenRouter's public catalogue with a
+  context window of 100k tokens or more (429 of them), priced at the published rate per million
   input and output tokens, applied to the stated monthly volume. The ceiling is far higher than the
   90th percentile — the most expensive workhorse model today would bill a 40-person company
-  $6,840 a month for the same volume. Prices change daily; this page is rebuilt each morning
+  $8,400 a month for the same volume. Prices change daily; this page is rebuilt each morning
   from the same log the briefs come from.</p>
 
   <h2>The honest caveat</h2>
@@ -106,15 +106,15 @@
   companies are paying premium rates for the routine share of their traffic, and the routine share
   is usually most of it. Splitting traffic by task is where the money is.</p>
 
-  <h2>Moves logged today (2026-12-20)</h2>
+  <h2>Moves logged today (2026-12-22)</h2>
   <table>
     <tr><th>Model</th><th>Field</th><th>Was /M</th><th>Now /M</th><th>Change</th></tr>
-<tr><td>DeepSeek: DeepSeek V4.1 Flash 1214</td><td class="dimc">input</td><td class="dimc">$0.1500</td><td>$0.0340</td><td class="num">-77.3%</td></tr>
-<tr><td>DeepSeek: DeepSeek Flash Latest</td><td class="dimc">input</td><td class="dimc">$0.1500</td><td>$0.0340</td><td class="num">-77.3%</td></tr>
+<tr><td>Venice: Uncensored</td><td class="dimc">input</td><td class="dimc">$0.2000</td><td>$0.1000</td><td class="num">-50.0%</td></tr>
+<tr><td>Venice: Uncensored</td><td class="dimc">output</td><td class="dimc">$0.9000</td><td>$0.4500</td><td class="num">-50.0%</td></tr>
 <tr><td>Google: Gemma 3 4B</td><td class="dimc">output</td><td class="dimc">$0.1000</td><td>$0.0500</td><td class="num">-50.0%</td></tr>
-<tr><td>DeepSeek: DeepSeek V4.1 Flash 1017</td><td class="dimc">output</td><td class="dimc">$0.4000</td><td>$0.2940</td><td class="num">-26.5%</td></tr>
+<tr><td>DeepSeek: DeepSeek V4.1 Flash 1214 (batch)</td><td class="dimc">output</td><td class="dimc">$0.1960</td><td>$0.1100</td><td class="num">-43.9%</td></tr>
 <tr><td>Google: Gemma 3 4B</td><td class="dimc">input</td><td class="dimc">$0.0500</td><td>$0.0400</td><td class="num">-20.0%</td></tr>
-<tr><td>DeepSeek: DeepSeek V4.1 Flash 1214 (batch)</td><td class="dimc">input</td><td class="dimc">$0.0500</td><td>$0.0450</td><td class="num">-10.0%</td></tr>
+<tr><td>DeepSeek: DeepSeek V4 Pro 0423</td><td class="dimc">input</td><td class="dimc">$0.8882</td><td>$0.8266</td><td class="num">-6.9%</td></tr>
   </table>
 
   <a class="cta" href="mailto:sambombayoffice@gmail.com?subject=AI%20cost%20audit%20%E2%80%94%20one%20redacted%20invoice&body=Hi%20Sam%20%E2%80%94%20I%20read%20the%20benchmark.%20Our%20AI%20spend%20is%20about%20%24____%20a%20month.%20Here%20is%20a%20redacted%20invoice.%20What%20is%20honestly%20cuttable%3F">Send one redacted invoice. I return the cut list in 48 hours. No call.</a>
@@ -126,7 +126,7 @@
     <a href="/clinic">clinic</a> &middot; <a href="/feed.xml">feed</a></p>
     <p>Source: OpenRouter public model catalogue, logged daily. Prices in USD per million tokens.
     This is a factual index of published list prices, not advice, and not a quote for any vendor's
-    contract. Updated 2026-12-20.</p>
+    contract. Updated 2026-12-22.</p>
   </div>
 
 </div>

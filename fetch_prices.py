@@ -12,6 +12,7 @@ usage: fetch_prices.py [--quiet]
 import json
 import os
 import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 
@@ -30,9 +31,19 @@ def load(path, default):
 
 
 def fetch():
-    req = urllib.request.Request(SRC, headers={"User-Agent": "ai-price-watch/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)["data"]
+    # 22 Dec 2026: the 07:45 run died on a transient DNS error (Errno 8) and the whole day was
+    # skipped while the network was fine minutes later. Retry with backoff before giving up.
+    last = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(SRC, headers={"User-Agent": "ai-price-watch/1.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)["data"]
+        except Exception as e:  # noqa: BLE001
+            last = e
+            if attempt < 3:
+                time.sleep(5 * (attempt + 1))
+    raise last
 
 
 def price_per_mtok(v):

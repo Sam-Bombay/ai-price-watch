@@ -65,6 +65,10 @@ fi
 # with provider routes. Built 21 Dec on the Anthropic research-safeguard backlash.
 "$PY" ./build_exit.py >/dev/null 2>&1 || echo "exit build failed"
 
+# /moved-to: the thread's answers, counted and priced — what people leaving Claude Code say they
+# moved to, from the 22 Dec Ask HN (id 51002896). Built 22 Dec 2026.
+"$PY" ./build_movedto.py >/dev/null 2>&1 || echo "moved-to build failed"
+
 # refresh the RSS feed from the briefs, so the feed is never staler than the page
 "$PY" ./gen_feed.py >/dev/null 2>&1 || echo "feed generation failed"
 

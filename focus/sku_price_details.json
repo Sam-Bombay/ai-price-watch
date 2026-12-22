@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-22",
  "note": "SkuId -> recommended FOCUS-defined SkuPriceDetails properties (Cost and Usage)",
  "properties": {
   "OPENROUTER-AION-LABS-AION-2-0-INPUT": {
@@ -548,6 +548,20 @@
    "ModelVersion": "",
    "TokenDirection": "output"
   },
+  "OPENROUTER-ANTHROPIC-CLAUDE-OPUS-5-6-INPUT": {
+   "ModelDeveloper": "anthropic",
+   "ModelFamily": "claude-opus-5.6",
+   "ModelId": "anthropic/claude-opus-5.6",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-ANTHROPIC-CLAUDE-OPUS-5-6-OUTPUT": {
+   "ModelDeveloper": "anthropic",
+   "ModelFamily": "claude-opus-5.6",
+   "ModelId": "anthropic/claude-opus-5.6",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
   "OPENROUTER-ANTHROPIC-CLAUDE-OPUS-5-BATCH-INPUT": {
    "ModelDeveloper": "anthropic",
    "ModelFamily": "claude-opus-5:batch",
@@ -643,6 +657,20 @@
    "ModelDeveloper": "anthropic",
    "ModelFamily": "claude-sonnet-5.5:batch",
    "ModelId": "anthropic/claude-sonnet-5.5:batch",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
+  "OPENROUTER-ANTHROPIC-CLAUDE-SONNET-5-6-INPUT": {
+   "ModelDeveloper": "anthropic",
+   "ModelFamily": "claude-sonnet-5.6",
+   "ModelId": "anthropic/claude-sonnet-5.6",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-ANTHROPIC-CLAUDE-SONNET-5-6-OUTPUT": {
+   "ModelDeveloper": "anthropic",
+   "ModelFamily": "claude-sonnet-5.6",
+   "ModelId": "anthropic/claude-sonnet-5.6",
    "ModelVersion": "",
    "TokenDirection": "output"
   },
@@ -2816,6 +2844,20 @@
    "ModelVersion": "",
    "TokenDirection": "output"
   },
+  "OPENROUTER-MOONSHOTAI-KIMI-K3-1-PRO-TEE-INPUT": {
+   "ModelDeveloper": "moonshotai",
+   "ModelFamily": "kimi-k3.1-pro:tee",
+   "ModelId": "moonshotai/kimi-k3.1-pro:tee",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-MOONSHOTAI-KIMI-K3-1-PRO-TEE-OUTPUT": {
+   "ModelDeveloper": "moonshotai",
+   "ModelFamily": "kimi-k3.1-pro:tee",
+   "ModelId": "moonshotai/kimi-k3.1-pro:tee",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
   "OPENROUTER-MOONSHOTAI-KIMI-K3-BATCH-INPUT": {
    "ModelDeveloper": "moonshotai",
    "ModelFamily": "kimi-k3:batch",
@@ -2911,20 +2953,6 @@
    "ModelDeveloper": "nex-agi",
    "ModelFamily": "nex-ic",
    "ModelId": "nex-agi/nex-ic",
-   "ModelVersion": "",
-   "TokenDirection": "output"
-  },
-  "OPENROUTER-NOUSRESEARCH-HERMES-4-405B-INPUT": {
-   "ModelDeveloper": "nousresearch",
-   "ModelFamily": "hermes-4-405b",
-   "ModelId": "nousresearch/hermes-4-405b",
-   "ModelVersion": "",
-   "TokenDirection": "input"
-  },
-  "OPENROUTER-NOUSRESEARCH-HERMES-4-405B-OUTPUT": {
-   "ModelDeveloper": "nousresearch",
-   "ModelFamily": "hermes-4-405b",
-   "ModelId": "nousresearch/hermes-4-405b",
    "ModelVersion": "",
    "TokenDirection": "output"
   },
@@ -4087,6 +4115,20 @@
    "ModelDeveloper": "openai",
    "ModelFamily": "gpt-6.2-astra:batch",
    "ModelId": "openai/gpt-6.2-astra:batch",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
+  "OPENROUTER-OPENAI-GPT-6-2-CYBER-INPUT": {
+   "ModelDeveloper": "openai",
+   "ModelFamily": "gpt-6.2-cyber",
+   "ModelId": "openai/gpt-6.2-cyber",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-OPENAI-GPT-6-2-CYBER-OUTPUT": {
+   "ModelDeveloper": "openai",
+   "ModelFamily": "gpt-6.2-cyber",
+   "ModelId": "openai/gpt-6.2-cyber",
    "ModelVersion": "",
    "TokenDirection": "output"
   },
@@ -5350,6 +5392,20 @@
    "ModelVersion": "",
    "TokenDirection": "output"
   },
+  "OPENROUTER-SUBQUADRATIC-SUBQ-SAVANT-1-5-INPUT": {
+   "ModelDeveloper": "subquadratic",
+   "ModelFamily": "subq-savant-1.5",
+   "ModelId": "subquadratic/subq-savant-1.5",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-SUBQUADRATIC-SUBQ-SAVANT-1-5-OUTPUT": {
+   "ModelDeveloper": "subquadratic",
+   "ModelFamily": "subq-savant-1.5",
+   "ModelId": "subquadratic/subq-savant-1.5",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
   "OPENROUTER-TENCENT-HY-MT2-1-8B-INPUT": {
    "ModelDeveloper": "tencent",
    "ModelFamily": "hy-mt2-1.8b",
@@ -5543,6 +5599,20 @@
    "ModelDeveloper": "thinkingmachines",
    "ModelFamily": "inkling-2-small",
    "ModelId": "thinkingmachines/inkling-2-small",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
+  "OPENROUTER-THINKINGMACHINES-INKLING-2-SMALL-TEE-INPUT": {
+   "ModelDeveloper": "thinkingmachines",
+   "ModelFamily": "inkling-2-small:tee",
+   "ModelId": "thinkingmachines/inkling-2-small:tee",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-THINKINGMACHINES-INKLING-2-SMALL-TEE-OUTPUT": {
+   "ModelDeveloper": "thinkingmachines",
+   "ModelFamily": "inkling-2-small:tee",
+   "ModelId": "thinkingmachines/inkling-2-small:tee",
    "ModelVersion": "",
    "TokenDirection": "output"
   },
@@ -6120,6 +6190,20 @@
    "ModelVersion": "",
    "TokenDirection": "output"
   },
+  "OPENROUTER-Z-AI-GLM-5-3-TEE-INPUT": {
+   "ModelDeveloper": "z-ai",
+   "ModelFamily": "glm-5.3:tee",
+   "ModelId": "z-ai/glm-5.3:tee",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-Z-AI-GLM-5-3-TEE-OUTPUT": {
+   "ModelDeveloper": "z-ai",
+   "ModelFamily": "glm-5.3:tee",
+   "ModelId": "z-ai/glm-5.3:tee",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
   "OPENROUTER-Z-AI-GLM-5-4-INPUT": {
    "ModelDeveloper": "z-ai",
    "ModelFamily": "glm-5.4",
@@ -6372,6 +6456,20 @@
    "ModelVersion": "",
    "TokenDirection": "output"
   },
+  "OPENROUTER-MOONSHOTAI-KIMI-PRO-LATEST-TEE-INPUT": {
+   "ModelDeveloper": "~moonshotai",
+   "ModelFamily": "kimi-pro-latest:tee",
+   "ModelId": "~moonshotai/kimi-pro-latest:tee",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-MOONSHOTAI-KIMI-PRO-LATEST-TEE-OUTPUT": {
+   "ModelDeveloper": "~moonshotai",
+   "ModelFamily": "kimi-pro-latest:tee",
+   "ModelId": "~moonshotai/kimi-pro-latest:tee",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
   "OPENROUTER-OPENAI-GPT-ASTRA-LATEST-INPUT": {
    "ModelDeveloper": "~openai",
    "ModelFamily": "gpt-astra-latest",
@@ -6509,6 +6607,20 @@
    "ModelDeveloper": "~z-ai",
    "ModelFamily": "glm-latest",
    "ModelId": "~z-ai/glm-latest",
+   "ModelVersion": "",
+   "TokenDirection": "output"
+  },
+  "OPENROUTER-Z-AI-GLM-LATEST-TEE-INPUT": {
+   "ModelDeveloper": "~z-ai",
+   "ModelFamily": "glm-latest:tee",
+   "ModelId": "~z-ai/glm-latest:tee",
+   "ModelVersion": "",
+   "TokenDirection": "input"
+  },
+  "OPENROUTER-Z-AI-GLM-LATEST-TEE-OUTPUT": {
+   "ModelDeveloper": "~z-ai",
+   "ModelFamily": "glm-latest:tee",
+   "ModelId": "~z-ai/glm-latest:tee",
    "ModelVersion": "",
    "TokenDirection": "output"
   }
