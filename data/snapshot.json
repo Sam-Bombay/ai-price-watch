@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:batch",
-"in": 0.471,
+"in": 0.448,
 "name": "Amazon Ergo (batch)",
-"out": 1.423
+"out": 1.357
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
@@ -279,6 +279,13 @@
 "name": "Anthropic: Claude Opus 5.6",
 "out": 20.0
 },
+"anthropic/claude-opus-5.6:batch": {
+"ctx": 1000000,
+"id": "anthropic/claude-opus-5.6:batch",
+"in": 2.0,
+"name": "Anthropic: Claude Opus 5.6 (batch)",
+"out": 10.0
+},
 "anthropic/claude-opus-5:batch": {
 "ctx": 1000000,
 "id": "anthropic/claude-opus-5:batch",
@@ -334,6 +341,13 @@
 "in": 2.0,
 "name": "Anthropic: Claude Sonnet 5.6",
 "out": 10.0
+},
+"anthropic/claude-sonnet-5.6:batch": {
+"ctx": 1000000,
+"id": "anthropic/claude-sonnet-5.6:batch",
+"in": 1.0,
+"name": "Anthropic: Claude Sonnet 5.6 (batch)",
+"out": 5.0
 },
 "anthropic/claude-sonnet-5:batch": {
 "ctx": 1000000,
@@ -506,9 +520,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.8266,
+"in": 0.857,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5381
+"out": 1.5228
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -548,16 +562,16 @@
 "deepseek/deepseek-v4.1-flash-1214": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214",
-"in": 0.15,
+"in": 0.02,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-"out": 0.6
+"out": 0.1
 },
 "deepseek/deepseek-v4.1-flash-1214:batch": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"in": 0.045,
+"in": 0.024,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.11
+"out": 0.091
 },
 "deepseek/deepseek-v4.1-flash-1214:tee": {
 "ctx": 1048576,
@@ -867,6 +881,13 @@
 "name": "Google: Nano Banana 3",
 "out": 7.5
 },
+"google/gemini-nano-banana-3:batch": {
+"ctx": 131072,
+"id": "google/gemini-nano-banana-3:batch",
+"in": 0.75,
+"name": "Google: Nano Banana 3 (batch)",
+"out": 3.75
+},
 "google/gemini-omni-1.1-flash": {
 "ctx": 131072,
 "id": "google/gemini-omni-1.1-flash",
@@ -905,9 +926,9 @@
 "google/gemma-3-4b-it": {
 "ctx": 131072,
 "id": "google/gemma-3-4b-it",
-"in": 0.04,
+"in": 0.05,
 "name": "Google: Gemma 3 4B",
-"out": 0.05
+"out": 0.1
 },
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
@@ -985,13 +1006,6 @@
 "in": 0.06,
 "name": "IBM: Granite 4.2 8B",
 "out": 0.15
-},
-"inclusionai/ling-3.0-flash": {
-"ctx": 262144,
-"id": "inclusionai/ling-3.0-flash",
-"in": 0.021,
-"name": "inclusionAI: Ling 3.0 Flash",
-"out": 0.063
 },
 "inclusionai/ling-3.1-flash": {
 "ctx": 1048576,
@@ -1416,9 +1430,9 @@
 "moonshotai/kimi-k3.1-pro": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro",
-"in": 0.2298,
+"in": 0.3,
 "name": "MoonshotAI: Kimi K3.1 Pro",
-"out": 8.991
+"out": 8.0
 },
 "moonshotai/kimi-k3.1-pro:batch": {
 "ctx": 1048576,
@@ -1871,9 +1885,9 @@
 "openai/gpt-5.6-sol": {
 "ctx": 1050000,
 "id": "openai/gpt-5.6-sol",
-"in": 5.0,
+"in": 5.5,
 "name": "OpenAI: GPT-5.6 Sol",
-"out": 30.0
+"out": 33.0
 },
 "openai/gpt-5.6-sol-pro": {
 "ctx": 1050000,
@@ -2431,7 +2445,7 @@
 "qwen/qwen3-next-80b-a3b-instruct": {
 "ctx": 262144,
 "id": "qwen/qwen3-next-80b-a3b-instruct",
-"in": 0.1,
+"in": 0.09,
 "name": "Qwen: Qwen3 Next 80B A3B Instruct",
 "out": 1.1
 },
@@ -2480,9 +2494,9 @@
 "qwen/qwen3.5-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-35b-a3b",
-"in": 0.065,
+"in": 0.15,
 "name": "Qwen: Qwen3.5-35B-A3B",
-"out": 0.75
+"out": 1.0
 },
 "qwen/qwen3.5-397b-a17b": {
 "ctx": 262144,
@@ -2778,13 +2792,6 @@
 "name": "ScaleDown: Summarize",
 "out": null
 },
-"scaledown/toolcall-fast:free": {
-"ctx": 100000,
-"id": "scaledown/toolcall-fast:free",
-"in": null,
-"name": "ScaleDown: Toolcall Fast (free)",
-"out": null
-},
 "scaledown/toolcall:free": {
 "ctx": 1000000,
 "id": "scaledown/toolcall:free",
@@ -2879,9 +2886,9 @@
 "thinkingmachines/inkling-2-mini": {
 "ctx": 1048576,
 "id": "thinkingmachines/inkling-2-mini",
-"in": 0.0248,
+"in": 0.06,
 "name": "Thinking Machines: Inkling 2 Mini",
-"out": 0.099
+"out": 0.24
 },
 "thinkingmachines/inkling-2-mini:tee": {
 "ctx": 262144,
@@ -3124,9 +3131,9 @@
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3-flash",
-"in": 0.11,
+"in": 0.075,
 "name": "Z.ai: GLM 5.3 Flash",
-"out": 0.6
+"out": 0.25
 },
 "z-ai/glm-5.3-flash:batch": {
 "ctx": 1048576,
@@ -3229,9 +3236,9 @@
 "~deepseek/deepseek-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest",
-"in": 0.15,
+"in": 0.02,
 "name": "DeepSeek: DeepSeek Flash Latest",
-"out": 0.6
+"out": 0.1
 },
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,
@@ -3306,9 +3313,9 @@
 "~moonshotai/kimi-pro-latest": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-pro-latest",
-"in": 0.2298,
+"in": 0.3,
 "name": "MoonshotAI: Kimi Pro Latest",
-"out": 8.991
+"out": 8.0
 },
 "~moonshotai/kimi-pro-latest:tee": {
 "ctx": 1048576,
@@ -3376,9 +3383,9 @@
 "~z-ai/glm-flash-latest": {
 "ctx": 1048576,
 "id": "~z-ai/glm-flash-latest",
-"in": 0.11,
+"in": 0.075,
 "name": "Z.ai: GLM Flash Latest",
-"out": 0.6
+"out": 0.25
 },
 "~z-ai/glm-flash-latest:tee": {
 "ctx": 1048576,
