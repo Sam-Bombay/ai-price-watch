@@ -12,7 +12,7 @@ trap 'rm -rf "$TMP"' EXIT
 
 # static assets only — no python, no caches, no git metadata
 for f in index.html feed.xml sitemap.xml robots.txt 8f3c1d9a7e2b46c5a0d4f6b81c9372e5.txt; do [ -f "$f" ] && cp "$f" "$TMP/"; done
-for d in state-of-ai-2026 focus voice column data dataset clinic receipts audit volatility local-stt embed workbench msp repricing benchmark cle finops claude-check claude-rates leaving-claude moved-to tagcheck cve-2026-98432 fortigate-147577 cost-index credits selfhost seatcost agentcost agentmeter agentaccess api api-docs openssl-check laptop datapath zdr digest week gguf hetzner cascade mix; do
+for d in state-of-ai-2026 focus voice column data dataset clinic receipts audit volatility local-stt embed workbench msp repricing benchmark cle finops claude-check claude-rates leaving-claude moved-to schema-bill tagcheck cve-2026-98432 fortigate-147577 cost-index credits selfhost seatcost agentcost agentmeter agentaccess api api-docs openssl-check laptop datapath zdr digest week gguf hetzner cascade mix; do
   [ -d "$d" ] && cp -R "$d" "$TMP/"
 done
 rm -rf "$TMP"/workbench/__pycache__ "$TMP"/workbench/*.py "$TMP"/workbench/*.csv

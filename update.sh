@@ -69,6 +69,10 @@ fi
 # moved to, from the 22 Dec Ask HN (id 51002896). Built 22 Dec 2026.
 "$PY" ./build_movedto.py >/dev/null 2>&1 || echo "moved-to build failed"
 
+# /schema-bill: what Claude 5.6 bills for structured outputs that don't match the schema —
+# billed failed responses, unreturned output tokens. Built 23 Dec 2026 on Anthropic's docs.
+"$PY" ./build_schema.py >/dev/null 2>&1 || echo "schema-bill build failed"
+
 # refresh the RSS feed from the briefs, so the feed is never staler than the page
 "$PY" ./gen_feed.py >/dev/null 2>&1 || echo "feed generation failed"
 

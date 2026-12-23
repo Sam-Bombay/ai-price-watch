@@ -50,6 +50,7 @@ CORE = [
     ("/claude-rates/", "daily"),
     ("/leaving-claude/", "daily"),
     ("/moved-to/", "daily"),
+    ("/schema-bill/", "daily"),
     ("/gguf/", "daily"),
     ("/cascade/", "daily"),
     ("/mix/", "daily"),
