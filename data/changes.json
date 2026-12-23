@@ -20322,5 +20322,23 @@
 "field": "retired",
 "from": null,
 "to": null
+},
+{
+"date": "2026-12-23",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "input",
+"from": 0.966,
+"to": 1.25,
+"pct": 29.4
+},
+{
+"date": "2026-12-23",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "output",
+"from": 3.036,
+"to": 4.0,
+"pct": 31.8
 }
 ]
