@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:batch",
-"in": 0.448,
+"in": 0.485,
 "name": "Amazon Ergo (batch)",
-"out": 1.357
+"out": 1.466
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
@@ -520,9 +520,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.857,
+"in": 0.8789,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5228
+"out": 1.5146
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -555,9 +555,9 @@
 "deepseek/deepseek-v4.1-flash-1017:tee": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-"in": 0.3,
+"in": 0.21,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-"out": 1.2
+"out": 1.1
 },
 "deepseek/deepseek-v4.1-flash-1214": {
 "ctx": 1048576,
@@ -569,16 +569,16 @@
 "deepseek/deepseek-v4.1-flash-1214:batch": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"in": 0.024,
+"in": 0.025,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.091
+"out": 0.094
 },
 "deepseek/deepseek-v4.1-flash-1214:tee": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:tee",
-"in": 0.55,
+"in": 0.21,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
-"out": 1.4
+"out": 1.1
 },
 "deepseek/deepseek-v4.1-flash:batch": {
 "ctx": 1048576,
@@ -1052,9 +1052,9 @@
 "juice/juice-1": {
 "ctx": 32000,
 "id": "juice/juice-1",
-"in": 3.2,
+"in": 4.0,
 "name": "MagicPath: Juice 1",
-"out": 17.6
+"out": 22.0
 },
 "kt/midm-k-3.0-pro": {
 "ctx": 261795,
@@ -1094,9 +1094,9 @@
 "meta-llama/llama-3.1-8b-instruct": {
 "ctx": 131072,
 "id": "meta-llama/llama-3.1-8b-instruct",
-"in": 0.05,
+"in": 0.02,
 "name": "Meta: Llama 3.1 8B Instruct",
-"out": 0.08
+"out": 0.04
 },
 "meta-llama/llama-3.2-3b-instruct": {
 "ctx": 131072,
@@ -2494,7 +2494,7 @@
 "qwen/qwen3.5-35b-a3b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-35b-a3b",
-"in": 0.15,
+"in": 0.14,
 "name": "Qwen: Qwen3.5-35B-A3B",
 "out": 1.0
 },
@@ -2792,6 +2792,13 @@
 "name": "ScaleDown: Summarize",
 "out": null
 },
+"scaledown/toolcall-fast": {
+"ctx": 100000,
+"id": "scaledown/toolcall-fast",
+"in": 0.04,
+"name": "ScaleDown: Toolcall Fast",
+"out": null
+},
 "scaledown/toolcall:free": {
 "ctx": 1000000,
 "id": "scaledown/toolcall:free",
@@ -2851,9 +2858,16 @@
 "tencent/hy4-flash": {
 "ctx": 1048576,
 "id": "tencent/hy4-flash",
-"in": 0.07,
+"in": 0.035,
 "name": "Tencent: Hy4 flash",
-"out": 0.281
+"out": 0.1405
+},
+"tencent/hy4.1-flash": {
+"ctx": 1048576,
+"id": "tencent/hy4.1-flash",
+"in": 0.035,
+"name": "Tencent: Hy4.1 flash",
+"out": 0.1405
 },
 "thedrummer/cydonia-24b-v4.1": {
 "ctx": 131072,
@@ -2886,9 +2900,9 @@
 "thinkingmachines/inkling-2-mini": {
 "ctx": 1048576,
 "id": "thinkingmachines/inkling-2-mini",
-"in": 0.06,
+"in": 0.0248,
 "name": "Thinking Machines: Inkling 2 Mini",
-"out": 0.24
+"out": 0.099
 },
 "thinkingmachines/inkling-2-mini:tee": {
 "ctx": 262144,
@@ -2910,13 +2924,6 @@
 "in": 0.3,
 "name": "Thinking Machines: Inkling 2 Small (TEE)",
 "out": 1.0
-},
-"thinkingmachines/inkling-small": {
-"ctx": 524288,
-"id": "thinkingmachines/inkling-small",
-"in": 0.45,
-"name": "Thinking Machines: Inkling Small",
-"out": 1.2
 },
 "thinkingmachines/inkling-small:batch": {
 "ctx": 524288,
@@ -3103,9 +3110,9 @@
 "z-ai/glm-5.1": {
 "ctx": 204800,
 "id": "z-ai/glm-5.1",
-"in": 1.25,
+"in": 0.966,
 "name": "Z.ai: GLM 5.1",
-"out": 4.0
+"out": 3.036
 },
 "z-ai/glm-5.1:tee": {
 "ctx": 202752,
@@ -3243,9 +3250,9 @@
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest:tee",
-"in": 0.55,
+"in": 0.21,
 "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
-"out": 1.4
+"out": 1.1
 },
 "~deepseek/deepseek-pro-latest": {
 "ctx": 1048576,

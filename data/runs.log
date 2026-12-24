@@ -378,3 +378,19 @@ LIST FAILED — Hugging Face returned nothing
 wrote sitemap.xml (99 urls), robots.txt, 8f3c1d9a7e2b46c5a0d4f6b81c9372e5.txt
 indexnow status=200 body=
 2026-12-23 fetched=models=488 changes_today=34 changes_bytes=351740->352002
+{
+ "generated_utc": "2026-12-23T15:48:42Z",
+ "window_days": 7,
+ "repos_scanned": 499,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 499
+ },
+ "total_downloads": 98883,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-12-23 canonical_digest=200
+2026-12-23 indexnow status=200 body=
+2026-12-24 fetched=models=489 changes_today=26 changes_bytes=352002->356148

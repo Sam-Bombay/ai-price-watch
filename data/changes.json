@@ -20340,5 +20340,236 @@
 "from": 3.036,
 "to": 4.0,
 "pct": 31.8
+},
+{
+"date": "2026-12-24",
+"id": "tencent/hy4.1-flash",
+"name": "Tencent: Hy4.1 flash",
+"field": "added",
+"from": null,
+"to": 0.1405
+},
+{
+"date": "2026-12-24",
+"id": "juice/juice-1",
+"name": "MagicPath: Juice 1",
+"field": "input",
+"from": 3.2,
+"to": 4.0,
+"pct": 25.0
+},
+{
+"date": "2026-12-24",
+"id": "juice/juice-1",
+"name": "MagicPath: Juice 1",
+"field": "output",
+"from": 17.6,
+"to": 22.0,
+"pct": 25.0
+},
+{
+"date": "2026-12-24",
+"id": "scaledown/toolcall-fast",
+"name": "ScaleDown: Toolcall Fast",
+"field": "added",
+"from": null,
+"to": null
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4.1-flash-1214:batch",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+"field": "input",
+"from": 0.024,
+"to": 0.025,
+"pct": 4.2
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4.1-flash-1214:batch",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+"field": "output",
+"from": 0.091,
+"to": 0.094,
+"pct": 3.3
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4.1-flash-1214:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+"field": "input",
+"from": 0.55,
+"to": 0.21,
+"pct": -61.8
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4.1-flash-1214:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+"field": "output",
+"from": 1.4,
+"to": 1.1,
+"pct": -21.4
+},
+{
+"date": "2026-12-24",
+"id": "amazon/ergo-1.0:batch",
+"name": "Amazon Ergo (batch)",
+"field": "input",
+"from": 0.448,
+"to": 0.485,
+"pct": 8.3
+},
+{
+"date": "2026-12-24",
+"id": "amazon/ergo-1.0:batch",
+"name": "Amazon Ergo (batch)",
+"field": "output",
+"from": 1.357,
+"to": 1.466,
+"pct": 8.0
+},
+{
+"date": "2026-12-24",
+"id": "thinkingmachines/inkling-2-mini",
+"name": "Thinking Machines: Inkling 2 Mini",
+"field": "input",
+"from": 0.06,
+"to": 0.0248,
+"pct": -58.7
+},
+{
+"date": "2026-12-24",
+"id": "thinkingmachines/inkling-2-mini",
+"name": "Thinking Machines: Inkling 2 Mini",
+"field": "output",
+"from": 0.24,
+"to": 0.099,
+"pct": -58.7
+},
+{
+"date": "2026-12-24",
+"id": "tencent/hy4-flash",
+"name": "Tencent: Hy4 flash",
+"field": "input",
+"from": 0.07,
+"to": 0.035,
+"pct": -50.0
+},
+{
+"date": "2026-12-24",
+"id": "tencent/hy4-flash",
+"name": "Tencent: Hy4 flash",
+"field": "output",
+"from": 0.281,
+"to": 0.1405,
+"pct": -50.0
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4.1-flash-1017:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+"field": "input",
+"from": 0.3,
+"to": 0.21,
+"pct": -30.0
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4.1-flash-1017:tee",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+"field": "output",
+"from": 1.2,
+"to": 1.1,
+"pct": -8.3
+},
+{
+"date": "2026-12-24",
+"id": "~deepseek/deepseek-flash-latest:tee",
+"name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+"field": "input",
+"from": 0.55,
+"to": 0.21,
+"pct": -61.8
+},
+{
+"date": "2026-12-24",
+"id": "~deepseek/deepseek-flash-latest:tee",
+"name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+"field": "output",
+"from": 1.4,
+"to": 1.1,
+"pct": -21.4
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "input",
+"from": 0.857,
+"to": 0.8789,
+"pct": 2.6
+},
+{
+"date": "2026-12-24",
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"field": "output",
+"from": 1.5228,
+"to": 1.5146,
+"pct": -0.5
+},
+{
+"date": "2026-12-24",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "input",
+"from": 1.25,
+"to": 0.966,
+"pct": -22.7
+},
+{
+"date": "2026-12-24",
+"id": "z-ai/glm-5.1",
+"name": "Z.ai: GLM 5.1",
+"field": "output",
+"from": 4.0,
+"to": 3.036,
+"pct": -24.1
+},
+{
+"date": "2026-12-24",
+"id": "qwen/qwen3.5-35b-a3b",
+"name": "Qwen: Qwen3.5-35B-A3B",
+"field": "input",
+"from": 0.15,
+"to": 0.14,
+"pct": -6.7
+},
+{
+"date": "2026-12-24",
+"id": "meta-llama/llama-3.1-8b-instruct",
+"name": "Meta: Llama 3.1 8B Instruct",
+"field": "input",
+"from": 0.05,
+"to": 0.02,
+"pct": -60.0
+},
+{
+"date": "2026-12-24",
+"id": "meta-llama/llama-3.1-8b-instruct",
+"name": "Meta: Llama 3.1 8B Instruct",
+"field": "output",
+"from": 0.08,
+"to": 0.04,
+"pct": -50.0
+},
+{
+"date": "2026-12-24",
+"id": "thinkingmachines/inkling-small",
+"name": "Thinking Machines: Inkling Small",
+"field": "retired",
+"from": 1.2,
+"to": null
 }
 ]
