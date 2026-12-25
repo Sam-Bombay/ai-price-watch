@@ -51,6 +51,7 @@ CORE = [
     ("/leaving-claude/", "daily"),
     ("/moved-to/", "daily"),
     ("/schema-bill/", "daily"),
+    ("/lockout/", "daily"),
     ("/gguf/", "daily"),
     ("/cascade/", "daily"),
     ("/mix/", "daily"),
@@ -58,7 +59,23 @@ CORE = [
     ("/credits/", "daily"),
     ("/repricing/", "weekly"),
     ("/api-docs/", "weekly"),
+    ("/models/", "daily"),
 ]
+
+
+def model_pages():
+    """One dated price-history page per model id (build_models.py). lastmod = latest log date."""
+    d = os.path.join(ROOT, "model")
+    if not os.path.isdir(d):
+        return []
+    lastmod = date.today().isoformat()
+    try:
+        ch = json.load(open(os.path.join(ROOT, "data", "changes.json")))
+        lastmod = sorted({c["date"] for c in ch})[-1]
+    except Exception:  # noqa: BLE001 - fall back to today, never hide the pages
+        pass
+    slugs = sorted(x for x in os.listdir(d) if os.path.isdir(os.path.join(d, x)))
+    return [(f"{BASE}/model/{s}/", lastmod, "0.6") for s in slugs]
 
 
 def digests():
@@ -76,6 +93,7 @@ def write_sitemap():
         urls.append((BASE + path + ("/" if path and not path.endswith("/") else ""), today, "1.0" if path in ("", "/digest/") else "0.8"))
     for day in digests():
         urls.append((f"{BASE}/digest/{day}/", day, "0.9"))
+    urls.extend(model_pages())
     wk = os.path.join(ROOT, "week")
     if os.path.isdir(wk):
         for x in sorted([y for y in os.listdir(wk) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", y)], reverse=True):

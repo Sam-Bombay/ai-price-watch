@@ -73,12 +73,24 @@ fi
 # billed failed responses, unreturned output tokens. Built 23 Dec 2026 on Anthropic's docs.
 "$PY" ./build_schema.py >/dev/null 2>&1 || echo "schema-bill build failed"
 
+# /lockout: what one vendor's account decision costs, and what a second lane costs at today's
+# list prices. Built 25 Dec 2026 on the 24 Dec account-lockout report (HN 51043481).
+"$PY" ./build_lockout.py >/dev/null 2>&1 || echo "lockout build failed"
+
+# /model/<slug>/ + /models/: one dated price-history page per model id in the log.
+# The long-tail layer — every model is a landing page for its own price searches.
+# Built 24 Dec 2026.
+"$PY" ./build_models.py >/dev/null 2>&1 || echo "models build failed"
+
 # refresh the RSS feed from the briefs, so the feed is never staler than the page
 "$PY" ./gen_feed.py >/dev/null 2>&1 || echo "feed generation failed"
 
 # the log as a citable public dataset (Hugging Face). Distribution without asking anyone
 # to click: analysts, newsletter writers and tooling authors can cite and re-publish it.
 "$PY" ./build_dataset.py >/dev/null 2>&1 || echo "dataset build failed"
+# the $500/month feed page (/dataset/) is generated from the same log, so its numbers can
+# never freeze at an old date again (it sat on 11 Dec numbers for 13 days). 24 Dec 2026.
+"$PY" ./build_datasetpage.py >/dev/null 2>&1 || echo "dataset page build failed"
 HFTOK=$(osascript -e 'tell application "Notes" to get body of note "API"' 2>/dev/null \
         | sed 's/<[^>]*>//g' | grep -o "hf_[A-Za-z0-9]\{20,\}" | head -1)
 if [ -n "${HFTOK:-}" ] && command -v hf >/dev/null 2>&1; then
