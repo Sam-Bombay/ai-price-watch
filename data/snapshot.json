@@ -520,16 +520,16 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.8789,
+"in": 0.89,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5146
+"out": 1.5069
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro-0813",
-"in": 0.66,
+"in": 1.32,
 "name": "DeepSeek: DeepSeek V4 Pro 0813",
-"out": 1.98
+"out": 3.96
 },
 "deepseek/deepseek-v4.1-flash": {
 "ctx": 1048576,
@@ -562,16 +562,16 @@
 "deepseek/deepseek-v4.1-flash-1214": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214",
-"in": 0.02,
+"in": 0.013,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-"out": 0.1
+"out": 0.21
 },
 "deepseek/deepseek-v4.1-flash-1214:batch": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"in": 0.025,
+"in": 0.027,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.094
+"out": 0.159
 },
 "deepseek/deepseek-v4.1-flash-1214:tee": {
 "ctx": 1048576,
@@ -954,9 +954,9 @@
 "google/gemma-4-31b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-31b-it",
-"in": 0.2,
+"in": 0.069,
 "name": "Google: Gemma 4 31B",
-"out": 0.4
+"out": 0.115
 },
 "google/gemma-4-31b-it:free": {
 "ctx": 262144,
@@ -1448,6 +1448,13 @@
 "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
 "out": 20.0
 },
+"moonshotai/kimi-k3.2-flash": {
+"ctx": 1048576,
+"id": "moonshotai/kimi-k3.2-flash",
+"in": 0.3,
+"name": "MoonshotAI: Kimi K3.2 Flash",
+"out": 1.2
+},
 "moonshotai/kimi-k3:batch": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3:batch",
@@ -1458,9 +1465,9 @@
 "moonshotai/kimi-k3:tee": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3:tee",
-"in": 1.85,
+"in": 2.3,
 "name": "MoonshotAI: Kimi K3 (TEE)",
-"out": 9.5
+"out": 12.0
 },
 "morph/morph-v3-fast": {
 "ctx": 262144,
@@ -3131,9 +3138,9 @@
 "z-ai/glm-5.3": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3",
-"in": 0.0774,
+"in": 0.45,
 "name": "Z.ai: GLM 5.3",
-"out": 1.554
+"out": 2.0
 },
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
@@ -3243,9 +3250,9 @@
 "~deepseek/deepseek-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest",
-"in": 0.02,
+"in": 0.013,
 "name": "DeepSeek: DeepSeek Flash Latest",
-"out": 0.1
+"out": 0.21
 },
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,
@@ -3257,9 +3264,9 @@
 "~deepseek/deepseek-pro-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-pro-latest",
-"in": 0.66,
+"in": 1.32,
 "name": "DeepSeek: DeepSeek Pro Latest",
-"out": 1.98
+"out": 3.96
 },
 "~deepseek/deepseek-v4-flash-latest": {
 "ctx": 1048576,
@@ -3313,9 +3320,9 @@
 "~moonshotai/kimi-latest:tee": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-latest:tee",
-"in": 1.85,
+"in": 2.3,
 "name": "MoonshotAI: Kimi Latest (TEE)",
-"out": 9.5
+"out": 12.0
 },
 "~moonshotai/kimi-pro-latest": {
 "ctx": 1048576,
