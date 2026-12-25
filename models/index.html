@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every AI model in the price log — current list price and dated history</title>
+<meta name="description" content="Current list price for all 638 models in the AI Price Watch log, with the number of tracked price moves and the date of the last one. One dated history page per model.">
+<link rel="canonical" href="https://ai-price-watch-beta.vercel.app/models/">
+<link rel="alternate" type="application/rss+xml" title="AI Price Watch — daily price briefs" href="/ai-price-watch/feed.xml">
+<style>
+  :root { --bg:#0b0c0e; --panel:#14161a; --line:#23272e; --txt:#e8eaed; --dim:#8b929c;
+          --down:#4ade80; --up:#f87171; --accent:#7dd3fc; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+         font:16px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:860px; margin:0 auto; padding:56px 22px 88px; }
+  a { color:var(--accent); }
+  h1 { font-size:32px; letter-spacing:-.02em; margin:0 0 8px; }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:.09em; color:var(--dim);
+       margin:40px 0 12px; font-weight:600; }
+  .note { color:var(--dim); font-size:14px; }
+  .hero { background:linear-gradient(180deg,#14161a,#101216); border:1px solid var(--line);
+          border-radius:14px; padding:22px 24px; margin:22px 0 8px; }
+  .big { font-size:38px; font-weight:700; letter-spacing:-.02em; }
+  .cols { display:flex; gap:14px; flex-wrap:wrap; margin:18px 0; }
+  .col { background:var(--panel); border:1px solid var(--line); border-radius:12px;
+         padding:14px 18px; min-width:160px; flex:1; }
+  .col b { display:block; font-size:22px; letter-spacing:-.02em; }
+  .col span { color:var(--dim); font-size:12px; text-transform:uppercase; letter-spacing:.06em; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--dim); font-weight:600; font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .up { color:var(--up); font-weight:600; }
+  .dn { color:var(--down); font-weight:600; }
+  input { width:100%; background:var(--panel); border:1px solid var(--line); color:var(--txt);
+          border-radius:10px; padding:11px 14px; font-size:14px; margin:4px 0 14px; }
+  .door { border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:12px;
+          background:var(--panel); padding:16px 20px; margin:26px 0; }
+  .door p { margin:0 0 6px; }
+  ul { padding-left:20px; }
+  li { margin:5px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="note"><a href="/ai-price-watch/">AI Price Watch</a> · log checked 2026-12-25</p>
+  <h1>Every model in the price log</h1>
+  <p class="note">638 model ids tracked, 460 of them currently listed with a complete input and output price. Sorted cheapest first on a fixed month of 100M input + 20M output tokens. Click any model for its dated price history. Prices are list prices from the public OpenRouter catalogue, USD per 1,000,000 tokens, checked 2026-12-25.</p>
+  <input id="q" placeholder="Filter by model or provider…" autocomplete="off">
+  <table id="t">
+    <tr><th>Model</th><th class="num">$ / M in</th><th class="num">$ / M out</th><th class="num">100M + 20M</th><th class="num">Moves</th><th>Last move</th></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-3-1-8b-instruct/">Meta: Llama 3.1 8B Instruct</a></td><td class="num">$0.02</td><td class="num">$0.04</td><td class="num">$2.8</td><td class="num">10</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-nemo/">Mistral: Mistral Nemo</a></td><td class="num">$0.029</td><td class="num">$0.03</td><td class="num">$3.5</td><td class="num">1</td><td>2026-10-09</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-flash-batch/">Z.ai: GLM 5.3 Flash (batch)</a></td><td class="num">$0.023</td><td class="num">$0.068</td><td class="num">$3.66</td><td class="num">11</td><td>2026-11-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thinkingmachines-inkling-2-mini/">Thinking Machines: Inkling 2 Mini</a></td><td class="num">$0.0248</td><td class="num">$0.099</td><td class="num">$4.46</td><td class="num">16</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/nvidia-nemotron-3-5-lightning/">NVIDIA: Nemotron 3.5 Lightning</a></td><td class="num">$0.025</td><td class="num">$0.1</td><td class="num">$4.5</td><td class="num">23</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-oss-20b-batch/">OpenAI: gpt-oss-20b (batch)</a></td><td class="num">$0.024</td><td class="num">$0.112</td><td class="num">$4.64</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen4-35b-a3b/">Qwen: Qwen4 35B A3B</a></td><td class="num">$0.02</td><td class="num">$0.15</td><td class="num">$5</td><td class="num">8</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/sao10k-l3-lunaris-8b/">Sao10K: Llama 3 8B Lunaris</a></td><td class="num">$0.04</td><td class="num">$0.05</td><td class="num">$5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/upstage-solar-mini-4-5/">Upstage: Solar Mini 4.5</a></td><td class="num">$0.03</td><td class="num">$0.12</td><td class="num">$5.4</td><td class="num">2</td><td>2026-12-16</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-1214/">DeepSeek: DeepSeek V4.1 Flash 1214</a></td><td class="num">$0.013</td><td class="num">$0.21</td><td class="num">$5.5</td><td class="num">12</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-flash-latest/">DeepSeek: DeepSeek Flash Latest</a></td><td class="num">$0.013</td><td class="num">$0.21</td><td class="num">$5.5</td><td class="num">86</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-4-26b-a4b-it-tee/">Google: Gemma 4 26B A4B  (TEE)</a></td><td class="num">$0.032</td><td class="num">$0.117</td><td class="num">$5.54</td><td class="num">8</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-oss-20b/">OpenAI: gpt-oss-20b</a></td><td class="num">$0.03</td><td class="num">$0.13</td><td class="num">$5.6</td><td class="num">18</td><td>2026-12-06</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-7-flash/">Qwen: Qwen3.7 Flash</a></td><td class="num">$0.03</td><td class="num">$0.13</td><td class="num">$5.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-oss-120b-batch/">OpenAI: gpt-oss-120b (batch)</a></td><td class="num">$0.0296</td><td class="num">$0.136</td><td class="num">$5.68</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-1214-batch/">DeepSeek: DeepSeek V4.1 Flash 1214 (batch)</a></td><td class="num">$0.027</td><td class="num">$0.159</td><td class="num">$5.88</td><td class="num">11</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/inference-net-schematron-v2-turbo/">Inference.net: Schematron V2 Turbo</a></td><td class="num">$0.03</td><td class="num">$0.15</td><td class="num">$6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-nova-micro-v1/">Amazon: Nova Micro 1.0</a></td><td class="num">$0.035</td><td class="num">$0.14</td><td class="num">$6.3</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tencent-hy4-flash/">Tencent: Hy4 flash</a></td><td class="num">$0.035</td><td class="num">$0.1405</td><td class="num">$6.31</td><td class="num">6</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tencent-hy4-1-flash/">Tencent: Hy4.1 flash</a></td><td class="num">$0.035</td><td class="num">$0.1405</td><td class="num">$6.31</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen4-35b-a3b-tee/">Qwen: Qwen4 35B A3B (TEE)</a></td><td class="num">$0.029</td><td class="num">$0.175</td><td class="num">$6.4</td><td class="num">6</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-1017-batch/">DeepSeek: DeepSeek V4.1 Flash 1017 (batch)</a></td><td class="num">$0.035</td><td class="num">$0.149</td><td class="num">$6.48</td><td class="num">10</td><td>2026-11-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen4-35b-a3b-batch/">Qwen: Qwen4 35B A3B (batch)</a></td><td class="num">$0.03</td><td class="num">$0.18</td><td class="num">$6.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-small-24b-instruct-2501/">Mistral: Mistral Small 3</a></td><td class="num">$0.05</td><td class="num">$0.08</td><td class="num">$6.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-5-nano/">Mistral: Mistral 5 Nano</a></td><td class="num">$0.042</td><td class="num">$0.12</td><td class="num">$6.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/cohere-command-r7b-12-2024/">Cohere: Command R7B (12-2024)</a></td><td class="num">$0.0375</td><td class="num">$0.15</td><td class="num">$6.75</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-3-4b-it/">Google: Gemma 3 4B</a></td><td class="num">$0.05</td><td class="num">$0.1</td><td class="num">$7</td><td class="num">24</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-flash-0731-batch/">DeepSeek: DeepSeek V4 Flash 0731 (batch)</a></td><td class="num">$0.048</td><td class="num">$0.144</td><td class="num">$7.68</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tencent-hy-mt2-1-8b/">Tencent: Hy-MT2-1.8B</a></td><td class="num">$0.044</td><td class="num">$0.177</td><td class="num">$7.94</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-batch/">DeepSeek: DeepSeek V4.1 Flash (batch)</a></td><td class="num">$0.05</td><td class="num">$0.15</td><td class="num">$8</td><td class="num">10</td><td>2026-11-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-3-12b-it/">Google: Gemma 3 12B</a></td><td class="num">$0.05</td><td class="num">$0.15</td><td class="num">$8</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-ministral-8b-2512-batch/">Mistral: Ministral 3 8B 2512 (batch)</a></td><td class="num">$0.075</td><td class="num">$0.075</td><td class="num">$9</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/ibm-granite-granite-4-2-8b/">IBM: Granite 4.2 8B</a></td><td class="num">$0.06</td><td class="num">$0.15</td><td class="num">$9</td><td class="num">5</td><td>2026-11-15</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-4-31b-it/">Google: Gemma 4 31B</a></td><td class="num">$0.069</td><td class="num">$0.115</td><td class="num">$9.2</td><td class="num">8</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-flash-0731/">DeepSeek: DeepSeek V4 Flash 0731</a></td><td class="num">$0.06</td><td class="num">$0.18</td><td class="num">$9.6</td><td class="num">46</td><td>2026-12-10</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-flash-latest/">DeepSeek: DeepSeek V4 Flash Latest</a></td><td class="num">$0.06</td><td class="num">$0.18</td><td class="num">$9.6</td><td class="num">75</td><td>2026-12-15</td></tr>
+    <tr><td><a href="/ai-price-watch/model/inference-net-schematron-v2-small/">Inference.net: Schematron V2 Small</a></td><td class="num">$0.05</td><td class="num">$0.23</td><td class="num">$9.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/microsoft-phi-4/">Microsoft: Phi 4</a></td><td class="num">$0.07</td><td class="num">$0.14</td><td class="num">$9.8</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/subquadratic-subq-savant-1-5/">Subquadratic: SubQ Savant 1.5</a></td><td class="num">$0.05</td><td class="num">$0.25</td><td class="num">$10</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-haiku-5-5-batch/">Anthropic: Claude Haiku 5.5 (batch)</a></td><td class="num">$0.05</td><td class="num">$0.25</td><td class="num">$10</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-luna-batch/">OpenAI: GPT-6 Luna (batch)</a></td><td class="num">$0.05</td><td class="num">$0.25</td><td class="num">$10</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-luna-pro-batch/">OpenAI: GPT-6 Luna Pro (batch)</a></td><td class="num">$0.05</td><td class="num">$0.25</td><td class="num">$10</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/gryphe-mythomax-l2-13b/">MythoMax 13B</a></td><td class="num">$0.08</td><td class="num">$0.11</td><td class="num">$10.2</td><td class="num">4</td><td>2026-12-05</td></tr>
+    <tr><td><a href="/ai-price-watch/model/prism-ml-ternary-bonsai-2-9b/">PrismML: Ternary Bonsai 2 9B</a></td><td class="num">$0.08</td><td class="num">$0.13</td><td class="num">$10.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-nova-lite-v1/">Amazon: Nova Lite 1.0</a></td><td class="num">$0.06</td><td class="num">$0.24</td><td class="num">$10.8</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thinkingmachines-inkling-2-mini-tee/">Thinking Machines: Inkling 2 Mini (TEE)</a></td><td class="num">$0.06</td><td class="num">$0.24</td><td class="num">$10.8</td><td class="num">4</td><td>2026-12-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-9b/">Qwen: Qwen3.5-9B</a></td><td class="num">$0.085</td><td class="num">$0.125</td><td class="num">$11</td><td class="num">65</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-3-27b-it/">Google: Gemma 3 27B</a></td><td class="num">$0.08</td><td class="num">$0.16</td><td class="num">$11.2</td><td class="num">13</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-small-3-2-24b-instruct/">Mistral: Mistral Small 3.2 24B</a></td><td class="num">$0.075</td><td class="num">$0.2</td><td class="num">$11.5</td><td class="num">6</td><td>2026-11-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-3-2-3b-instruct/">Meta: Llama 3.2 3B Instruct</a></td><td class="num">$0.05</td><td class="num">$0.33</td><td class="num">$11.6</td><td class="num">12</td><td>2026-11-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-flash-02-23/">Qwen: Qwen3.5-Flash</a></td><td class="num">$0.065</td><td class="num">$0.26</td><td class="num">$11.7</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-ministral-3b-2512/">Mistral: Ministral 3 3B 2512</a></td><td class="num">$0.1</td><td class="num">$0.1</td><td class="num">$12</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/inclusionai-ling-3-1-flash/">inclusionAI: Ling 3.1 Flash</a></td><td class="num">$0.075</td><td class="num">$0.225</td><td class="num">$12</td><td class="num">10</td><td>2026-12-15</td></tr>
+    <tr><td><a href="/ai-price-watch/model/liquid-lfm-3-1-7b/">LiquidAI: LFM3-1.7B</a></td><td class="num">$0.08</td><td class="num">$0.2</td><td class="num">$12</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-4-26b-a4b-it/">Google: Gemma 4 26B A4B </a></td><td class="num">$0.075</td><td class="num">$0.225</td><td class="num">$12</td><td class="num">72</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/rekaai-reka-edge/">Reka Edge</a></td><td class="num">$0.1</td><td class="num">$0.1</td><td class="num">$12</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-flash/">Z.ai: GLM 5.3 Flash</a></td><td class="num">$0.075</td><td class="num">$0.25</td><td class="num">$12.5</td><td class="num">69</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-flash-latest/">Z.ai: GLM Flash Latest</a></td><td class="num">$0.075</td><td class="num">$0.25</td><td class="num">$12.5</td><td class="num">68</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-flash/">DeepSeek: DeepSeek V4 Flash 0423</a></td><td class="num">$0.09</td><td class="num">$0.18</td><td class="num">$12.6</td><td class="num">19</td><td>2026-12-03</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-nano/">OpenAI: GPT-5 Nano</a></td><td class="num">$0.05</td><td class="num">$0.4</td><td class="num">$13</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-5-flash/">Mistral: Mistral 5 Flash</a></td><td class="num">$0.084</td><td class="num">$0.24</td><td class="num">$13.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tencent-hy-mt2-30b-a3b/">Tencent: Hy-MT2-30B-A3B</a></td><td class="num">$0.074</td><td class="num">$0.295</td><td class="num">$13.3</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tencent-hy-mt2-7b/">Tencent: Hy-MT2-7B</a></td><td class="num">$0.074</td><td class="num">$0.295</td><td class="num">$13.3</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-mini-batch/">OpenAI: GPT-4o-mini (batch)</a></td><td class="num">$0.075</td><td class="num">$0.3</td><td class="num">$13.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/minimax-minimax-m3-1-flash/">MiniMax: MiniMax M3.1 Flash</a></td><td class="num">$0.075</td><td class="num">$0.3</td><td class="num">$13.5</td><td class="num">2</td><td>2026-11-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-small-2603-batch/">Mistral: Mistral Small 4 (batch)</a></td><td class="num">$0.075</td><td class="num">$0.3</td><td class="num">$13.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-32b/">Qwen: Qwen3 32B</a></td><td class="num">$0.08</td><td class="num">$0.28</td><td class="num">$13.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-ember-1-1/">Meta: Muse Ember 1.1</a></td><td class="num">$0.07</td><td class="num">$0.35</td><td class="num">$14</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/rekaai-reka-flash-3/">Reka Flash 3</a></td><td class="num">$0.1</td><td class="num">$0.2</td><td class="num">$14</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/bytedance-ui-tars-1-5-7b/">ByteDance: UI-TARS 7B </a></td><td class="num">$0.1</td><td class="num">$0.2</td><td class="num">$14</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-4-7-flash/">Z.ai: GLM 4.7 Flash</a></td><td class="num">$0.0605</td><td class="num">$0.4</td><td class="num">$14.05</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/nvidia-nemotron-3-super-120b-a12b/">NVIDIA: Nemotron 3 Super</a></td><td class="num">$0.075</td><td class="num">$0.4</td><td class="num">$15.5</td><td class="num">8</td><td>2026-11-06</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-4-31b-it-tee/">Google: Gemma 4 31B (TEE)</a></td><td class="num">$0.096</td><td class="num">$0.296</td><td class="num">$15.52</td><td class="num">4</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-1017/">DeepSeek: DeepSeek V4.1 Flash 1017</a></td><td class="num">$0.098</td><td class="num">$0.294</td><td class="num">$15.68</td><td class="num">34</td><td>2026-12-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-30b-a3b-instruct-2507/">Qwen: Qwen3 30B A3B Instruct 2507</a></td><td class="num">$0.1</td><td class="num">$0.3</td><td class="num">$16</td><td class="num">4</td><td>2026-10-26</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-voxtral-small-24b-2507/">Mistral: Voxtral Small 24B 2507</a></td><td class="num">$0.1</td><td class="num">$0.3</td><td class="num">$16</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-4-scout/">Meta: Llama 4 Scout</a></td><td class="num">$0.1</td><td class="num">$0.3</td><td class="num">$16</td><td class="num">4</td><td>2026-10-16</td></tr>
+    <tr><td><a href="/ai-price-watch/model/upstage-solar-pro-4-contributor/">Upstage: Solar Pro 4 Contributor</a></td><td class="num">$0.09</td><td class="num">$0.36</td><td class="num">$16.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-oss-120b/">OpenAI: gpt-oss-120b</a></td><td class="num">$0.09</td><td class="num">$0.36</td><td class="num">$16.2</td><td class="num">32</td><td>2026-12-22</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-14b/">Qwen: Qwen3 14B</a></td><td class="num">$0.12</td><td class="num">$0.24</td><td class="num">$16.8</td><td class="num">4</td><td>2026-11-12</td></tr>
+    <tr><td><a href="/ai-price-watch/model/particle-ai-particle-1/">Particle AI: Particle-1</a></td><td class="num">$0.07</td><td class="num">$0.5</td><td class="num">$17</td><td class="num">5</td><td>2026-11-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/prism-ml-ternary-bonsai-2-27b/">PrismML: Ternary Bonsai 2 27B</a></td><td class="num">$0.075</td><td class="num">$0.5</td><td class="num">$17.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-flash-latest-tee/">Z.ai: GLM Flash Latest (TEE)</a></td><td class="num">$0.08</td><td class="num">$0.5</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-ministral-8b-2512/">Mistral: Ministral 3 8B 2512</a></td><td class="num">$0.15</td><td class="num">$0.15</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/bytedance-seed-seed-2-0-mini/">ByteDance Seed: Seed-2.0-Mini</a></td><td class="num">$0.1</td><td class="num">$0.4</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-flash-tee/">Z.ai: GLM 5.3 Flash (TEE)</a></td><td class="num">$0.08</td><td class="num">$0.5</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/prime-intellect-intellect-4/">Prime Intellect: INTELLECT-4</a></td><td class="num">$0.1</td><td class="num">$0.4</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-2-5-flash-lite/">Google: Gemini 2.5 Flash Lite</a></td><td class="num">$0.1</td><td class="num">$0.4</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4-1-nano/">OpenAI: GPT-4.1 Nano</a></td><td class="num">$0.1</td><td class="num">$0.4</td><td class="num">$18</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/cognitivecomputations-dolphin-mistral-24b-venice-edition/">Venice: Uncensored</a></td><td class="num">$0.1</td><td class="num">$0.45</td><td class="num">$19</td><td class="num">2</td><td>2026-12-22</td></tr>
+    <tr><td><a href="/ai-price-watch/model/liquid-lfm-2-5-24b-a2b/">LiquidAI: LFM2.5-24B-A2B</a></td><td class="num">$0.05</td><td class="num">$0.7</td><td class="num">$19</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/inclusionai-lingsante-3-1-air-vl/">inclusionAI: LingSante 3.1 Air VL</a></td><td class="num">$0.12</td><td class="num">$0.36</td><td class="num">$19.2</td><td class="num">2</td><td>2026-12-07</td></tr>
+    <tr><td><a href="/ai-price-watch/model/xiaomi-mimo-v2-6-flash/">Xiaomi: MiMo-V2.6-Flash</a></td><td class="num">$0.14</td><td class="num">$0.28</td><td class="num">$19.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-ember/">Meta: Muse Ember</a></td><td class="num">$0.1</td><td class="num">$0.5</td><td class="num">$20</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-haiku-latest/">Anthropic: Claude Haiku Latest</a></td><td class="num">$0.1</td><td class="num">$0.5</td><td class="num">$20</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-luna-pro/">OpenAI: GPT-6 Luna Pro</a></td><td class="num">$0.1</td><td class="num">$0.5</td><td class="num">$20</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-luna-latest/">OpenAI: GPT Luna Latest</a></td><td class="num">$0.1</td><td class="num">$0.5</td><td class="num">$20</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-luna/">OpenAI: GPT-6 Luna</a></td><td class="num">$0.1</td><td class="num">$0.5</td><td class="num">$20</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-haiku-5-5/">Anthropic: Claude Haiku 5.5</a></td><td class="num">$0.1</td><td class="num">$0.5</td><td class="num">$20</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/reflection-beam-1-0-501b-a23b/">Reflection: Beam 1.0 501B A23B</a></td><td class="num">$0.125</td><td class="num">$0.4</td><td class="num">$20.5</td><td class="num">12</td><td>2026-12-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-guard-4-12b/">Meta: Llama Guard 4 12B</a></td><td class="num">$0.18</td><td class="num">$0.18</td><td class="num">$21.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-luna-batch/">OpenAI: GPT-5.6 Luna (batch)</a></td><td class="num">$0.1</td><td class="num">$0.6</td><td class="num">$22</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-30b-a3b/">Qwen: Qwen3 30B A3B</a></td><td class="num">$0.12</td><td class="num">$0.5</td><td class="num">$22</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-luna-pro-batch/">OpenAI: GPT-5.6 Luna Pro (batch)</a></td><td class="num">$0.1</td><td class="num">$0.6</td><td class="num">$22</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-nano-batch/">OpenAI: GPT-5.4 Nano (batch)</a></td><td class="num">$0.1</td><td class="num">$0.625</td><td class="num">$22.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-codestral-2508-batch/">Mistral: Codestral 2508 (batch)</a></td><td class="num">$0.15</td><td class="num">$0.45</td><td class="num">$24</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-ministral-14b-2512/">Mistral: Ministral 3 14B 2512</a></td><td class="num">$0.2</td><td class="num">$0.2</td><td class="num">$24</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-oss-safeguard-20b/">OpenAI: gpt-oss-safeguard-20b</a></td><td class="num">$0.17</td><td class="num">$0.36</td><td class="num">$24.2</td><td class="num">2</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/nvidia-nemotron-3-5-super-vl/">NVIDIA: Nemotron 3.5 Super VL</a></td><td class="num">$0.15</td><td class="num">$0.47</td><td class="num">$24.4</td><td class="num">9</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-omni-flash/">Qwen: Qwen3.8 Omni Flash</a></td><td class="num">$0.15</td><td class="num">$0.47</td><td class="num">$24.4</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-flash/">Qwen: Qwen3.8 Flash</a></td><td class="num">$0.15</td><td class="num">$0.47</td><td class="num">$24.4</td><td class="num">4</td><td>2026-12-12</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash/">DeepSeek: DeepSeek V4.1 Flash</a></td><td class="num">$0.13</td><td class="num">$0.59</td><td class="num">$24.8</td><td class="num">61</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thinkingmachines-inkling-2-small/">Thinking Machines: Inkling 2 Small</a></td><td class="num">$0.15</td><td class="num">$0.5</td><td class="num">$25</td><td class="num">6</td><td>2026-12-16</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-mini/">OpenAI: GPT-4o-mini</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/upstage-solar-pro4/">Upstage: Solar Pro 4</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">2</td><td>2026-10-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-vl-30b-a3b-instruct/">Qwen: Qwen3 VL 30B A3B Instruct</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/cohere-command-r-08-2024/">Cohere: Command R (08-2024)</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-coder-30b-a3b-instruct/">Qwen: Qwen3 Coder 30B A3B Instruct</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">6</td><td>2026-12-09</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-small-2603/">Mistral: Mistral Small 4</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-mini-2024-07-18/">OpenAI: GPT-4o-mini (2024-07-18)</a></td><td class="num">$0.15</td><td class="num">$0.6</td><td class="num">$27</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-lite-image-batch/">Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)</a></td><td class="num">$0.125</td><td class="num">$0.75</td><td class="num">$27.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-lite-batch/">Google: Gemini 3.1 Flash Lite (batch)</a></td><td class="num">$0.125</td><td class="num">$0.75</td><td class="num">$27.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-coder-next/">Qwen: Qwen3 Coder Next</a></td><td class="num">$0.12</td><td class="num">$0.8</td><td class="num">$28</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-27b-tee/">Qwen: Qwen3.8 27B (TEE)</a></td><td class="num">$0.04</td><td class="num">$1.25</td><td class="num">$29</td><td class="num">5</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-6-35b-a3b/">Qwen: Qwen3.6 35B A3B</a></td><td class="num">$0.12</td><td class="num">$0.9</td><td class="num">$30</td><td class="num">55</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-235b-a22b-2507/">Qwen: Qwen3 235B A22B Instruct 2507</a></td><td class="num">$0.14</td><td class="num">$0.8</td><td class="num">$30</td><td class="num">6</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-next-80b-a3b-instruct/">Qwen: Qwen3 Next 80B A3B Instruct</a></td><td class="num">$0.09</td><td class="num">$1.1</td><td class="num">$31</td><td class="num">11</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/ricursiveai-ripple-65b-preview/">Ricursive: Ripple 65B Preview</a></td><td class="num">$0.2</td><td class="num">$0.6</td><td class="num">$32</td><td class="num">4</td><td>2026-12-04</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v3-2/">DeepSeek: DeepSeek V3.2</a></td><td class="num">$0.26</td><td class="num">$0.38</td><td class="num">$33.6</td><td class="num">19</td><td>2026-12-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-35b-a3b/">Qwen: Qwen3.5-35B-A3B</a></td><td class="num">$0.14</td><td class="num">$1</td><td class="num">$34</td><td class="num">10</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-flash-vision-exp/">DeepSeek: DeepSeek V4 Flash Vision Exp</a></td><td class="num">$0.2156</td><td class="num">$0.6468</td><td class="num">$34.496</td><td class="num">8</td><td>2026-11-27</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v3-2-exp/">DeepSeek: DeepSeek V3.2 Exp</a></td><td class="num">$0.27</td><td class="num">$0.41</td><td class="num">$35.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/kt-midm-k-3-0-pro/">KT: Mi:dm K 3.0 Pro</a></td><td class="num">$0.2</td><td class="num">$0.8</td><td class="num">$36</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4-1-mini-batch/">OpenAI: GPT-4.1 Mini (batch)</a></td><td class="num">$0.2</td><td class="num">$0.8</td><td class="num">$36</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-coder-flash/">Qwen: Qwen3 Coder Flash</a></td><td class="num">$0.195</td><td class="num">$0.975</td><td class="num">$39</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thedrummer-cydonia-24b-v4-1/">TheDrummer: Cydonia 24B V4.1</a></td><td class="num">$0.3</td><td class="num">$0.5</td><td class="num">$40</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-vl-8b-instruct/">Qwen: Qwen3 VL 8B Instruct</a></td><td class="num">$0.25</td><td class="num">$0.75</td><td class="num">$40</td><td class="num">2</td><td>2026-10-10</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-5-flash-lite-batch/">Google: Gemini 3.5 Flash Lite (batch)</a></td><td class="num">$0.15</td><td class="num">$1.25</td><td class="num">$40</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-large-2512-batch/">Mistral: Mistral Large 3 2512 (batch)</a></td><td class="num">$0.25</td><td class="num">$0.75</td><td class="num">$40</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/minimax-minimax-m3-batch/">MiniMax: MiniMax M3 (batch)</a></td><td class="num">$0.224</td><td class="num">$0.88</td><td class="num">$40</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-6-flash/">Qwen: Qwen3.6 Flash</a></td><td class="num">$0.1875</td><td class="num">$1.125</td><td class="num">$41.25</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-7-plus-batch/">Qwen: Qwen3.7 Plus (batch)</a></td><td class="num">$0.23</td><td class="num">$0.92</td><td class="num">$41.4</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen-plus/">Qwen: Qwen-Plus</a></td><td class="num">$0.26</td><td class="num">$0.78</td><td class="num">$41.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-4-5-air/">Z.ai: GLM 4.5 Air</a></td><td class="num">$0.2</td><td class="num">$1.1</td><td class="num">$42</td><td class="num">6</td><td>2026-11-26</td></tr>
+    <tr><td><a href="/ai-price-watch/model/stepfun-step-3-7-flash/">StepFun: Step 3.7 Flash</a></td><td class="num">$0.2</td><td class="num">$1.15</td><td class="num">$43</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-1214-tee/">DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)</a></td><td class="num">$0.21</td><td class="num">$1.1</td><td class="num">$43</td><td class="num">4</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-flash-latest-tee/">DeepSeek: DeepSeek Flash Latest (TEE)</a></td><td class="num">$0.21</td><td class="num">$1.1</td><td class="num">$43</td><td class="num">6</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-1-flash-1017-tee/">DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)</a></td><td class="num">$0.21</td><td class="num">$1.1</td><td class="num">$43</td><td class="num">2</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-glimmer-30b-batch/">Meta: Muse Glimmer 30B (batch)</a></td><td class="num">$0.24</td><td class="num">$0.96</td><td class="num">$43.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-luna-pro/">OpenAI: GPT-5.6 Luna Pro</a></td><td class="num">$0.2</td><td class="num">$1.2</td><td class="num">$44</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-luna/">OpenAI: GPT-5.6 Luna</a></td><td class="num">$0.2</td><td class="num">$1.2</td><td class="num">$44</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-chat-v3-1/">DeepSeek: DeepSeek V3.1</a></td><td class="num">$0.25</td><td class="num">$0.95</td><td class="num">$44</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen-2-5-72b-instruct/">Qwen2.5 72B Instruct</a></td><td class="num">$0.36</td><td class="num">$0.4</td><td class="num">$44</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perceptron-perceptron-mk1-5/">Perceptron: Perceptron Mk1.5</a></td><td class="num">$0.15</td><td class="num">$1.5</td><td class="num">$45</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-nano/">OpenAI: GPT-5.4 Nano</a></td><td class="num">$0.2</td><td class="num">$1.25</td><td class="num">$45</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perceptron-perceptron-mk1/">Perceptron: Perceptron Mk1</a></td><td class="num">$0.15</td><td class="num">$1.5</td><td class="num">$45</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-chat-v3-0324/">DeepSeek: DeepSeek V3 0324</a></td><td class="num">$0.25</td><td class="num">$1</td><td class="num">$45</td><td class="num">2</td><td>2026-11-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-27b/">Qwen: Qwen3.8 27B</a></td><td class="num">$0.06</td><td class="num">$1.96</td><td class="num">$45.2</td><td class="num">39</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-small-3-1-24b-instruct/">Mistral: Mistral Small 3.1 24B</a></td><td class="num">$0.351</td><td class="num">$0.555</td><td class="num">$46.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-chat/">DeepSeek: DeepSeek V3</a></td><td class="num">$0.2574</td><td class="num">$1.0287</td><td class="num">$46.314</td><td class="num">16</td><td>2026-12-16</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v3-1-terminus/">DeepSeek: DeepSeek V3.1 Terminus</a></td><td class="num">$0.27</td><td class="num">$1</td><td class="num">$47</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-4-6v/">Z.ai: GLM 4.6V</a></td><td class="num">$0.3</td><td class="num">$0.9</td><td class="num">$48</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-codestral-2508/">Mistral: Codestral 2508</a></td><td class="num">$0.3</td><td class="num">$0.9</td><td class="num">$48</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/inclusionai-ling-3-2-flash/">inclusionAI: Ling 3.2 Flash</a></td><td class="num">$0.3</td><td class="num">$0.9</td><td class="num">$48</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thedrummer-unslopnemo-12b/">TheDrummer: UnslopNemo 12B</a></td><td class="num">$0.4</td><td class="num">$0.4</td><td class="num">$48</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thinkingmachines-inkling-2-small-tee/">Thinking Machines: Inkling 2 Small (TEE)</a></td><td class="num">$0.3</td><td class="num">$1</td><td class="num">$50</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-coder/">Qwen: Qwen3 Coder 480B A35B</a></td><td class="num">$0.3</td><td class="num">$1</td><td class="num">$50</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/baidu-ernie-5-5-flash-preview/">Baidu: ERNIE-5.5-Flash-Preview</a></td><td class="num">$0.28</td><td class="num">$1.13</td><td class="num">$50.6</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-batch/">Z.ai: GLM 5.3 (batch)</a></td><td class="num">$0.28</td><td class="num">$1.249</td><td class="num">$52.98</td><td class="num">4</td><td>2026-11-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/motif-technologies-motif-3/">Motif Technologies: Motif 3</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-glimmer-30b/">Meta: Muse Glimmer 30B</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">12</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/minimax-minimax-m2-5/">MiniMax: MiniMax M2.5</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">16</td><td>2026-11-26</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3-2-flash/">MoonshotAI: Kimi K3.2 Flash</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/nvidia-nemotron-3-ultra-550b-a55b/">NVIDIA: Nemotron 3 Ultra</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">15</td><td>2026-12-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/minimax-minimax-m3/">MiniMax: MiniMax M3</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-glimmer-1-5/">Meta: Muse Glimmer 1.5</a></td><td class="num">$0.3</td><td class="num">$1.2</td><td class="num">$54</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-flash-preview-batch/">Google: Gemini 3 Flash Preview (batch)</a></td><td class="num">$0.25</td><td class="num">$1.5</td><td class="num">$55</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-4-maverick/">Meta: Llama 4 Maverick</a></td><td class="num">$0.35</td><td class="num">$1</td><td class="num">$55</td><td class="num">2</td><td>2026-11-05</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-lite-preview/">Google: Gemini 3.1 Flash Lite Preview</a></td><td class="num">$0.25</td><td class="num">$1.5</td><td class="num">$55</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-lite/">Google: Gemini 3.1 Flash Lite</a></td><td class="num">$0.25</td><td class="num">$1.5</td><td class="num">$55</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-lite-image/">Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)</a></td><td class="num">$0.25</td><td class="num">$1.5</td><td class="num">$55</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thinkingmachines-inkling-small-batch/">Thinking Machines: Inkling Small (batch)</a></td><td class="num">$0.36</td><td class="num">$0.96</td><td class="num">$55.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-27b-batch/">Qwen: Qwen3.8 27B (batch)</a></td><td class="num">$0.16</td><td class="num">$2</td><td class="num">$56</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-plus-02-15/">Qwen: Qwen3.5 Plus 2026-02-15</a></td><td class="num">$0.26</td><td class="num">$1.56</td><td class="num">$57.2</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-7-plus/">Qwen: Qwen3.7 Plus</a></td><td class="num">$0.32</td><td class="num">$1.28</td><td class="num">$57.6</td><td class="num">4</td><td>2026-12-14</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-vl-235b-a22b-instruct/">Qwen: Qwen3 VL 235B A22B Instruct</a></td><td class="num">$0.21</td><td class="num">$1.9</td><td class="num">$59</td><td class="num">4</td><td>2026-12-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/cohere-command-a-plus/">Cohere: Command A+</a></td><td class="num">$0.3</td><td class="num">$1.5</td><td class="num">$60</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-27b-tee/">Qwen: Qwen3.5-27B (TEE)</a></td><td class="num">$0.225</td><td class="num">$1.88</td><td class="num">$60.1</td><td class="num">2</td><td>2026-12-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/xiaomi-mimo-v2-6-pro/">Xiaomi: MiMo-V2.6-Pro</a></td><td class="num">$0.435</td><td class="num">$0.87</td><td class="num">$60.9</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-flashx-legal/">Z.ai: GLM 5.3 FlashX Legal</a></td><td class="num">$0.37</td><td class="num">$1.25</td><td class="num">$62</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-flashx/">Z.ai: GLM 5.3 FlashX</a></td><td class="num">$0.37</td><td class="num">$1.25</td><td class="num">$62</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/morph-morph-v3-large-batch/">Morph: Morph V3 Large (batch)</a></td><td class="num">$0.45</td><td class="num">$0.95</td><td class="num">$64</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-mini/">OpenAI: GPT-5 Mini</a></td><td class="num">$0.25</td><td class="num">$2</td><td class="num">$65</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/bytedance-seed-seed-2-0-lite/">ByteDance Seed: Seed-2.0-Lite</a></td><td class="num">$0.25</td><td class="num">$2</td><td class="num">$65</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-1-codex-mini/">OpenAI: GPT-5.1-Codex-Mini</a></td><td class="num">$0.25</td><td class="num">$2</td><td class="num">$65</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-plus-20260420/">Qwen: Qwen3.5 Plus 2026-04-20</a></td><td class="num">$0.3</td><td class="num">$1.8</td><td class="num">$66</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tencent-hy4/">Tencent: Hy4</a></td><td class="num">$0.417</td><td class="num">$1.2505</td><td class="num">$66.71</td><td class="num">4</td><td>2026-12-11</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-122b-a10b/">Qwen: Qwen3.5-122B-A10B</a></td><td class="num">$0.26</td><td class="num">$2.08</td><td class="num">$67.6</td><td class="num">4</td><td>2026-10-26</td></tr>
+    <tr><td><a href="/ai-price-watch/model/inclusionai-ling-3-2-air/">inclusionAI: Ling 3.2 Air</a></td><td class="num">$0.5</td><td class="num">$1</td><td class="num">$70</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/xiaomi-mimo-v2-6-flash-mopd/">Xiaomi: MiMo-V2.6-Flash-MOPD</a></td><td class="num">$0.5</td><td class="num">$1</td><td class="num">$70</td><td class="num">4</td><td>2026-12-07</td></tr>
+    <tr><td><a href="/ai-price-watch/model/radixark-daisyrose-27b/">RadixArk: DaisyRose 27B</a></td><td class="num">$0.2</td><td class="num">$2.5</td><td class="num">$70</td><td class="num">2</td><td>2026-12-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thedrummer-skyfall-36b-v2/">TheDrummer: Skyfall 36B V2</a></td><td class="num">$0.55</td><td class="num">$0.8</td><td class="num">$71</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-6-plus/">Qwen: Qwen3.6 Plus</a></td><td class="num">$0.325</td><td class="num">$1.95</td><td class="num">$71.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4-1-mini/">OpenAI: GPT-4.1 Mini</a></td><td class="num">$0.4</td><td class="num">$1.6</td><td class="num">$72</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-3-3-70b-instruct/">Meta: Llama 3.3 70B Instruct</a></td><td class="num">$0.59</td><td class="num">$0.79</td><td class="num">$74.8</td><td class="num">20</td><td>2026-11-27</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-4-7/">Z.ai: GLM 4.7</a></td><td class="num">$0.4</td><td class="num">$1.75</td><td class="num">$75</td><td class="num">18</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-7-flash-batch/">Google: Gemini 3.7 Flash (batch)</a></td><td class="num">$0.375</td><td class="num">$1.875</td><td class="num">$75</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-8-flash-batch/">Google: Gemini 3.8 Flash (batch)</a></td><td class="num">$0.375</td><td class="num">$1.875</td><td class="num">$75</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-6-flash-batch/">Google: Gemini 3.6 Flash (batch)</a></td><td class="num">$0.375</td><td class="num">$1.875</td><td class="num">$75</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-ergo-1-0-batch/">Amazon Ergo (batch)</a></td><td class="num">$0.485</td><td class="num">$1.466</td><td class="num">$77.82</td><td class="num">6</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemma-2-27b-it/">Google: Gemma 2 27B</a></td><td class="num">$0.65</td><td class="num">$0.65</td><td class="num">$78</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-27b/">Qwen: Qwen3.5-27B</a></td><td class="num">$0.26</td><td class="num">$2.6</td><td class="num">$78</td><td class="num">12</td><td>2026-11-22</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-large-2512/">Mistral: Mistral Large 3 2512</a></td><td class="num">$0.5</td><td class="num">$1.5</td><td class="num">$80</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-5-flash-lite/">Google: Gemini 3.5 Flash Lite</a></td><td class="num">$0.3</td><td class="num">$2.5</td><td class="num">$80</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-2-5-flash-image/">Google: Nano Banana (Gemini 2.5 Flash Image)</a></td><td class="num">$0.3</td><td class="num">$2.5</td><td class="num">$80</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-mini-batch/">OpenAI: GPT-5.4 Mini (batch)</a></td><td class="num">$0.375</td><td class="num">$2.25</td><td class="num">$82.5</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3/">Z.ai: GLM 5.3</a></td><td class="num">$0.45</td><td class="num">$2</td><td class="num">$85</td><td class="num">37</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen-2-5-coder-32b-instruct/">Qwen2.5 Coder 32B Instruct</a></td><td class="num">$0.66</td><td class="num">$1</td><td class="num">$86</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-llama-llama-3-1-70b-instruct/">Meta: Llama 3.1 70B Instruct</a></td><td class="num">$0.72</td><td class="num">$0.72</td><td class="num">$86.4</td><td class="num">2</td><td>2026-11-03</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-nova-2-lite-v1/">Amazon: Nova 2 Lite</a></td><td class="num">$0.33</td><td class="num">$2.75</td><td class="num">$88</td><td class="num">2</td><td>2026-12-05</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-4-6/">Z.ai: GLM 4.6</a></td><td class="num">$0.5</td><td class="num">$2</td><td class="num">$90</td><td class="num">6</td><td>2026-10-29</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-6-27b-tee/">Qwen: Qwen3.6 27B (TEE)</a></td><td class="num">$0.31</td><td class="num">$3.04</td><td class="num">$91.8</td><td class="num">2</td><td>2026-12-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-r1-0528/">DeepSeek: R1 0528</a></td><td class="num">$0.5</td><td class="num">$2.15</td><td class="num">$93</td><td class="num">5</td><td>2026-12-03</td></tr>
+    <tr><td><a href="/ai-price-watch/model/minimax-minimax-m2-7/">MiniMax: MiniMax M2.7</a></td><td class="num">$0.6</td><td class="num">$1.8</td><td class="num">$96</td><td class="num">6</td><td>2026-11-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/aion-labs-aion-3-0-mini/">AionLabs: Aion-3.0-Mini</a></td><td class="num">$0.7</td><td class="num">$1.4</td><td class="num">$98</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/aion-labs-aion-3-5-mini/">AionLabs: Aion 3.5 Mini</a></td><td class="num">$0.7</td><td class="num">$1.4</td><td class="num">$98</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5/">Z.ai: GLM 5</a></td><td class="num">$0.6</td><td class="num">$1.92</td><td class="num">$98.4</td><td class="num">4</td><td>2026-12-19</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-terra-pro-batch/">OpenAI: GPT-6.1 Terra Pro (batch)</a></td><td class="num">$0.5</td><td class="num">$2.5</td><td class="num">$100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen2-5-vl-72b-instruct/">Qwen: Qwen2.5 VL 72B Instruct</a></td><td class="num">$0.8</td><td class="num">$1</td><td class="num">$100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-haiku-4-5-batch/">Anthropic: Claude Haiku 4.5 (batch)</a></td><td class="num">$0.5</td><td class="num">$2.5</td><td class="num">$100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-terra-batch/">OpenAI: GPT-6.1 Terra (batch)</a></td><td class="num">$0.5</td><td class="num">$2.5</td><td class="num">$100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/bytedance-seed-seed-2-1-turbo/">ByteDance Seed: Seed 2.1 Turbo</a></td><td class="num">$0.5</td><td class="num">$2.5</td><td class="num">$100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/morph-morph-v3-fast/">Morph: Morph V3 Fast</a></td><td class="num">$0.8</td><td class="num">$1.2</td><td class="num">$104.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-5-397b-a17b/">Qwen: Qwen3.5 397B A17B</a></td><td class="num">$0.45</td><td class="num">$3</td><td class="num">$105.00</td><td class="num">19</td><td>2026-12-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/nex-agi-nex-ic/">Nex AGI: Nex-IC</a></td><td class="num">$0.6</td><td class="num">$2.4</td><td class="num">$108.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-audio-mini/">OpenAI: GPT Audio Mini</a></td><td class="num">$0.6</td><td class="num">$2.4</td><td class="num">$108.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-6-27b/">Qwen: Qwen3.6 27B</a></td><td class="num">$0.45</td><td class="num">$3.2</td><td class="num">$109.00</td><td class="num">25</td><td>2026-12-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-image/">Google: Nano Banana 2 (Gemini 3.1 Flash Image)</a></td><td class="num">$0.5</td><td class="num">$3</td><td class="num">$110.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-flash-image-preview/">Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)</a></td><td class="num">$0.5</td><td class="num">$3</td><td class="num">$110.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-flash-preview/">Google: Gemini 3 Flash Preview</a></td><td class="num">$0.5</td><td class="num">$3</td><td class="num">$110.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/relace-relace-apply-3/">Relace: Relace Apply 3</a></td><td class="num">$0.85</td><td class="num">$1.25</td><td class="num">$110.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-2/">Z.ai: GLM 5.2</a></td><td class="num">$0.62</td><td class="num">$2.42</td><td class="num">$110.40</td><td class="num">23</td><td>2026-12-13</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-large-4-0/">Mistral: Mistral Large 4</a></td><td class="num">$0.7</td><td class="num">$2.1</td><td class="num">$112.00</td><td class="num">4</td><td>2026-10-30</td></tr>
+    <tr><td><a href="/ai-price-watch/model/aion-labs-aion-2-0/">AionLabs: Aion-2.0</a></td><td class="num">$0.8</td><td class="num">$1.6</td><td class="num">$112.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/aion-labs-aion-rp-llama-3-1-8b/">AionLabs: Aion-RP 1.0 (8B)</a></td><td class="num">$0.8</td><td class="num">$1.6</td><td class="num">$112.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-pro/">DeepSeek: DeepSeek V4 Pro 0423</a></td><td class="num">$0.89</td><td class="num">$1.5069</td><td class="num">$119.14</td><td class="num">126</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perplexity-sonar/">Perplexity: Sonar</a></td><td class="num">$1</td><td class="num">$1</td><td class="num">$120.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k2-5/">MoonshotAI: Kimi K2.5</a></td><td class="num">$0.6</td><td class="num">$3</td><td class="num">$120.00</td><td class="num">12</td><td>2026-12-21</td></tr>
+    <tr><td><a href="/ai-price-watch/model/elorian-glimpse/">Elorian: Glimpse</a></td><td class="num">$0.6</td><td class="num">$3</td><td class="num">$120.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/morph-morph-v3-large/">Morph: Morph V3 Large</a></td><td class="num">$0.9</td><td class="num">$1.9</td><td class="num">$128.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k2-7-code/">MoonshotAI: Kimi K2.7 Code</a></td><td class="num">$0.63</td><td class="num">$3.5</td><td class="num">$133.00</td><td class="num">14</td><td>2026-11-30</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k2-6/">MoonshotAI: Kimi K2.6</a></td><td class="num">$0.65</td><td class="num">$3.41</td><td class="num">$133.20</td><td class="num">9</td><td>2026-12-12</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-ergo-1-0-tee/">Amazon Ergo (TEE)</a></td><td class="num">$0.85</td><td class="num">$2.65</td><td class="num">$138.00</td><td class="num">4</td><td>2026-12-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-3-batch/">SpaceXSI: Grok 4.3 (batch)</a></td><td class="num">$1</td><td class="num">$2</td><td class="num">$140.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/minimax-minimax-m4/">MiniMax: MiniMax M4</a></td><td class="num">$0.8</td><td class="num">$3.1</td><td class="num">$142.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-nova-pro-v1/">Amazon: Nova Pro 1.0</a></td><td class="num">$0.8</td><td class="num">$3.2</td><td class="num">$144.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3-1-pro-batch/">MoonshotAI: Kimi K3.1 Pro (batch)</a></td><td class="num">$0.372</td><td class="num">$5.583</td><td class="num">$148.86</td><td class="num">12</td><td>2026-12-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-hydrogen-batch/">Google: Gemini 4 Hydrogen (batch)</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-helium-batch/">Google: Gemini Helium (batch)</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-medium-3-5-batch/">Mistral: Mistral Medium 3.5 (batch)</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-nano-banana-3-batch/">Google: Nano Banana 3 (batch)</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-7-flash/">Google: Gemini 3.7 Flash</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-nano-banana-2-1-batch/">Google: Nano Banana 2.1 (batch)</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-6-flash/">Google: Gemini 3.6 Flash</a></td><td class="num">$0.75</td><td class="num">$3.75</td><td class="num">$150.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/tngtech-deepseek-r1t2-chimera/">TNG: DeepSeek R1T2 Chimera</a></td><td class="num">$1</td><td class="num">$2.625</td><td class="num">$152.50</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/stepfun-step-5/">StepFun: Step 5</a></td><td class="num">$1</td><td class="num">$2.7</td><td class="num">$154.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-1/">Z.ai: GLM 5.1</a></td><td class="num">$0.966</td><td class="num">$3.036</td><td class="num">$157.32</td><td class="num">30</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/relace-relace-search/">Relace: Relace Search</a></td><td class="num">$1</td><td class="num">$3</td><td class="num">$160.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/amazon-ergo-1-0/">Amazon Ergo</a></td><td class="num">$1</td><td class="num">$3</td><td class="num">$160.00</td><td class="num">4</td><td>2026-12-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-1-batch/">OpenAI: GPT-5.1 (batch)</a></td><td class="num">$0.625</td><td class="num">$5</td><td class="num">$162.50</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-mini/">OpenAI: GPT-5.4 Mini</a></td><td class="num">$0.75</td><td class="num">$4.5</td><td class="num">$165.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-5-flash-batch/">Google: Gemini 3.5 Flash (batch)</a></td><td class="num">$0.75</td><td class="num">$4.5</td><td class="num">$165.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-8-flash/">Google: Gemini 3.8 Flash</a></td><td class="num">$0.825</td><td class="num">$4.125</td><td class="num">$165.00</td><td class="num">2</td><td>2026-10-16</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-mini-latest/">OpenAI: GPT Mini Latest</a></td><td class="num">$0.75</td><td class="num">$4.5</td><td class="num">$165.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-3/">SpaceXSI: Grok 4.3</a></td><td class="num">$1.25</td><td class="num">$2.5</td><td class="num">$175.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-20/">SpaceXSI: Grok 4.20</a></td><td class="num">$1.25</td><td class="num">$2.5</td><td class="num">$175.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-20-multi-agent/">SpaceXSI: Grok 4.20 Multi-Agent</a></td><td class="num">$1.25</td><td class="num">$2.5</td><td class="num">$175.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/writer-palmyra-x5/">Writer: Palmyra X5</a></td><td class="num">$0.6</td><td class="num">$6</td><td class="num">$180.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4-1-batch/">OpenAI: GPT-4.1 (batch)</a></td><td class="num">$1</td><td class="num">$4</td><td class="num">$180.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-max-0902-batch/">Qwen: Qwen3.8 Max (0902) (batch)</a></td><td class="num">$1.15</td><td class="num">$3.45</td><td class="num">$184.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-pro-latest/">MoonshotAI: Kimi Pro Latest</a></td><td class="num">$0.3</td><td class="num">$8</td><td class="num">$190.00</td><td class="num">8</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3-1-pro/">MoonshotAI: Kimi K3.1 Pro</a></td><td class="num">$0.3</td><td class="num">$8</td><td class="num">$190.00</td><td class="num">19</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/baidu-ernie-light-dt-1-0-intl/">Baidu: ERNIE-Light-DT-1.0</a></td><td class="num">$1.13</td><td class="num">$3.94</td><td class="num">$191.80</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-5-6-batch/">Anthropic: Claude Sonnet 5.6 (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-terra-latest/">OpenAI: GPT Terra Latest</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">2</td><td>2026-10-27</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-haiku-4-5/">Anthropic: Claude Haiku 4.5</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-sol-pro-batch/">OpenAI: GPT-6 Sol Pro (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-5-batch/">Anthropic: Claude Sonnet 5 (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-5-5-batch/">Anthropic: Claude Sonnet 5.5 (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-sol-batch/">OpenAI: GPT-6 Sol (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-sol-pro-batch/">OpenAI: GPT-6.2 Sol Pro (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5v-turbo/">Z.ai: GLM 5V Turbo</a></td><td class="num">$1.2</td><td class="num">$4</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-terra-pro/">OpenAI: GPT-6.1 Terra Pro</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-sol-batch/">OpenAI: GPT-6.1 Sol (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-sol-pro-batch/">OpenAI: GPT-6.1 Sol Pro (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-terra/">OpenAI: GPT-6.1 Terra</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-sol-batch/">OpenAI: GPT-6.2 Sol (batch)</a></td><td class="num">$1</td><td class="num">$5</td><td class="num">$200.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-1-tee/">Z.ai: GLM 5.1 (TEE)</a></td><td class="num">$1.25</td><td class="num">$4</td><td class="num">$205.00</td><td class="num">4</td><td>2026-12-20</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-spark-open/">Meta: Muse Spark Open</a></td><td class="num">$1.25</td><td class="num">$4.25</td><td class="num">$210.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-spark-1-3/">Meta: Muse Spark 1.3</a></td><td class="num">$1.25</td><td class="num">$4.25</td><td class="num">$210.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-spark-1-2/">Meta: Muse Spark 1.2</a></td><td class="num">$1.25</td><td class="num">$4.25</td><td class="num">$210.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-spark-1-1/">Meta: Muse Spark 1.1</a></td><td class="num">$1.25</td><td class="num">$4.25</td><td class="num">$210.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-v4-pro-0813/">DeepSeek: DeepSeek V4 Pro 0813</a></td><td class="num">$1.32</td><td class="num">$3.96</td><td class="num">$211.20</td><td class="num">31</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/deepseek-deepseek-pro-latest/">DeepSeek: DeepSeek Pro Latest</a></td><td class="num">$1.32</td><td class="num">$3.96</td><td class="num">$211.20</td><td class="num">61</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-pro-preview-batch/">Google: Gemini 3.1 Pro Preview (batch)</a></td><td class="num">$1</td><td class="num">$6</td><td class="num">$220.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/thinkingmachines-inkling/">Thinking Machines: Inkling</a></td><td class="num">$1.2</td><td class="num">$5</td><td class="num">$220.00</td><td class="num">4</td><td>2026-12-12</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-terra-pro-batch/">OpenAI: GPT-5.6 Terra Pro (batch)</a></td><td class="num">$1</td><td class="num">$6</td><td class="num">$220.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-terra-batch/">OpenAI: GPT-5.6 Terra (batch)</a></td><td class="num">$1</td><td class="num">$6</td><td class="num">$220.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-batch/">OpenAI: GPT-4o (batch)</a></td><td class="num">$1.25</td><td class="num">$5</td><td class="num">$225.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-2-batch/">OpenAI: GPT-5.2 (batch)</a></td><td class="num">$0.875</td><td class="num">$7</td><td class="num">$227.50</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-4/">Z.ai: GLM 5.4</a></td><td class="num">$1.4</td><td class="num">$4.4</td><td class="num">$228.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-latest/">Z.ai: GLM Latest</a></td><td class="num">$1.4</td><td class="num">$4.4</td><td class="num">$228.00</td><td class="num">37</td><td>2026-12-15</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen4-max/">Qwen: Qwen4 Max</a></td><td class="num">$1.425</td><td class="num">$4.275</td><td class="num">$228.00</td><td class="num">2</td><td>2026-11-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-7-max/">Qwen: Qwen3.7 Max</a></td><td class="num">$1.475</td><td class="num">$4.425</td><td class="num">$236.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-7-batch/">SpaceXSI: Grok 4.7 (batch)</a></td><td class="num">$1.6</td><td class="num">$4.8</td><td class="num">$256.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-6-batch/">SpaceXSI: Grok 4.6 (batch)</a></td><td class="num">$1.6</td><td class="num">$4.8</td><td class="num">$256.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-prime/">Z.ai: GLM 5.3 Prime</a></td><td class="num">$1.68</td><td class="num">$5.28</td><td class="num">$273.60</td><td class="num">2</td><td>2026-11-17</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-batch/">OpenAI: GPT-5.4 (batch)</a></td><td class="num">$1.25</td><td class="num">$7.5</td><td class="num">$275.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-latest-tee/">Z.ai: GLM Latest (TEE)</a></td><td class="num">$1.8</td><td class="num">$5.75</td><td class="num">$295.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/z-ai-glm-5-3-tee/">Z.ai: GLM 5.3 (TEE)</a></td><td class="num">$1.8</td><td class="num">$5.75</td><td class="num">$295.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-4-6-batch/">Anthropic: Claude Sonnet 4.6 (batch)</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-flash-latest/">Google: Gemini Flash Latest</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">2</td><td>2026-11-12</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-nano-banana-3/">Google: Nano Banana 3</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-helium-latest/">Google: Gemini Helium Latest</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-nano-banana-2-1/">Google: Nano Banana 2.1</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-helium/">Google: Gemini Helium</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-hydrogen/">Google: Gemini 4 Hydrogen</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-neon-batch/">Google: Gemini 4 Neon (batch)</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-mistral-medium-3-5/">Mistral: Mistral Medium 3.5</a></td><td class="num">$1.5</td><td class="num">$7.5</td><td class="num">$300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/sakana-sakana-namazu/">Sakana: Sakana Namazu</a></td><td class="num">$1.9</td><td class="num">$6</td><td class="num">$310.00</td><td class="num">2</td><td>2026-12-04</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-2-4t-a95b/">Qwen: Qwen3.8 2.4T A95B</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/mistralai-pixtral-large-2502/">Mistral: Pixtral Large 2502</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-6/">SpaceXSI: Grok 4.6</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-7/">SpaceXSI: Grok 4.7</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-max-0902/">Qwen: Qwen3.8 Max (0902)</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-4-5/">SpaceXSI: Grok 4.5</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/sakana-fugu-max/">Sakana: Fugu Max</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/x-ai-grok-latest/">xAI: Grok Latest</a></td><td class="num">$2</td><td class="num">$6</td><td class="num">$320.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-2-5-pro-preview/">Google: Gemini 2.5 Pro Preview 06-05</a></td><td class="num">$1.25</td><td class="num">$10</td><td class="num">$325.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-1-codex/">OpenAI: GPT-5.1-Codex</a></td><td class="num">$1.25</td><td class="num">$10</td><td class="num">$325.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-1-codex-max/">OpenAI: GPT-5.1-Codex-Max</a></td><td class="num">$1.25</td><td class="num">$10</td><td class="num">$325.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5/">OpenAI: GPT-5</a></td><td class="num">$1.25</td><td class="num">$10</td><td class="num">$325.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-1/">OpenAI: GPT-5.1</a></td><td class="num">$1.25</td><td class="num">$10</td><td class="num">$325.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-omni-1-1-flash/">Google: Gemini Omni 1.1 Flash</a></td><td class="num">$1.5</td><td class="num">$9</td><td class="num">$330.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-5-flash/">Google: Gemini 3.5 Flash</a></td><td class="num">$1.5</td><td class="num">$9</td><td class="num">$330.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-omni-1-2-flash/">Google: Gemini Omni 1.2 Flash</a></td><td class="num">$1.5</td><td class="num">$9</td><td class="num">$330.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3/">MoonshotAI: Kimi K3</a></td><td class="num">$0.192</td><td class="num">$15.9</td><td class="num">$337.20</td><td class="num">30</td><td>2026-12-15</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-latest/">MoonshotAI: Kimi Latest</a></td><td class="num">$0.192</td><td class="num">$15.9</td><td class="num">$337.20</td><td class="num">63</td><td>2026-12-11</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perplexity-sonar-reasoning-pro/">Perplexity: Sonar Reasoning Pro</a></td><td class="num">$2</td><td class="num">$8</td><td class="num">$360.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4-1/">OpenAI: GPT-4.1</a></td><td class="num">$2</td><td class="num">$8</td><td class="num">$360.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perplexity-sonar-deep-research/">Perplexity: Sonar Deep Research</a></td><td class="num">$2</td><td class="num">$8</td><td class="num">$360.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-sol-latest/">OpenAI: GPT Sol Latest</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-5-5/">Anthropic: Claude Sonnet 5.5</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-5-5-batch/">Anthropic: Claude Opus 5.5 (batch)</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-sol/">OpenAI: GPT-6 Sol</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-5-6/">Anthropic: Claude Sonnet 5.6</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-sol-pro/">OpenAI: GPT-6.1 Sol Pro</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-carbon-batch/">Google: Gemini 4 Carbon (batch)</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">2</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-5/">Anthropic: Claude Sonnet 5</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-5-6-batch/">Anthropic: Claude Opus 5.6 (batch)</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-1-sol/">OpenAI: GPT-6.1 Sol</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-sol-pro/">OpenAI: GPT-6.2 Sol Pro</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-sol-pro/">OpenAI: GPT-6 Sol Pro</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-argon-batch/">Google: Gemini 4 Argon (batch)</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">2</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-sol/">OpenAI: GPT-6.2 Sol</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-latest/">Anthropic: Claude Sonnet Latest</a></td><td class="num">$2</td><td class="num">$10</td><td class="num">$400.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/aion-labs-aion-3-5/">AionLabs: Aion 3.5</a></td><td class="num">$3</td><td class="num">$6</td><td class="num">$420.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/aion-labs-aion-3-0/">AionLabs: Aion-3.0</a></td><td class="num">$3</td><td class="num">$6</td><td class="num">$420.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-pro-preview-customtools/">Google: Gemini 3.1 Pro Preview Custom Tools</a></td><td class="num">$2</td><td class="num">$12</td><td class="num">$440.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-terra-pro/">OpenAI: GPT-5.6 Terra Pro</a></td><td class="num">$2</td><td class="num">$12</td><td class="num">$440.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-pro-image/">Google: Nano Banana Pro (Gemini 3 Pro Image)</a></td><td class="num">$2</td><td class="num">$12</td><td class="num">$440.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-terra/">OpenAI: GPT-5.6 Terra</a></td><td class="num">$2</td><td class="num">$12</td><td class="num">$440.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-pro-image-preview/">Google: Nano Banana Pro (Gemini 3 Pro Image Preview)</a></td><td class="num">$2</td><td class="num">$12</td><td class="num">$440.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-3-1-pro-preview/">Google: Gemini 3.1 Pro Preview</a></td><td class="num">$2</td><td class="num">$12</td><td class="num">$440.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-2024-08-06/">OpenAI: GPT-4o (2024-08-06)</a></td><td class="num">$2.5</td><td class="num">$10</td><td class="num">$450.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o/">OpenAI: GPT-4o</a></td><td class="num">$2.5</td><td class="num">$10</td><td class="num">$450.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-audio/">OpenAI: GPT Audio</a></td><td class="num">$2.5</td><td class="num">$10</td><td class="num">$450.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/cohere-command-a/">Cohere: Command A</a></td><td class="num">$2.5</td><td class="num">$10</td><td class="num">$450.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-2024-11-20/">OpenAI: GPT-4o (2024-11-20)</a></td><td class="num">$2.5</td><td class="num">$10</td><td class="num">$450.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/cohere-command-r-plus-08-2024/">Cohere: Command R+ (08-2024)</a></td><td class="num">$2.5</td><td class="num">$10</td><td class="num">$450.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-3-codex/">OpenAI: GPT-5.3-Codex</a></td><td class="num">$1.75</td><td class="num">$14</td><td class="num">$455.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-2-chat/">OpenAI: GPT-5.2 Chat</a></td><td class="num">$1.75</td><td class="num">$14</td><td class="num">$455.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-2-codex/">OpenAI: GPT-5.2-Codex</a></td><td class="num">$1.75</td><td class="num">$14</td><td class="num">$455.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-2/">OpenAI: GPT-5.2</a></td><td class="num">$1.75</td><td class="num">$14</td><td class="num">$455.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3-batch/">MoonshotAI: Kimi K3 (batch)</a></td><td class="num">$2.28</td><td class="num">$11.4</td><td class="num">$456.00</td><td class="num">4</td><td>2026-11-10</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3-tee/">MoonshotAI: Kimi K3 (TEE)</a></td><td class="num">$2.3</td><td class="num">$12</td><td class="num">$470.00</td><td class="num">2</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-latest-tee/">MoonshotAI: Kimi Latest (TEE)</a></td><td class="num">$2.3</td><td class="num">$12</td><td class="num">$470.00</td><td class="num">2</td><td>2026-12-25</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-8-batch/">Anthropic: Claude Opus 4.8 (batch)</a></td><td class="num">$2.5</td><td class="num">$12.5</td><td class="num">$500.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-5-batch/">Anthropic: Claude Opus 4.5 (batch)</a></td><td class="num">$2.5</td><td class="num">$12.5</td><td class="num">$500.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-7-batch/">Anthropic: Claude Opus 4.7 (batch)</a></td><td class="num">$2.5</td><td class="num">$12.5</td><td class="num">$500.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-6-batch/">Anthropic: Claude Opus 4.6 (batch)</a></td><td class="num">$2.5</td><td class="num">$12.5</td><td class="num">$500.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-5-batch/">Anthropic: Claude Opus 5 (batch)</a></td><td class="num">$2.5</td><td class="num">$12.5</td><td class="num">$500.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-5-batch/">OpenAI: GPT-5.5 (batch)</a></td><td class="num">$2.5</td><td class="num">$15</td><td class="num">$550.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4/">OpenAI: GPT-5.4</a></td><td class="num">$2.5</td><td class="num">$15</td><td class="num">$550.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-sol-pro-batch/">OpenAI: GPT-5.6 Sol Pro (batch)</a></td><td class="num">$2.5</td><td class="num">$15</td><td class="num">$550.00</td><td class="num">4</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-sol-batch/">OpenAI: GPT-5.6 Sol (batch)</a></td><td class="num">$2.5</td><td class="num">$15</td><td class="num">$550.00</td><td class="num">4</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-4-6/">Anthropic: Claude Sonnet 4.6</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-neon/">Google: Gemini 4 Neon</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-neon-latest/">Google: Gemini Neon Latest</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/fireworks-ember-1/">Fireworks: Ember-1</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perplexity-sonar-pro/">Perplexity: Sonar Pro</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-sonnet-4-5/">Anthropic: Claude Sonnet 4.5</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/perplexity-sonar-pro-search/">Perplexity: Sonar Pro Search</a></td><td class="num">$3</td><td class="num">$15</td><td class="num">$600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/xiaomi-mimo-v2-6-pro-ultraspeed/">Xiaomi: MiMo-V2.6-Pro-UltraSpeed</a></td><td class="num">$4.35</td><td class="num">$8.7</td><td class="num">$609.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/qwen-qwen3-8-max-prime/">Qwen: Qwen3.8 Max Prime</a></td><td class="num">$4</td><td class="num">$12</td><td class="num">$640.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-pro-latest-tee/">MoonshotAI: Kimi Pro Latest (TEE)</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-carbon/">Google: Gemini 4 Carbon</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">2</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/moonshotai-kimi-k3-1-pro-tee/">MoonshotAI: Kimi K3.1 Pro (TEE)</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-5-2-batch/">Anthropic: Claude Fable 5.2 (batch)</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-5-5/">Anthropic: Claude Opus 5.5</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-4-argon/">Google: Gemini 4 Argon</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">2</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-pro-latest/">Google: Gemini Pro Latest</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">3</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-latest/">Anthropic: Claude Opus Latest</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-astra-batch/">OpenAI: GPT-6.2 Astra (batch)</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-astra-pro-batch/">OpenAI: GPT-6.2 Astra Pro (batch)</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-3-astra-batch/">OpenAI: GPT-6.3 Astra (batch)</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/meta-muse-wonder/">Meta: Muse Wonder</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-4o-2024-05-13/">OpenAI: GPT-4o (2024-05-13)</a></td><td class="num">$5</td><td class="num">$15</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-5-6/">Anthropic: Claude Opus 5.6</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/google-gemini-carbon-latest/">Google: Gemini Carbon Latest</a></td><td class="num">$4</td><td class="num">$20</td><td class="num">$800.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/juice-juice-1/">MagicPath: Juice 1</a></td><td class="num">$4</td><td class="num">$22</td><td class="num">$840.00</td><td class="num">4</td><td>2026-12-24</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-6/">Anthropic: Claude Opus 4.6</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-7/">Anthropic: Claude Opus 4.7</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-5-1-batch/">Anthropic: Claude Fable 5.1 (batch)</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-5/">Anthropic: Claude Opus 5</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-5/">Anthropic: Claude Opus 4.5</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-astra-batch/">OpenAI: GPT-6 Astra (batch)</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-5-batch/">Anthropic: Claude Fable 5 (batch)</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-astra-pro-batch/">OpenAI: GPT-6 Astra Pro (batch)</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-8/">Anthropic: Claude Opus 4.8</a></td><td class="num">$5</td><td class="num">$25</td><td class="num">$1,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-chat-latest/">OpenAI: GPT Chat Latest</a></td><td class="num">$5</td><td class="num">$30</td><td class="num">$1,100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/sakana-fugu-ultra-v2/">Sakana: Fugu Ultra v2</a></td><td class="num">$5</td><td class="num">$30</td><td class="num">$1,100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-5/">OpenAI: GPT-5.5</a></td><td class="num">$5</td><td class="num">$30</td><td class="num">$1,100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-image-2/">OpenAI: GPT-5.4 Image 2</a></td><td class="num">$8</td><td class="num">$15</td><td class="num">$1,100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/sakana-fugu-ultra/">Sakana: Fugu Ultra</a></td><td class="num">$5</td><td class="num">$30</td><td class="num">$1,100.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-sol-pro/">OpenAI: GPT-5.6 Sol Pro</a></td><td class="num">$5</td><td class="num">$30</td><td class="num">$1,100.00</td><td class="num">4</td><td>2026-12-01</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-sol/">OpenAI: GPT-5.6 Sol</a></td><td class="num">$5.5</td><td class="num">$33</td><td class="num">$1,210.00</td><td class="num">18</td><td>2026-12-23</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-1-batch/">Anthropic: Claude Opus 4.1 (batch)</a></td><td class="num">$7.5</td><td class="num">$37.5</td><td class="num">$1,500.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-mythos-5-2/">Anthropic: Claude Mythos 5.2</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-5-2/">Anthropic: Claude Fable 5.2</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-latest/">Anthropic: Claude Fable Latest</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">2</td><td>2026-11-10</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-astra-latest/">OpenAI: GPT Astra Latest</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">2</td><td>2026-11-18</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-astra/">OpenAI: GPT-6.2 Astra</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-astra-pro/">OpenAI: GPT-6.2 Astra Pro</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-3-astra/">OpenAI: GPT-6.3 Astra</a></td><td class="num">$8</td><td class="num">$40</td><td class="num">$1,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-5/">Anthropic: Claude Fable 5</a></td><td class="num">$10</td><td class="num">$50</td><td class="num">$2,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-fable-5-1/">Anthropic: Claude Fable 5.1</a></td><td class="num">$10</td><td class="num">$50</td><td class="num">$2,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-astra/">OpenAI: GPT-6 Astra</a></td><td class="num">$10</td><td class="num">$50</td><td class="num">$2,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-mythos-5-1/">Anthropic: Claude Mythos 5.1</a></td><td class="num">$10</td><td class="num">$50</td><td class="num">$2,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-mythos-5/">Anthropic: Claude Mythos 5</a></td><td class="num">$10</td><td class="num">$50</td><td class="num">$2,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-astra-pro/">OpenAI: GPT-6 Astra Pro</a></td><td class="num">$10</td><td class="num">$50</td><td class="num">$2,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-2-pro-batch/">OpenAI: GPT-5.2 Pro (batch)</a></td><td class="num">$10.5</td><td class="num">$84</td><td class="num">$2,730.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-6-cyber/">OpenAI: GPT-5.6 Cyber</a></td><td class="num">$12.5</td><td class="num">$75</td><td class="num">$2,750.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/anthropic-claude-opus-4-1/">Anthropic: Claude Opus 4.1</a></td><td class="num">$15</td><td class="num">$75</td><td class="num">$3,000.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-pro-batch/">OpenAI: GPT-5.4 Pro (batch)</a></td><td class="num">$15</td><td class="num">$90</td><td class="num">$3,300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-5-pro-batch/">OpenAI: GPT-5.5 Pro (batch)</a></td><td class="num">$15</td><td class="num">$90</td><td class="num">$3,300.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-2-pro/">OpenAI: GPT-5.2 Pro</a></td><td class="num">$21</td><td class="num">$168.00</td><td class="num">$5,460.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-5-pro/">OpenAI: GPT-5.5 Pro</a></td><td class="num">$30</td><td class="num">$180.00</td><td class="num">$6,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-5-4-pro/">OpenAI: GPT-5.4 Pro</a></td><td class="num">$30</td><td class="num">$180.00</td><td class="num">$6,600.00</td><td class="num">0</td><td>—</td></tr>
+    <tr><td><a href="/ai-price-watch/model/openai-gpt-6-2-cyber/">OpenAI: GPT-6.2 Cyber</a></td><td class="num">$40</td><td class="num">$200.00</td><td class="num">$8,000.00</td><td class="num">0</td><td>—</td></tr>
+  </table>
+  <h2>Retired or unpriced ids (178)</h2>
+  <p class="note">Logged in the change history but no longer carrying a complete current price.</p>
+  <ul>
+    <li><a href="/ai-price-watch/model/amazon-nova-premier-v1/">Amazon: Nova Premier 1.0</a></li>
+    <li><a href="/ai-price-watch/model/anthropic-claude-sonnet-4/">Anthropic: Claude Sonnet 4</a></li>
+    <li><a href="/ai-price-watch/model/anthropic-claude-sonnet-4-5-batch/">Anthropic: Claude Sonnet 4.5 (batch)</a></li>
+    <li><a href="/ai-price-watch/model/apodex-apodex-1-1-mini-free/">Apodex: Apodex 1.1 Mini (free)</a></li>
+    <li><a href="/ai-price-watch/model/arcee-ai-trinity-large-thinking/">Arcee AI: Trinity Large Thinking</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-auto-code/">Auto Code</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-auto/">Auto Router</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-auto-beta/">Auto Router (Beta)</a></li>
+    <li><a href="/ai-price-watch/model/baidu-ernie-4-5-vl-424b-a47b/">Baidu: ERNIE 4.5 VL 424B A47B </a></li>
+    <li><a href="/ai-price-watch/model/baidu-ernie-5-5-flash-preview-free/">Baidu: ERNIE-5.5-Flash-Preview (free)</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-bodybuilder/">Body Builder (beta)</a></li>
+    <li><a href="/ai-price-watch/model/bytedance-seed-seed-1-6/">ByteDance Seed: Seed 1.6</a></li>
+    <li><a href="/ai-price-watch/model/bytedance-seed-seed-1-6-flash/">ByteDance Seed: Seed 1.6 Flash</a></li>
+    <li><a href="/ai-price-watch/model/bytedance-seed-seed-2-0-code/">ByteDance Seed: Seed-2.0-Code</a></li>
+    <li><a href="/ai-price-watch/model/cohere-north-mini-code-free/">Cohere: North Mini Code (free)</a></li>
+    <li><a href="/ai-price-watch/model/stealth-crouton-alpha/">Crouton Alpha</a></li>
+    <li><a href="/ai-price-watch/model/deepseek-deepseek-r1/">DeepSeek: R1</a></li>
+    <li><a href="/ai-price-watch/model/dots-studio-dots-3-note-preview-free/">Dots Studio: Dots3-Note Preview (free)</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-free/">Free Models Router</a></li>
+    <li><a href="/ai-price-watch/model/google-gemini-2-5-flash/">Google: Gemini 2.5 Flash</a></li>
+    <li><a href="/ai-price-watch/model/google-gemini-2-5-flash-batch/">Google: Gemini 2.5 Flash (batch)</a></li>
+    <li><a href="/ai-price-watch/model/google-gemini-2-5-flash-lite-batch/">Google: Gemini 2.5 Flash Lite (batch)</a></li>
+    <li><a href="/ai-price-watch/model/google-gemini-2-5-pro/">Google: Gemini 2.5 Pro</a></li>
+    <li><a href="/ai-price-watch/model/google-gemini-2-5-pro-batch/">Google: Gemini 2.5 Pro (batch)</a></li>
+    <li><a href="/ai-price-watch/model/google-gemini-hydrogen-latest/">Google: Gemini Hydrogen Latest</a></li>
+    <li><a href="/ai-price-watch/model/google-gemma-4-26b-a4b-it-free/">Google: Gemma 4 26B A4B  (free)</a></li>
+    <li><a href="/ai-price-watch/model/google-gemma-4-31b-it-free/">Google: Gemma 4 31B (free)</a></li>
+    <li><a href="/ai-price-watch/model/google-lyria-3-clip-preview/">Google: Lyria 3 Clip Preview</a></li>
+    <li><a href="/ai-price-watch/model/google-lyria-3-pro-preview/">Google: Lyria 3 Pro Preview</a></li>
+    <li><a href="/ai-price-watch/model/google-lyria-4/">Google: Lyria 4</a></li>
+    <li><a href="/ai-price-watch/model/ibm-granite-granite-4-0-h-micro/">IBM: Granite 4.0 Micro</a></li>
+    <li><a href="/ai-price-watch/model/inception-mercury-2/">Inception: Mercury 2</a></li>
+    <li><a href="/ai-price-watch/model/inception-mercury-2-5/">Inception: Mercury 2.5</a></li>
+    <li><a href="/ai-price-watch/model/inception-mercury-3/">Inception: Mercury 3</a></li>
+    <li><a href="/ai-price-watch/model/liquid-lfm-2-5-2-6b/">LiquidAI: LFM2.5-2.6B</a></li>
+    <li><a href="/ai-price-watch/model/liquid-lfm-2-5-2-6b-free/">LiquidAI: LFM2.5-2.6B (free)</a></li>
+    <li><a href="/ai-price-watch/model/liquid-lfm-3-1-7b-free/">LiquidAI: LFM3-1.7B (free)</a></li>
+    <li><a href="/ai-price-watch/model/anthracite-org-magnum-v4-72b/">Magnum v4 72B</a></li>
+    <li><a href="/ai-price-watch/model/mancer-weaver/">Mancer: Weaver (alpha)</a></li>
+    <li><a href="/ai-price-watch/model/meituan-longcat-2-0/">Meituan: LongCat 2.0</a></li>
+    <li><a href="/ai-price-watch/model/meta-llama-llama-3-2-1b-instruct/">Meta: Llama 3.2 1B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/meta-muse-ember-1-1-free/">Meta: Muse Ember 1.1 (free)</a></li>
+    <li><a href="/ai-price-watch/model/meta-muse-spark-1-2-contributor/">Meta: Muse Spark 1.2 Contributor</a></li>
+    <li><a href="/ai-price-watch/model/meta-muse-spark-1-3-contributor/">Meta: Muse Spark 1.3 Contributor</a></li>
+    <li><a href="/ai-price-watch/model/minimax-minimax-m1/">MiniMax: MiniMax M1</a></li>
+    <li><a href="/ai-price-watch/model/minimax-minimax-m2/">MiniMax: MiniMax M2</a></li>
+    <li><a href="/ai-price-watch/model/minimax-minimax-m2-her/">MiniMax: MiniMax M2-her</a></li>
+    <li><a href="/ai-price-watch/model/minimax-minimax-m2-1/">MiniMax: MiniMax M2.1</a></li>
+    <li><a href="/ai-price-watch/model/minimax-minimax-m3-1-flash-free/">MiniMax: MiniMax M3.1 Flash (free)</a></li>
+    <li><a href="/ai-price-watch/model/minimax-minimax-01/">MiniMax: MiniMax-01</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mistral-large/">Mistral Large</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mistral-large-2407/">Mistral Large 2407</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-devstral-2512/">Mistral: Devstral 2 2512</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mistral-medium-3/">Mistral: Mistral Medium 3</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mistral-medium-3-1/">Mistral: Mistral Medium 3.1</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mistral-medium-3-1-batch/">Mistral: Mistral Medium 3.1 (batch)</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mixtral-8x22b-instruct/">Mistral: Mixtral 8x22B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/mistralai-mistral-saba/">Mistral: Saba</a></li>
+    <li><a href="/ai-price-watch/model/moondream-moondream3-preview/">Moondream: Moondream 3 Preview</a></li>
+    <li><a href="/ai-price-watch/model/moondream-moondream3-1-9b-a2b/">Moondream: Moondream 3.1</a></li>
+    <li><a href="/ai-price-watch/model/moonshotai-kimi-k2/">MoonshotAI: Kimi K2 0711</a></li>
+    <li><a href="/ai-price-watch/model/moonshotai-kimi-k2-0905/">MoonshotAI: Kimi K2 0905</a></li>
+    <li><a href="/ai-price-watch/model/moonshotai-kimi-k2-thinking/">MoonshotAI: Kimi K2 Thinking</a></li>
+    <li><a href="/ai-price-watch/model/morph-morph-v3-fast-batch/">Morph: Morph V3 Fast (batch)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-nano-30b-a3b/">NVIDIA: Nemotron 3 Nano 30B A3B</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-free/">NVIDIA: Nemotron 3 Nano Omni (free)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-super-120b-a12b-free/">NVIDIA: Nemotron 3 Super (free)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-ultra-550b-a55b-free/">NVIDIA: Nemotron 3 Ultra (free)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-5-content-safety/">NVIDIA: Nemotron 3.5 Content Safety</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-5-content-safety-free/">NVIDIA: Nemotron 3.5 Content Safety (free)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-5-lightning-free/">NVIDIA: Nemotron 3.5 Lightning (free)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-nemotron-3-5-super-vl-free/">NVIDIA: Nemotron 3.5 Super VL (free)</a></li>
+    <li><a href="/ai-price-watch/model/nvidia-switchyard/">NVIDIA: Switchyard</a></li>
+    <li><a href="/ai-price-watch/model/nex-agi-nex-n2-5-mini/">Nex AGI: Nex-N2.5-Mini</a></li>
+    <li><a href="/ai-price-watch/model/nex-agi-nex-n2-5-pro/">Nex AGI: Nex-N2.5-Pro</a></li>
+    <li><a href="/ai-price-watch/model/nex-agi-nex-n2-6/">Nex AGI: Nex-N2.6</a></li>
+    <li><a href="/ai-price-watch/model/nousresearch-hermes-3-llama-3-1-405b/">Nous: Hermes 3 405B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/nousresearch-hermes-3-llama-3-1-70b/">Nous: Hermes 3 70B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/nousresearch-hermes-4-405b/">Nous: Hermes 4 405B</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-3-5-turbo/">OpenAI: GPT-3.5 Turbo</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-3-5-turbo-batch/">OpenAI: GPT-3.5 Turbo (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-3-5-turbo-0613/">OpenAI: GPT-3.5 Turbo (older v0613)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-3-5-turbo-16k/">OpenAI: GPT-3.5 Turbo 16k</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-3-5-turbo-instruct/">OpenAI: GPT-3.5 Turbo Instruct</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-4/">OpenAI: GPT-4</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-4-turbo/">OpenAI: GPT-4 Turbo</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-4-turbo-batch/">OpenAI: GPT-4 Turbo (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-4-1-nano-batch/">OpenAI: GPT-4.1 Nano (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-batch/">OpenAI: GPT-5 (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-image/">OpenAI: GPT-5 Image</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-image-mini/">OpenAI: GPT-5 Image Mini</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-mini-batch/">OpenAI: GPT-5 Mini (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-nano-batch/">OpenAI: GPT-5 Nano (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-pro/">OpenAI: GPT-5 Pro</a></li>
+    <li><a href="/ai-price-watch/model/openai-gpt-5-pro-batch/">OpenAI: GPT-5 Pro (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-o1/">OpenAI: o1</a></li>
+    <li><a href="/ai-price-watch/model/openai-o1-pro/">OpenAI: o1-pro</a></li>
+    <li><a href="/ai-price-watch/model/openai-o3/">OpenAI: o3</a></li>
+    <li><a href="/ai-price-watch/model/openai-o3-batch/">OpenAI: o3 (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-o3-mini/">OpenAI: o3 Mini</a></li>
+    <li><a href="/ai-price-watch/model/openai-o3-mini-batch/">OpenAI: o3 Mini (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-o3-mini-high/">OpenAI: o3 Mini High</a></li>
+    <li><a href="/ai-price-watch/model/openai-o3-pro/">OpenAI: o3 Pro</a></li>
+    <li><a href="/ai-price-watch/model/openai-o4-mini/">OpenAI: o4 Mini</a></li>
+    <li><a href="/ai-price-watch/model/openai-o4-mini-batch/">OpenAI: o4 Mini (batch)</a></li>
+    <li><a href="/ai-price-watch/model/openai-o4-mini-high/">OpenAI: o4 Mini High</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-fusion/">OpenRouter: Fusion</a></li>
+    <li><a href="/ai-price-watch/model/unbiased-pareto/">Pareto</a></li>
+    <li><a href="/ai-price-watch/model/unbiased-pareto-26-10/">Pareto 26.10</a></li>
+    <li><a href="/ai-price-watch/model/unbiased-pareto-26-10-preview/">Pareto 26.10 Preview</a></li>
+    <li><a href="/ai-price-watch/model/unbiased-pareto-26-9/">Pareto 26.9</a></li>
+    <li><a href="/ai-price-watch/model/openrouter-pareto-code/">Pareto Code Router</a></li>
+    <li><a href="/ai-price-watch/model/unbiased-pareto-latest/">Pareto Latest</a></li>
+    <li><a href="/ai-price-watch/model/particle-ai-particle-1-free/">Particle AI: Particle-1 (free)</a></li>
+    <li><a href="/ai-price-watch/model/poolside-laguna-s-2-1/">Poolside: Laguna S 2.1</a></li>
+    <li><a href="/ai-price-watch/model/poolside-laguna-s-2-1-free/">Poolside: Laguna S 2.1 (free)</a></li>
+    <li><a href="/ai-price-watch/model/poolside-laguna-xs-2-1/">Poolside: Laguna XS 2.1</a></li>
+    <li><a href="/ai-price-watch/model/poolside-laguna-xs-2-1-free/">Poolside: Laguna XS 2.1 (free)</a></li>
+    <li><a href="/ai-price-watch/model/prime-intellect-intellect-4-free/">Prime Intellect: INTELLECT-4 (free)</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen-plus-2025-07-28/">Qwen: Qwen Plus 0728</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen-2-5-7b-instruct/">Qwen: Qwen2.5 7B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-235b-a22b/">Qwen: Qwen3 235B A22B</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-235b-a22b-thinking-2507/">Qwen: Qwen3 235B A22B Thinking 2507</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-30b-a3b-thinking-2507/">Qwen: Qwen3 30B A3B Thinking 2507</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-8b/">Qwen: Qwen3 8B</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-coder-plus/">Qwen: Qwen3 Coder Plus</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-max/">Qwen: Qwen3 Max</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-max-thinking/">Qwen: Qwen3 Max Thinking</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-next-80b-a3b-thinking/">Qwen: Qwen3 Next 80B A3B Thinking</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-vl-235b-a22b-thinking/">Qwen: Qwen3 VL 235B A22B Thinking</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-vl-30b-a3b-thinking/">Qwen: Qwen3 VL 30B A3B Thinking</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-vl-32b-instruct/">Qwen: Qwen3 VL 32B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-vl-8b-thinking/">Qwen: Qwen3 VL 8B Thinking</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-6-max-preview/">Qwen: Qwen3.6 Max Preview</a></li>
+    <li><a href="/ai-price-watch/model/qwen-qwen3-8-flash-next/">Qwen: Qwen3.8 Flash Next</a></li>
+    <li><a href="/ai-price-watch/model/undi95-remm-slerp-l2-13b/">ReMM SLERP 13B</a></li>
+    <li><a href="/ai-price-watch/model/recursive-flint-v1-0-free/">Recursive: Flint (free)</a></li>
+    <li><a href="/ai-price-watch/model/recursive-flint-v1-1-free/">Recursive: Flint 1.1 (free)</a></li>
+    <li><a href="/ai-price-watch/model/recursive-flint-latest-free/">Recursive: Flint Latest (free)</a></li>
+    <li><a href="/ai-price-watch/model/sao10k-l3-1-euryale-70b/">Sao10K: Llama 3.1 Euryale 70B v2.2</a></li>
+    <li><a href="/ai-price-watch/model/sao10k-l3-3-euryale-70b/">Sao10K: Llama 3.3 Euryale 70B</a></li>
+    <li><a href="/ai-price-watch/model/scaledown-extract/">ScaleDown: Extract</a></li>
+    <li><a href="/ai-price-watch/model/scaledown-summarize/">ScaleDown: Summarize</a></li>
+    <li><a href="/ai-price-watch/model/scaledown-toolcall-free/">ScaleDown: Toolcall (free)</a></li>
+    <li><a href="/ai-price-watch/model/scaledown-toolcall-fast/">ScaleDown: Toolcall Fast</a></li>
+    <li><a href="/ai-price-watch/model/scaledown-toolcall-fast-free/">ScaleDown: Toolcall Fast (free)</a></li>
+    <li><a href="/ai-price-watch/model/x-ai-grok-build-0-1/">SpaceXAI: Grok Build 0.1</a></li>
+    <li><a href="/ai-price-watch/model/stepfun-step-3-5-flash/">StepFun: Step 3.5 Flash</a></li>
+    <li><a href="/ai-price-watch/model/stepfun-step-5-preview/">StepFun: Step 5 Preview</a></li>
+    <li><a href="/ai-price-watch/model/tencent-hunyuan-a13b-instruct/">Tencent: Hunyuan A13B Instruct</a></li>
+    <li><a href="/ai-price-watch/model/tencent-hy3/">Tencent: Hy3</a></li>
+    <li><a href="/ai-price-watch/model/tencent-hy3-preview/">Tencent: Hy3 preview</a></li>
+    <li><a href="/ai-price-watch/model/tencent-hy4-preview/">Tencent: Hy4 preview</a></li>
+    <li><a href="/ai-price-watch/model/thinkingmachines-inkling-free/">Thinking Machines: Inkling (free)</a></li>
+    <li><a href="/ai-price-watch/model/thinkingmachines-inkling-2-small-free/">Thinking Machines: Inkling 2 Small (free)</a></li>
+    <li><a href="/ai-price-watch/model/thinkingmachines-inkling-small/">Thinking Machines: Inkling Small</a></li>
+    <li><a href="/ai-price-watch/model/thinkingmachines-inkling-small-free/">Thinking Machines: Inkling Small (free)</a></li>
+    <li><a href="/ai-price-watch/model/stealth-tinsel-alpha/">Tinsel Alpha</a></li>
+    <li><a href="/ai-price-watch/model/typesafe-jev-router/">TypeSafe: Jev Router</a></li>
+    <li><a href="/ai-price-watch/model/upstage-solar-mini4/">Upstage: Solar Mini 4</a></li>
+    <li><a href="/ai-price-watch/model/upstage-solar-pro-3/">Upstage: Solar Pro 3</a></li>
+    <li><a href="/ai-price-watch/model/microsoft-wizardlm-2-8x22b/">WizardLM-2 8x22B</a></li>
+    <li><a href="/ai-price-watch/model/xiaomi-mimo-v2-5/">Xiaomi: MiMo-V2.5</a></li>
+    <li><a href="/ai-price-watch/model/xiaomi-mimo-v2-5-pro/">Xiaomi: MiMo-V2.5-Pro</a></li>
+    <li><a href="/ai-price-watch/model/xingchen-agi-xing4-0-29b-a4b-free/">XingChen: Xing4.0 29B A4B (free)</a></li>
+    <li><a href="/ai-price-watch/model/z-ai-glm-4-5/">Z.ai: GLM 4.5</a></li>
+    <li><a href="/ai-price-watch/model/z-ai-glm-4-5v/">Z.ai: GLM 4.5V</a></li>
+    <li><a href="/ai-price-watch/model/z-ai-glm-5-turbo/">Z.ai: GLM 5 Turbo</a></li>
+    <li><a href="/ai-price-watch/model/z-ai-glm-5-2-batch/">Z.ai: GLM 5.2 (batch)</a></li>
+    <li><a href="/ai-price-watch/model/z-ai-glm-5-3-free/">Z.ai: GLM 5.3 (free)</a></li>
+    <li><a href="/ai-price-watch/model/z-ai-glm-latest-free/">Z.ai: GLM Latest (free)</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-0-flash/">inclusionAI: Ling 3.0 Flash</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-0-flash-fin/">inclusionAI: Ling 3.0 Flash Fin</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-0-flash-sante/">inclusionAI: Ling 3.0 Flash Sante</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-0-flash-sante-free/">inclusionAI: Ling 3.0 Flash Sante (free)</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-0-flash-vl/">inclusionAI: Ling 3.0 Flash VL</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-0-tiny/">inclusionAI: Ling 3.0 Tiny</a></li>
+    <li><a href="/ai-price-watch/model/inclusionai-ling-3-2-flash-free/">inclusionAI: Ling 3.2 Flash (free)</a></li>
+  </ul>
+  <div class="door"><p><b>The whole log, as data.</b> Free snapshot under CC BY 4.0, or the licensed daily feed at $500/month with a change-only diff and the right to republish. <a href="/ai-price-watch/dataset/">Feed details</a> · <a href="/ai-price-watch/audit/">Bill audit</a></p></div>
+  <p class="note">Tracking began 2026-10-08. New and retired ids are logged with the date they were first seen or last seen in the catalogue; a change dated D was observed on D, not the day it was announced.</p>
+  <script>const q=document.getElementById("q"),t=document.getElementById("t");q.addEventListener("input",()=>{const v=q.value.toLowerCase();[...t.rows].slice(1).forEach(r=>{r.style.display=r.textContent.toLowerCase().includes(v)?"":"none";});});</script>
+</div>
+</body>
+</html>

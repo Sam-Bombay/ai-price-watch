@@ -1,0 +1,138 @@
+{
+ "as_of": "2026-12-08",
+ "note": "models with the most logged list-price moves, 8 Oct - 8 Dec 2026",
+ "watchlist": [
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "name": "DeepSeek: DeepSeek V4 Pro 0423",
+   "moves": 98,
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.8181,
+   "last_to": 0.808,
+   "last_pct": -1.2
+  },
+  {
+   "id": "~deepseek/deepseek-v4-flash-latest",
+   "name": "DeepSeek: DeepSeek V4 Flash Latest",
+   "moves": 73,
+   "first": "2026-10-08",
+   "last": "2026-12-05",
+   "last_field": "input",
+   "last_from": 0.0456,
+   "last_to": 0.0458,
+   "last_pct": 0.4
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "moves": 68,
+   "first": "2026-10-08",
+   "last": "2026-12-01",
+   "last_field": "input",
+   "last_from": 0.036,
+   "last_to": 0.02,
+   "last_pct": -44.4
+  },
+  {
+   "id": "~moonshotai/kimi-latest",
+   "name": "MoonshotAI: Kimi Latest",
+   "moves": 61,
+   "first": "2026-10-08",
+   "last": "2026-11-28",
+   "last_field": "input",
+   "last_from": 0.1824,
+   "last_to": 0.1453,
+   "last_pct": -20.3
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "name": "Google: Gemma 4 26B A4B ",
+   "moves": 60,
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.09,
+   "last_to": 0.0445,
+   "last_pct": -50.6
+  },
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "moves": 56,
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.0356,
+   "last_to": 0.0399,
+   "last_pct": 12.1
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "moves": 54,
+   "first": "2026-10-12",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.0503,
+   "last_to": 0.05,
+   "last_pct": -0.6
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "moves": 53,
+   "first": "2026-10-12",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.0356,
+   "last_to": 0.0399,
+   "last_pct": 12.1
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "moves": 50,
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.1948,
+   "last_to": 0.1401,
+   "last_pct": -28.1
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "moves": 44,
+   "first": "2026-10-08",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.06,
+   "last_to": 0.0458,
+   "last_pct": -23.7
+  },
+  {
+   "id": "qwen/qwen3.5-9b",
+   "name": "Qwen: Qwen3.5-9B",
+   "moves": 41,
+   "first": "2026-10-21",
+   "last": "2026-12-08",
+   "last_field": "input",
+   "last_from": 0.083,
+   "last_to": 0.085,
+   "last_pct": 2.4
+  },
+  {
+   "id": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest",
+   "moves": 35,
+   "first": "2026-10-08",
+   "last": "2026-12-04",
+   "last_field": "input",
+   "last_from": 0.7,
+   "last_to": 1.2,
+   "last_pct": 71.4
+  }
+ ]
+}
