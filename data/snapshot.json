@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:batch",
-"in": 0.485,
+"in": 0.5,
 "name": "Amazon Ergo (batch)",
-"out": 1.466
+"out": 1.286
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
@@ -534,16 +534,16 @@
 "deepseek/deepseek-v4.1-flash": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash",
-"in": 0.13,
+"in": 0.05,
 "name": "DeepSeek: DeepSeek V4.1 Flash",
-"out": 0.59
+"out": 0.24
 },
 "deepseek/deepseek-v4.1-flash-1017": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1017",
-"in": 0.098,
+"in": 0.045,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-"out": 0.294
+"out": 0.25
 },
 "deepseek/deepseek-v4.1-flash-1017:batch": {
 "ctx": 1048576,
@@ -562,16 +562,16 @@
 "deepseek/deepseek-v4.1-flash-1214": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214",
-"in": 0.013,
+"in": 0.02,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-"out": 0.21
+"out": 0.1
 },
 "deepseek/deepseek-v4.1-flash-1214:batch": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"in": 0.027,
+"in": 0.026,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.159
+"out": 0.151
 },
 "deepseek/deepseek-v4.1-flash-1214:tee": {
 "ctx": 1048576,
@@ -933,9 +933,9 @@
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.075,
+"in": 0.0562,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.225
+"out": 0.1688
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -956,7 +956,7 @@
 "id": "google/gemma-4-31b-it",
 "in": 0.069,
 "name": "Google: Gemma 4 31B",
-"out": 0.115
+"out": 0.116
 },
 "google/gemma-4-31b-it:free": {
 "ctx": 262144,
@@ -1350,6 +1350,13 @@
 "name": "Mistral: Mistral Nemo",
 "out": 0.03
 },
+"mistralai/mistral-nemo:tee": {
+"ctx": 131072,
+"id": "mistralai/mistral-nemo:tee",
+"in": 0.03,
+"name": "Mistral: Mistral Nemo (TEE)",
+"out": 0.03
+},
 "mistralai/mistral-small-24b-instruct-2501": {
 "ctx": 32768,
 "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -1444,9 +1451,9 @@
 "moonshotai/kimi-k3.1-pro:tee": {
 "ctx": 1048576,
 "id": "moonshotai/kimi-k3.1-pro:tee",
-"in": 4.0,
+"in": 2.0,
 "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-"out": 20.0
+"out": 10.0
 },
 "moonshotai/kimi-k3.2-flash": {
 "ctx": 1048576,
@@ -1461,13 +1468,6 @@
 "in": 2.28,
 "name": "MoonshotAI: Kimi K3 (batch)",
 "out": 11.4
-},
-"moonshotai/kimi-k3:tee": {
-"ctx": 1048576,
-"id": "moonshotai/kimi-k3:tee",
-"in": 2.3,
-"name": "MoonshotAI: Kimi K3 (TEE)",
-"out": 12.0
 },
 "morph/morph-v3-fast": {
 "ctx": 262144,
@@ -2410,9 +2410,16 @@
 "qwen/qwen3-30b-a3b-instruct-2507": {
 "ctx": 262144,
 "id": "qwen/qwen3-30b-a3b-instruct-2507",
-"in": 0.1,
+"in": 0.09,
 "name": "Qwen: Qwen3 30B A3B Instruct 2507",
 "out": 0.3
+},
+"qwen/qwen3-30b-a3b-instruct-2507:tee": {
+"ctx": 262144,
+"id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+"in": 0.1,
+"name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+"out": 0.32
 },
 "qwen/qwen3-32b": {
 "ctx": 131072,
@@ -2449,6 +2456,13 @@
 "name": "Qwen: Qwen3 Coder Next",
 "out": 0.8
 },
+"qwen/qwen3-coder-next:tee": {
+"ctx": 262144,
+"id": "qwen/qwen3-coder-next:tee",
+"in": 0.11,
+"name": "Qwen: Qwen3 Coder Next (TEE)",
+"out": 0.8
+},
 "qwen/qwen3-next-80b-a3b-instruct": {
 "ctx": 262144,
 "id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -2469,6 +2483,13 @@
 "in": 0.15,
 "name": "Qwen: Qwen3 VL 30B A3B Instruct",
 "out": 0.6
+},
+"qwen/qwen3-vl-30b-a3b-instruct:tee": {
+"ctx": 262144,
+"id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+"in": 0.17,
+"name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+"out": 0.65
 },
 "qwen/qwen3-vl-8b-instruct": {
 "ctx": 262144,
@@ -2508,9 +2529,9 @@
 "qwen/qwen3.5-397b-a17b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-397b-a17b",
-"in": 0.45,
+"in": 0.5,
 "name": "Qwen: Qwen3.5 397B A17B",
-"out": 3.0
+"out": 3.6
 },
 "qwen/qwen3.5-9b": {
 "ctx": 262144,
@@ -2875,6 +2896,13 @@
 "in": 0.035,
 "name": "Tencent: Hy4.1 flash",
 "out": 0.1405
+},
+"tencent/hy4.1-flash:tee": {
+"ctx": 1048576,
+"id": "tencent/hy4.1-flash:tee",
+"in": 0.15,
+"name": "Tencent: Hy4.1 flash (TEE)",
+"out": 0.6
 },
 "thedrummer/cydonia-24b-v4.1": {
 "ctx": 131072,
@@ -3250,9 +3278,9 @@
 "~deepseek/deepseek-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest",
-"in": 0.013,
+"in": 0.02,
 "name": "DeepSeek: DeepSeek Flash Latest",
-"out": 0.21
+"out": 0.1
 },
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,
@@ -3317,13 +3345,6 @@
 "name": "MoonshotAI: Kimi Latest",
 "out": 15.9
 },
-"~moonshotai/kimi-latest:tee": {
-"ctx": 1048576,
-"id": "~moonshotai/kimi-latest:tee",
-"in": 2.3,
-"name": "MoonshotAI: Kimi Latest (TEE)",
-"out": 12.0
-},
 "~moonshotai/kimi-pro-latest": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-pro-latest",
@@ -3334,9 +3355,9 @@
 "~moonshotai/kimi-pro-latest:tee": {
 "ctx": 1048576,
 "id": "~moonshotai/kimi-pro-latest:tee",
-"in": 4.0,
+"in": 2.0,
 "name": "MoonshotAI: Kimi Pro Latest (TEE)",
-"out": 20.0
+"out": 10.0
 },
 "~openai/gpt-astra-latest": {
 "ctx": 1050000,
