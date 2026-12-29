@@ -426,3 +426,35 @@ indexnow status=200 body=
 2026-12-25 canonical_digest=200
 2026-12-25 indexnow status=200 body=
 2026-12-26 fetched=models=493 changes_today=29 changes_bytes=359517->364196
+2026-12-27 fetched=models=496 changes_today=33 changes_bytes=369367->369367
+{
+ "generated_utc": "2026-12-27T15:48:32Z",
+ "window_days": 7,
+ "repos_scanned": 499,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 499
+ },
+ "total_downloads": 210994,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-12-27 canonical_digest=200
+2026-12-27 indexnow status=200 body=
+2026-12-28 fetched=models=491 changes_today=28 changes_bytes=373915->373915
+{
+ "generated_utc": "2026-12-28T15:49:18Z",
+ "window_days": 7,
+ "repos_scanned": 512,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 512
+ },
+ "total_downloads": 191951,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-12-28 canonical_digest=200
+2026-12-28 indexnow status=200 body=
