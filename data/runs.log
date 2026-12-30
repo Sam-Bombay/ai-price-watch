@@ -458,3 +458,20 @@ indexnow status=200 body=
 }
 2026-12-28 canonical_digest=200
 2026-12-28 indexnow status=200 body=
+2026-12-29 fetched=models=491 changes_today=15 changes_bytes=376457->376457
+{
+ "generated_utc": "2026-12-29T15:49:14Z",
+ "window_days": 7,
+ "repos_scanned": 500,
+ "repos_with_template_hits": 0,
+ "critical": 0,
+ "by_worst": {
+  "clean": 500
+ },
+ "total_downloads": 73932,
+ "total_downloads_flagged": 0,
+ "coverage": "chat_template metadata only; file-byte overlays after the last tensor not inspected"
+}
+2026-12-29 canonical_digest=200
+2026-12-29 indexnow status=200 body=
+2026-12-30 fetched=models=491 changes_today=26 changes_bytes=376457->380489

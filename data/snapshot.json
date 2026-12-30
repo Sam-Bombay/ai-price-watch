@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:batch",
-"in": 0.5,
+"in": 0.496,
 "name": "Amazon Ergo (batch)",
-"out": 1.337
+"out": 1.451
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
@@ -520,9 +520,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.89,
+"in": 0.9,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.5069
+"out": 1.7
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -562,16 +562,16 @@
 "deepseek/deepseek-v4.1-flash-1214": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214",
-"in": 0.015,
+"in": 0.15,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-"out": 0.06
+"out": 0.6
 },
 "deepseek/deepseek-v4.1-flash-1214:batch": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"in": 0.038,
+"in": 0.05,
 "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"out": 0.135
+"out": 0.15
 },
 "deepseek/deepseek-v4.1-flash-1214:tee": {
 "ctx": 1048576,
@@ -905,9 +905,9 @@
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-26b-a4b-it",
-"in": 0.075,
+"in": 0.0455,
 "name": "Google: Gemma 4 26B A4B ",
-"out": 0.225
+"out": 0.221
 },
 "google/gemma-4-26b-a4b-it:free": {
 "ctx": 262144,
@@ -926,9 +926,9 @@
 "google/gemma-4-31b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-31b-it",
-"in": 0.083,
+"in": 0.061,
 "name": "Google: Gemma 4 31B",
-"out": 0.139
+"out": 0.103
 },
 "google/gemma-4-31b-it:free": {
 "ctx": 262144,
@@ -1402,9 +1402,9 @@
 "moonshotai/kimi-k2.7-code": {
 "ctx": 262144,
 "id": "moonshotai/kimi-k2.7-code",
-"in": 0.8892,
+"in": 0.63,
 "name": "MoonshotAI: Kimi K2.7 Code",
-"out": 4.3
+"out": 3.5
 },
 "moonshotai/kimi-k3": {
 "ctx": 1048576,
@@ -2396,9 +2396,9 @@
 "qwen/qwen3-30b-a3b-instruct-2507": {
 "ctx": 262144,
 "id": "qwen/qwen3-30b-a3b-instruct-2507",
-"in": 0.09,
+"in": 0.1,
 "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-"out": 0.3
+"out": 0.32
 },
 "qwen/qwen3-30b-a3b-instruct-2507:tee": {
 "ctx": 262144,
@@ -2676,9 +2676,9 @@
 "qwen/qwen4-35b-a3b": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b",
-"in": 0.02,
+"in": 0.06,
 "name": "Qwen: Qwen4 35B A3B",
-"out": 0.15
+"out": 0.36
 },
 "qwen/qwen4-35b-a3b:batch": {
 "ctx": 1048576,
@@ -2872,9 +2872,9 @@
 "tencent/hy4-flash": {
 "ctx": 1048576,
 "id": "tencent/hy4-flash",
-"in": 0.035,
+"in": 0.05,
 "name": "Tencent: Hy4 flash",
-"out": 0.1405
+"out": 0.2
 },
 "tencent/hy4.1-flash": {
 "ctx": 1048576,
@@ -3145,16 +3145,16 @@
 "z-ai/glm-5.2": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.2",
-"in": 0.62,
+"in": 0.065,
 "name": "Z.ai: GLM 5.2",
-"out": 2.42
+"out": 5.2
 },
 "z-ai/glm-5.3": {
 "ctx": 1048576,
 "id": "z-ai/glm-5.3",
-"in": 0.45,
+"in": 0.0774,
 "name": "Z.ai: GLM 5.3",
-"out": 2.0
+"out": 1.554
 },
 "z-ai/glm-5.3-flash": {
 "ctx": 1048576,
@@ -3264,9 +3264,9 @@
 "~deepseek/deepseek-flash-latest": {
 "ctx": 1048576,
 "id": "~deepseek/deepseek-flash-latest",
-"in": 0.015,
+"in": 0.15,
 "name": "DeepSeek: DeepSeek Flash Latest",
-"out": 0.06
+"out": 0.6
 },
 "~deepseek/deepseek-flash-latest:tee": {
 "ctx": 1048576,

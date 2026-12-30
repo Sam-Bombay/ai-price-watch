@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "models": [
 {
 "id": "mistralai/mistral-nemo",
@@ -28,20 +28,6 @@
 "in": 0.04,
 "out": 0.05,
 "ctx": 8192
-},
-{
-"id": "deepseek/deepseek-v4.1-flash-1214",
-"name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-"in": 0.015,
-"out": 0.06,
-"ctx": 1048576
-},
-{
-"id": "~deepseek/deepseek-flash-latest",
-"name": "DeepSeek: DeepSeek Flash Latest",
-"in": 0.015,
-"out": 0.06,
-"ctx": 1048576
 },
 {
 "id": "z-ai/glm-5.3-flash:batch",
@@ -91,6 +77,13 @@
 "in": 0.05,
 "out": 0.1,
 "ctx": 131072
+},
+{
+"id": "google/gemma-4-31b-it",
+"name": "Google: Gemma 4 31B",
+"in": 0.061,
+"out": 0.103,
+"ctx": 262144
 },
 {
 "id": "gryphe/mythomax-l2-13b",
@@ -156,25 +149,11 @@
 "ctx": 131072
 },
 {
-"id": "deepseek/deepseek-v4.1-flash-1214:batch",
-"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-"in": 0.038,
-"out": 0.135,
-"ctx": 1048576
-},
-{
 "id": "openai/gpt-oss-120b:batch",
 "name": "OpenAI: gpt-oss-120b (batch)",
 "in": 0.0296,
 "out": 0.136,
 "ctx": 131072
-},
-{
-"id": "google/gemma-4-31b-it",
-"name": "Google: Gemma 4 31B",
-"in": 0.083,
-"out": 0.139,
-"ctx": 262144
 },
 {
 "id": "microsoft/phi-4",
@@ -198,13 +177,6 @@
 "ctx": 1048576
 },
 {
-"id": "tencent/hy4-flash",
-"name": "Tencent: Hy4 flash",
-"in": 0.035,
-"out": 0.1405,
-"ctx": 1048576
-},
-{
 "id": "deepseek/deepseek-v4-flash-0731:batch",
 "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
 "in": 0.048,
@@ -219,9 +191,9 @@
 "ctx": 1048576
 },
 {
-"id": "qwen/qwen4-35b-a3b",
-"name": "Qwen: Qwen4 35B A3B",
-"in": 0.02,
+"id": "deepseek/deepseek-v4.1-flash-1214:batch",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+"in": 0.05,
 "out": 0.15,
 "ctx": 1048576
 },
@@ -324,6 +296,13 @@
 "ctx": 163840
 },
 {
+"id": "tencent/hy4-flash",
+"name": "Tencent: Hy4 flash",
+"in": 0.05,
+"out": 0.2,
+"ctx": 1048576
+},
+{
 "id": "liquid/lfm-3-1.7b",
 "name": "LiquidAI: LFM3-1.7B",
 "in": 0.08,
@@ -361,8 +340,8 @@
 {
 "id": "google/gemma-4-26b-a4b-it",
 "name": "Google: Gemma 4 26B A4B ",
-"in": 0.075,
-"out": 0.225,
+"in": 0.0455,
+"out": 0.221,
 "ctx": 262144
 },
 {
@@ -527,13 +506,6 @@
 "ctx": 32768
 },
 {
-"id": "qwen/qwen3-30b-a3b-instruct-2507",
-"name": "Qwen: Qwen3 30B A3B Instruct 2507",
-"in": 0.09,
-"out": 0.3,
-"ctx": 262144
-},
-{
 "id": "meta-llama/llama-4-scout",
 "name": "Meta: Llama 4 Scout",
 "in": 0.1,
@@ -546,6 +518,13 @@
 "in": 0.075,
 "out": 0.3,
 "ctx": 128000
+},
+{
+"id": "qwen/qwen3-30b-a3b-instruct-2507",
+"name": "Qwen: Qwen3 30B A3B Instruct 2507",
+"in": 0.1,
+"out": 0.32,
+"ctx": 262144
 },
 {
 "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
@@ -566,6 +545,13 @@
 "name": "Meta: Muse Ember 1.1",
 "in": 0.07,
 "out": 0.35,
+"ctx": 1048576
+},
+{
+"id": "qwen/qwen4-35b-a3b",
+"name": "Qwen: Qwen4 35B A3B",
+"in": 0.06,
+"out": 0.36,
 "ctx": 1048576
 },
 {
@@ -828,11 +814,25 @@
 "ctx": 128000
 },
 {
+"id": "deepseek/deepseek-v4.1-flash-1214",
+"name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+"in": 0.15,
+"out": 0.6,
+"ctx": 1048576
+},
+{
 "id": "ricursiveai/ripple-65b-preview",
 "name": "Ricursive: Ripple 65B Preview",
 "in": 0.2,
 "out": 0.6,
 "ctx": 131072
+},
+{
+"id": "~deepseek/deepseek-flash-latest",
+"name": "DeepSeek: DeepSeek Flash Latest",
+"in": 0.15,
+"out": 0.6,
+"ctx": 1048576
 },
 {
 "id": "upstage/solar-pro4",
@@ -1381,13 +1381,6 @@
 "ctx": 1000000
 },
 {
-"id": "amazon/ergo-1.0:batch",
-"name": "Amazon Ergo (batch)",
-"in": 0.5,
-"out": 1.337,
-"ctx": 1048576
-},
-{
 "id": "aion-labs/aion-3.5-mini",
 "name": "AionLabs: Aion 3.5 Mini",
 "in": 0.7,
@@ -1400,6 +1393,13 @@
 "in": 0.7,
 "out": 1.4,
 "ctx": 131072
+},
+{
+"id": "amazon/ergo-1.0:batch",
+"name": "Amazon Ergo (batch)",
+"in": 0.496,
+"out": 1.451,
+"ctx": 1048576
 },
 {
 "id": "thinkingmachines/inkling-2-small",
@@ -1458,10 +1458,10 @@
 "ctx": 262144
 },
 {
-"id": "deepseek/deepseek-v4-pro",
-"name": "DeepSeek: DeepSeek V4 Pro 0423",
-"in": 0.89,
-"out": 1.5069,
+"id": "z-ai/glm-5.3",
+"name": "Z.ai: GLM 5.3",
+"in": 0.0774,
+"out": 1.554,
 "ctx": 1048576
 },
 {
@@ -1491,6 +1491,13 @@
 "in": 0.8,
 "out": 1.6,
 "ctx": 32768
+},
+{
+"id": "deepseek/deepseek-v4-pro",
+"name": "DeepSeek: DeepSeek V4 Pro 0423",
+"in": 0.9,
+"out": 1.7,
+"ctx": 1048576
 },
 {
 "id": "z-ai/glm-4.7",
@@ -1575,13 +1582,6 @@
 "in": 0.06,
 "out": 1.96,
 "ctx": 1024000
-},
-{
-"id": "z-ai/glm-5.3",
-"name": "Z.ai: GLM 5.3",
-"in": 0.45,
-"out": 2.0,
-"ctx": 1048576
 },
 {
 "id": "qwen/qwen3.8-27b:batch",
@@ -1673,13 +1673,6 @@
 "in": 0.6,
 "out": 2.4,
 "ctx": 128000
-},
-{
-"id": "z-ai/glm-5.2",
-"name": "Z.ai: GLM 5.2",
-"in": 0.62,
-"out": 2.42,
-"ctx": 1048576
 },
 {
 "id": "radixark/daisyrose-27b",
@@ -1864,6 +1857,13 @@
 "ctx": 262144
 },
 {
+"id": "moonshotai/kimi-k2.7-code",
+"name": "MoonshotAI: Kimi K2.7 Code",
+"in": 0.63,
+"out": 3.5,
+"ctx": 262144
+},
+{
 "id": "qwen/qwen3.5-397b-a17b",
 "name": "Qwen: Qwen3.5 397B A17B",
 "in": 0.5,
@@ -1995,13 +1995,6 @@
 "in": 1.425,
 "out": 4.275,
 "ctx": 1000000
-},
-{
-"id": "moonshotai/kimi-k2.7-code",
-"name": "MoonshotAI: Kimi K2.7 Code",
-"in": 0.8892,
-"out": 4.3,
-"ctx": 262144
 },
 {
 "id": "z-ai/glm-5.4",
@@ -2183,6 +2176,13 @@
 "name": "Amazon Ergo (TEE)",
 "in": 1.6,
 "out": 5.05,
+"ctx": 1048576
+},
+{
+"id": "z-ai/glm-5.2",
+"name": "Z.ai: GLM 5.2",
+"in": 0.065,
+"out": 5.2,
 "ctx": 1048576
 },
 {
