@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:batch",
-"in": 0.496,
+"in": 0.468,
 "name": "Amazon Ergo (batch)",
-"out": 1.451
+"out": 1.403
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
@@ -520,9 +520,9 @@
 "deepseek/deepseek-v4-pro": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4-pro",
-"in": 0.9,
+"in": 1.3,
 "name": "DeepSeek: DeepSeek V4 Pro 0423",
-"out": 1.7
+"out": 2.6
 },
 "deepseek/deepseek-v4-pro-0813": {
 "ctx": 1048576,
@@ -926,9 +926,9 @@
 "google/gemma-4-31b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-31b-it",
-"in": 0.061,
+"in": 0.059,
 "name": "Google: Gemma 4 31B",
-"out": 0.103
+"out": 0.098
 },
 "google/gemma-4-31b-it:free": {
 "ctx": 262144,
@@ -1182,13 +1182,6 @@
 "name": "Meta: Muse Wonder",
 "out": 20.0
 },
-"microsoft/phi-4": {
-"ctx": 16384,
-"id": "microsoft/phi-4",
-"in": 0.07,
-"name": "Microsoft: Phi 4",
-"out": 0.14
-},
 "minimax/minimax-m2.5": {
 "ctx": 65536,
 "id": "minimax/minimax-m2.5",
@@ -1230,20 +1223,6 @@
 "in": 0.8,
 "name": "MiniMax: MiniMax M4",
 "out": 3.1
-},
-"mistralai/codestral-2508": {
-"ctx": 256000,
-"id": "mistralai/codestral-2508",
-"in": 0.3,
-"name": "Mistral: Codestral 2508",
-"out": 0.9
-},
-"mistralai/codestral-2508:batch": {
-"ctx": 256000,
-"id": "mistralai/codestral-2508:batch",
-"in": 0.15,
-"name": "Mistral: Codestral 2508 (batch)",
-"out": 0.45
 },
 "mistralai/ministral-14b-2512": {
 "ctx": 262144,
@@ -2627,9 +2606,9 @@
 "qwen/qwen3.8-27b:batch": {
 "ctx": 262144,
 "id": "qwen/qwen3.8-27b:batch",
-"in": 0.16,
+"in": 0.12,
 "name": "Qwen: Qwen3.8 27B (batch)",
-"out": 2.0
+"out": 1.5
 },
 "qwen/qwen3.8-27b:tee": {
 "ctx": 262144,
@@ -2676,9 +2655,9 @@
 "qwen/qwen4-35b-a3b": {
 "ctx": 1048576,
 "id": "qwen/qwen4-35b-a3b",
-"in": 0.06,
+"in": 0.02,
 "name": "Qwen: Qwen4 35B A3B",
-"out": 0.36
+"out": 0.15
 },
 "qwen/qwen4-35b-a3b:batch": {
 "ctx": 1048576,
@@ -2718,9 +2697,9 @@
 "reflection/beam-1.0-501b-a23b": {
 "ctx": 1048576,
 "id": "reflection/beam-1.0-501b-a23b",
-"in": 0.125,
+"in": 0.26,
 "name": "Reflection: Beam 1.0 501B A23B",
-"out": 0.4
+"out": 1.0
 },
 "rekaai/reka-edge": {
 "ctx": 16384,
@@ -3226,6 +3205,13 @@
 "name": "Z.ai: GLM 5.4",
 "out": 4.4
 },
+"z-ai/glm-5.4:tee": {
+"ctx": 262144,
+"id": "z-ai/glm-5.4:tee",
+"in": 1.4,
+"name": "Z.ai: GLM 5.4 (TEE)",
+"out": 4.4
+},
 "z-ai/glm-5v-turbo": {
 "ctx": 202752,
 "id": "z-ai/glm-5v-turbo",
@@ -3430,10 +3416,10 @@
 "out": null
 },
 "~z-ai/glm-latest:tee": {
-"ctx": 1048576,
+"ctx": 262144,
 "id": "~z-ai/glm-latest:tee",
-"in": 1.8,
+"in": 1.4,
 "name": "Z.ai: GLM Latest (TEE)",
-"out": 5.75
+"out": 4.4
 }
 }
