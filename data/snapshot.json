@@ -51,9 +51,9 @@
 "amazon/ergo-1.0:batch": {
 "ctx": 1048576,
 "id": "amazon/ergo-1.0:batch",
-"in": 0.468,
+"in": 0.409,
 "name": "Amazon Ergo (batch)",
-"out": 1.403
+"out": 1.226
 },
 "amazon/ergo-1.0:tee": {
 "ctx": 1048576,
@@ -534,9 +534,9 @@
 "deepseek/deepseek-v4.1-flash": {
 "ctx": 1048576,
 "id": "deepseek/deepseek-v4.1-flash",
-"in": 0.05,
+"in": 0.13,
 "name": "DeepSeek: DeepSeek V4.1 Flash",
-"out": 0.24
+"out": 0.59
 },
 "deepseek/deepseek-v4.1-flash-1017": {
 "ctx": 1048576,
@@ -723,44 +723,44 @@
 "google/gemini-3.6-flash": {
 "ctx": 1048576,
 "id": "google/gemini-3.6-flash",
-"in": 0.75,
+"in": 1.5,
 "name": "Google: Gemini 3.6 Flash",
-"out": 3.75
+"out": 7.5
 },
 "google/gemini-3.6-flash:batch": {
 "ctx": 1048576,
 "id": "google/gemini-3.6-flash:batch",
-"in": 0.375,
+"in": 0.75,
 "name": "Google: Gemini 3.6 Flash (batch)",
-"out": 1.875
+"out": 3.75
 },
 "google/gemini-3.7-flash": {
 "ctx": 1048576,
 "id": "google/gemini-3.7-flash",
-"in": 0.75,
+"in": 1.5,
 "name": "Google: Gemini 3.7 Flash",
-"out": 3.75
+"out": 7.5
 },
 "google/gemini-3.7-flash:batch": {
 "ctx": 1048576,
 "id": "google/gemini-3.7-flash:batch",
-"in": 0.375,
+"in": 0.75,
 "name": "Google: Gemini 3.7 Flash (batch)",
-"out": 1.875
+"out": 3.75
 },
 "google/gemini-3.8-flash": {
 "ctx": 1048576,
 "id": "google/gemini-3.8-flash",
-"in": 0.825,
+"in": 1.65,
 "name": "Google: Gemini 3.8 Flash",
-"out": 4.125
+"out": 8.25
 },
 "google/gemini-3.8-flash:batch": {
 "ctx": 1048576,
 "id": "google/gemini-3.8-flash:batch",
-"in": 0.375,
+"in": 0.75,
 "name": "Google: Gemini 3.8 Flash (batch)",
-"out": 1.875
+"out": 3.75
 },
 "google/gemini-4-argon": {
 "ctx": 1048576,
@@ -898,9 +898,9 @@
 "google/gemma-3-4b-it": {
 "ctx": 131072,
 "id": "google/gemma-3-4b-it",
-"in": 0.05,
+"in": 0.04,
 "name": "Google: Gemma 3 4B",
-"out": 0.1
+"out": 0.05
 },
 "google/gemma-4-26b-a4b-it": {
 "ctx": 262144,
@@ -926,9 +926,9 @@
 "google/gemma-4-31b-it": {
 "ctx": 262144,
 "id": "google/gemma-4-31b-it",
-"in": 0.059,
+"in": 0.041,
 "name": "Google: Gemma 4 31B",
-"out": 0.098
+"out": 0.069
 },
 "google/gemma-4-31b-it:free": {
 "ctx": 262144,
@@ -2179,9 +2179,9 @@
 "openai/gpt-oss-safeguard-20b": {
 "ctx": 131072,
 "id": "openai/gpt-oss-safeguard-20b",
-"in": 0.17,
+"in": 0.07,
 "name": "OpenAI: gpt-oss-safeguard-20b",
-"out": 0.36
+"out": 0.2
 },
 "openrouter/auto": {
 "ctx": 2000000,
@@ -2473,9 +2473,9 @@
 "qwen/qwen3.5-27b": {
 "ctx": 262144,
 "id": "qwen/qwen3.5-27b",
-"in": 0.26,
+"in": 0.195,
 "name": "Qwen: Qwen3.5-27B",
-"out": 2.6
+"out": 1.56
 },
 "qwen/qwen3.5-27b:tee": {
 "ctx": 262144,
@@ -2529,7 +2529,7 @@
 "qwen/qwen3.6-27b": {
 "ctx": 262144,
 "id": "qwen/qwen3.6-27b",
-"in": 0.45,
+"in": 0.32,
 "name": "Qwen: Qwen3.6 27B",
 "out": 3.2
 },
@@ -2735,6 +2735,13 @@
 "in": 0.2,
 "name": "Ricursive: Ripple 65B Preview",
 "out": 0.6
+},
+"river/river-1-base": {
+"ctx": 1048576,
+"id": "river/river-1-base",
+"in": 1.0,
+"name": "River: River-1 Base",
+"out": 5.0
 },
 "sakana/fugu-max": {
 "ctx": 1000000,

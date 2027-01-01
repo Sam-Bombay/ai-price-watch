@@ -22081,5 +22081,238 @@
 "field": "retired",
 "from": 0.45,
 "to": null
+},
+{
+"date": "2027-01-01",
+"id": "river/river-1-base",
+"name": "River: River-1 Base",
+"field": "added",
+"from": null,
+"to": 5.0
+},
+{
+"date": "2027-01-01",
+"id": "amazon/ergo-1.0:batch",
+"name": "Amazon Ergo (batch)",
+"field": "input",
+"from": 0.468,
+"to": 0.409,
+"pct": -12.6
+},
+{
+"date": "2027-01-01",
+"id": "amazon/ergo-1.0:batch",
+"name": "Amazon Ergo (batch)",
+"field": "output",
+"from": 1.403,
+"to": 1.226,
+"pct": -12.6
+},
+{
+"date": "2027-01-01",
+"id": "deepseek/deepseek-v4.1-flash",
+"name": "DeepSeek: DeepSeek V4.1 Flash",
+"field": "input",
+"from": 0.05,
+"to": 0.13,
+"pct": 160.0
+},
+{
+"date": "2027-01-01",
+"id": "deepseek/deepseek-v4.1-flash",
+"name": "DeepSeek: DeepSeek V4.1 Flash",
+"field": "output",
+"from": 0.24,
+"to": 0.59,
+"pct": 145.8
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.8-flash",
+"name": "Google: Gemini 3.8 Flash",
+"field": "input",
+"from": 0.825,
+"to": 1.65,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.8-flash",
+"name": "Google: Gemini 3.8 Flash",
+"field": "output",
+"from": 4.125,
+"to": 8.25,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.8-flash:batch",
+"name": "Google: Gemini 3.8 Flash (batch)",
+"field": "input",
+"from": 0.375,
+"to": 0.75,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.8-flash:batch",
+"name": "Google: Gemini 3.8 Flash (batch)",
+"field": "output",
+"from": 1.875,
+"to": 3.75,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.7-flash",
+"name": "Google: Gemini 3.7 Flash",
+"field": "input",
+"from": 0.75,
+"to": 1.5,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.7-flash",
+"name": "Google: Gemini 3.7 Flash",
+"field": "output",
+"from": 3.75,
+"to": 7.5,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.7-flash:batch",
+"name": "Google: Gemini 3.7 Flash (batch)",
+"field": "input",
+"from": 0.375,
+"to": 0.75,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.7-flash:batch",
+"name": "Google: Gemini 3.7 Flash (batch)",
+"field": "output",
+"from": 1.875,
+"to": 3.75,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.6-flash",
+"name": "Google: Gemini 3.6 Flash",
+"field": "input",
+"from": 0.75,
+"to": 1.5,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.6-flash",
+"name": "Google: Gemini 3.6 Flash",
+"field": "output",
+"from": 3.75,
+"to": 7.5,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.6-flash:batch",
+"name": "Google: Gemini 3.6 Flash (batch)",
+"field": "input",
+"from": 0.375,
+"to": 0.75,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemini-3.6-flash:batch",
+"name": "Google: Gemini 3.6 Flash (batch)",
+"field": "output",
+"from": 1.875,
+"to": 3.75,
+"pct": 100.0
+},
+{
+"date": "2027-01-01",
+"id": "qwen/qwen3.6-27b",
+"name": "Qwen: Qwen3.6 27B",
+"field": "input",
+"from": 0.45,
+"to": 0.32,
+"pct": -28.9
+},
+{
+"date": "2027-01-01",
+"id": "google/gemma-4-31b-it",
+"name": "Google: Gemma 4 31B",
+"field": "input",
+"from": 0.059,
+"to": 0.041,
+"pct": -30.5
+},
+{
+"date": "2027-01-01",
+"id": "google/gemma-4-31b-it",
+"name": "Google: Gemma 4 31B",
+"field": "output",
+"from": 0.098,
+"to": 0.069,
+"pct": -29.6
+},
+{
+"date": "2027-01-01",
+"id": "qwen/qwen3.5-27b",
+"name": "Qwen: Qwen3.5-27B",
+"field": "input",
+"from": 0.26,
+"to": 0.195,
+"pct": -25.0
+},
+{
+"date": "2027-01-01",
+"id": "qwen/qwen3.5-27b",
+"name": "Qwen: Qwen3.5-27B",
+"field": "output",
+"from": 2.6,
+"to": 1.56,
+"pct": -40.0
+},
+{
+"date": "2027-01-01",
+"id": "openai/gpt-oss-safeguard-20b",
+"name": "OpenAI: gpt-oss-safeguard-20b",
+"field": "input",
+"from": 0.17,
+"to": 0.07,
+"pct": -58.8
+},
+{
+"date": "2027-01-01",
+"id": "openai/gpt-oss-safeguard-20b",
+"name": "OpenAI: gpt-oss-safeguard-20b",
+"field": "output",
+"from": 0.36,
+"to": 0.2,
+"pct": -44.4
+},
+{
+"date": "2027-01-01",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "input",
+"from": 0.05,
+"to": 0.04,
+"pct": -20.0
+},
+{
+"date": "2027-01-01",
+"id": "google/gemma-3-4b-it",
+"name": "Google: Gemma 3 4B",
+"field": "output",
+"from": 0.1,
+"to": 0.05,
+"pct": -50.0
 }
 ]
