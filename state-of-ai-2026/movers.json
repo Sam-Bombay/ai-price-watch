@@ -1,0 +1,196 @@
+{
+ "cuts": [
+  {
+   "id": "~z-ai/glm-flash-latest",
+   "name": "Z.ai: GLM Flash Latest",
+   "old": 0.91362,
+   "new": 0.047599999999999996,
+   "pct": -94.78995643703071,
+   "m_old": 496.9056,
+   "m_new": 95.62559999999999
+  },
+  {
+   "id": "~deepseek/deepseek-pro-latest",
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "old": 1.6864000000000001,
+   "new": 0.19588,
+   "pct": -88.384724857685,
+   "m_old": 1006.4639999999999,
+   "m_new": 349.2
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "name": "Z.ai: GLM 5.3 Flash",
+   "old": 0.22,
+   "new": 0.047599999999999996,
+   "pct": -78.36363636363637,
+   "m_old": 379.2,
+   "m_new": 95.62559999999999
+  },
+  {
+   "id": "~deepseek/deepseek-flash-latest",
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "old": 0.22264,
+   "new": 0.05600000000000001,
+   "pct": -74.84728710025152,
+   "m_old": 158.4864,
+   "m_new": 63.36000000000001
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "name": "DeepSeek: DeepSeek V4.1 Flash",
+   "old": 0.48,
+   "new": 0.136,
+   "pct": -71.66666666666666,
+   "m_old": 777.5999999999999,
+   "m_new": 156.48000000000002
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "old": 0.27040000000000003,
+   "new": 0.09064,
+   "pct": -66.47928994082841,
+   "m_old": 162.624,
+   "m_new": 127.0464
+  }
+ ],
+ "rises": [
+  {
+   "id": "~deepseek/deepseek-v4-flash-latest",
+   "name": "DeepSeek: DeepSeek V4 Flash Latest",
+   "old": 0.018340000000000002,
+   "new": 0.09064,
+   "pct": 394.22028353326056,
+   "m_old": 35.068799999999996,
+   "m_new": 127.0464
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "name": "Meta: Llama 3.3 70B Instruct",
+   "old": 0.14400000000000002,
+   "new": 0.63,
+   "pct": 337.4999999999999,
+   "m_old": 251.52,
+   "m_new": 1378.56
+  },
+  {
+   "id": "inclusionai/ling-3.1-flash",
+   "name": "inclusionAI: Ling 3.1 Flash",
+   "old": 0.10500000000000001,
+   "new": 0.42000000000000004,
+   "pct": 300.0,
+   "m_old": 187.2,
+   "m_new": 748.8
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "name": "OpenAI: GPT-5.6 Sol",
+   "old": 3.6,
+   "new": 11.0,
+   "pct": 205.55555555555554,
+   "m_old": 5376.0,
+   "m_new": 15312.0
+  },
+  {
+   "id": "inclusionai/ling-3.0-flash-vl",
+   "name": "inclusionAI: Ling 3.0 Flash VL",
+   "old": 0.029120000000000004,
+   "new": 0.08399999999999999,
+   "pct": 188.46153846153842,
+   "m_old": 52.281600000000005,
+   "m_new": 149.76
+  },
+  {
+   "id": "openai/gpt-5.6-sol-pro",
+   "name": "OpenAI: GPT-5.6 Sol Pro",
+   "old": 3.6,
+   "new": 10.0,
+   "pct": 177.77777777777777,
+   "m_old": 5376.0,
+   "m_new": 13920.0
+  }
+ ],
+ "roundtrips": [
+  {
+   "name": "DeepSeek: DeepSeek Pro Latest",
+   "id": "~deepseek/deepseek-pro-latest",
+   "field": "input",
+   "start": 0.2856,
+   "low": 0.108,
+   "now": 0.1282,
+   "cut_on": "2026-10-08",
+   "up_on": "2026-10-09"
+  },
+  {
+   "name": "DeepSeek: DeepSeek Flash Latest",
+   "id": "~deepseek/deepseek-flash-latest",
+   "field": "input",
+   "start": 1.2,
+   "low": 0.6,
+   "now": 0.0348,
+   "cut_on": "2026-10-10",
+   "up_on": "2026-10-11"
+  },
+  {
+   "name": "Tencent: Hy4 preview",
+   "id": "tencent/hy4-preview",
+   "field": "input",
+   "start": 2.501,
+   "low": 2.2509,
+   "now": 0.834,
+   "cut_on": "2026-11-12",
+   "up_on": "2026-11-13"
+  },
+  {
+   "name": "Z.ai: GLM Flash Latest",
+   "id": "~z-ai/glm-flash-latest",
+   "field": "input",
+   "start": 4.4401,
+   "low": 0.3268,
+   "now": 0.04,
+   "cut_on": "2026-10-09",
+   "up_on": "2026-10-10"
+  },
+  {
+   "name": "Z.ai: GLM Latest",
+   "id": "~z-ai/glm-latest",
+   "field": "input",
+   "start": 12.0,
+   "low": 4.4,
+   "now": 0.039,
+   "cut_on": "2026-10-09",
+   "up_on": "2026-10-10"
+  },
+  {
+   "name": "Z.ai: GLM 5.3",
+   "id": "z-ai/glm-5.3",
+   "field": "input",
+   "start": 0.04,
+   "low": 0.039,
+   "now": 0.07,
+   "cut_on": "2026-10-10",
+   "up_on": "2026-10-11"
+  },
+  {
+   "name": "DeepSeek: DeepSeek V4 Flash Latest",
+   "id": "~deepseek/deepseek-v4-flash-latest",
+   "field": "input",
+   "start": 0.006,
+   "low": 0.0046,
+   "now": 0.0144,
+   "cut_on": "2026-10-08",
+   "up_on": "2026-10-09"
+  },
+  {
+   "name": "DeepSeek: DeepSeek V4 Flash 0731",
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "field": "input",
+   "start": 0.006,
+   "low": 0.0046,
+   "now": 0.018,
+   "cut_on": "2026-10-08",
+   "up_on": "2026-10-09"
+  }
+ ]
+}

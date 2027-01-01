@@ -1,0 +1,22 @@
+{
+ "as_of": "2026-12-28",
+ "panel_models": 319,
+ "panel_ctx100k": 296,
+ "workload": {
+  "input_tokens_month": 120000000,
+  "output_tokens_month": 18000000
+ },
+ "baseline_date": "2026-10-08",
+ "index": 106.38,
+ "change_pct_since_baseline": 6.38,
+ "median_cost_month": 105.0,
+ "median_cost_month_baseline": 98.7,
+ "cheapest_cost_month": 3.12,
+ "cheapest_change_pct": 33.33,
+ "p90_cost_month": 840.0,
+ "events_logged": 2436,
+ "models_quoted_today": 491,
+ "cheapest_capable_name": "Meta: Llama 3.1 8B Instruct",
+ "cheapest_capable_cost": 3.12,
+ "days": 82
+}
